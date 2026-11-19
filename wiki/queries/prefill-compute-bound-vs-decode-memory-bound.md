@@ -65,7 +65,7 @@ The two phases of the same model differ by about **1000×**. Decode sits about 2
 
 | Lever | Effect on decode | Effect on prefill | Why |
 |---|---|---|---|
-| 4-bit weight-only [[quantization]] | **2.3–2.9× faster** | **2–12% slower** | It cuts bytes, which decode is limited by. Prefill isn't limited by bytes, and unpacking the 4-bit weights adds arithmetic. Measured with [[llama-cpp|llama.cpp]] on [[apple-silicon]] ([[quantization-performance]]). |
+| 4-bit weight-only [[quantization]] | **2.3–2.9× faster** | **2–12% slower** | It cuts bytes, which decode is limited by. Prefill isn't limited by bytes, and unpacking the 4-bit weights adds arithmetic. Measured with [[llama-cpp\|llama.cpp]] on [[apple-silicon]] ([[quantization-performance]]). |
 | [[grouped-query-attention]] | win | no gain | Smaller KV cache means fewer bytes per decode step. |
 | Batching many users' decodes | big win | little gain | One weight read now serves B tokens, so I ≈ B and decode moves toward the ridge. DistServe found that a single 512-token prompt already saturates an A100 on a 13B model. |
 | [[speculative-decoding]] | win | none | Checking k drafted tokens in one pass costs about the same as one decode step, because the compute was idle anyway. |

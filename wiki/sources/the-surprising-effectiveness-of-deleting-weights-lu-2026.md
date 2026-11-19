@@ -66,7 +66,7 @@ Two practical advantages follow. The mask is tiny: about 0.03 bits per target we
 | Qwen2.5-0.5B | 10.44 | 19.01 | 17.64 | 0.5 MB vs 1.9 GB |
 | Qwen2.5-7B | 40.18 | 51.89 | **52.32** | 6.9 MB vs 29.1 GB |
 | Qwen2.5-14B | 44.37 | 54.87 | **55.43** | 11.4 MB vs 56.3 GB |
-| Qwen3-30B-A3B ([[mixture-of-experts|MoE]]) | 49.41 | 58.43 | **58.54** | 29.6 MB vs 116.5 GB |
+| Qwen3-30B-A3B ([[mixture-of-experts\|MoE]]) | 49.41 | 58.43 | **58.54** | 29.6 MB vs 116.5 GB |
 
 - **The gap closes with scale.** Smaller models recover 90–99% of FFT's accuracy; 7B and larger match it. On the MoE model the gate projection inside each of the 128 experts is masked, and the router is left unchanged.
 - **Baselines.** At 7–8B, Deletion Tuning is on par with LoRA r = 1 and r = 4, and with MTH (Multiple Ticket Hypothesis: training a random 1% or 0.05% of weights).

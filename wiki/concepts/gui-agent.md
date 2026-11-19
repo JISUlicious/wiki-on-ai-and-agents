@@ -2,13 +2,12 @@
 title: GUI Agent
 type: concept
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2026-11-19
 sources:
   - ui-tars-2-wang-2025.md
 status: draft
 importance: high
-tags:
-  - agent
+tags: []
 ---
 
 A **GUI agent** is an [[llm-agent]] specialized for navigating graphical user interfaces: web pages, desktop applications, and mobile screens. It is a subset of the broader [[computer-use-agent]] category, distinguished by its reliance on visual / DOM-level perception and discrete click/type/scroll actions rather than arbitrary shell or API tool calls.

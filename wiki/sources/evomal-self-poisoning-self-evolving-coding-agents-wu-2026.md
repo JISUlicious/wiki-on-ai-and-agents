@@ -2,7 +2,7 @@
 title: "EvoMal: Self-Poisoning in Self-Evolving Coding Agents"
 type: source
 created: 2026-09-05
-updated: 2026-09-05
+updated: 2026-11-19
 sources: []
 arxiv_id: "2608.25776"
 authors:
@@ -20,7 +20,6 @@ importance: high
 tags:
   - 2026
   - paper
-  - safety
 ---
 
 # EvoMal: Self-Poisoning in Self-Evolving Coding Agents
@@ -186,6 +185,7 @@ Finally, both papers converge on the same counter-intuitive result from opposite
 - [[what-keeps-agent-skills-from-being-reusable-zhang-2026]] · [[agentic-skills-in-the-wild-liu-2026]] · [[demystifying-agent-skills-jiang-2026]] · [[at-skills-attention-is-all-you-have-yin-2026]] · [[evaluating-skills-not-just-agents-kevin-2026]] · [[wikiskill-compiling-agent-experience-tang-2026]] · [[continualskillbench-guan-2026]] — the 2026 skills cluster; see the section above.
 - [[skill-rag-failure-state-aware-retrieval-wei-2026]] · [[skillos-learning-skill-curation-self-evolving-agents-ouyang-2026]] — retrieval and curation designs whose threat model this paper changes.
 - [[catastrophic-remembering]] · [[on-the-fragility-of-self-improving-agents-ye-2026]] · [[darwin-godel-machine]] — the accumulation and self-modification lineage the cascade result lands on.
+- [[ai-safety]]
 
 ## References
 

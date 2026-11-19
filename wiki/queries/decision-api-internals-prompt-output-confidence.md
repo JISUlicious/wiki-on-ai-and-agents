@@ -2,7 +2,7 @@
 title: "Decision API internals: prompt construction, output-token control, confidence (SGLang, vLLM, Ollama)"
 type: query
 created: 2026-10-12
-updated: 2026-11-09
+updated: 2026-11-19
 sources:
   - decision-api-server-implementations-2026-10-12.md
 status: complete
@@ -83,7 +83,7 @@ That is why Ollama only serves tagged decision models, while the other two serve
 
 | Server | File and function | Formula | Notes |
 |---|---|---|---|
-| **SGLang `/v1/systemone`** | `entrypoints/systemone/serving.py` → `_answer`, `_choice_confidence`, `_score_confidence` | choice: `(n·max(q) − 1)/(n − 1)` (distance of the top option above uniform). score: `1 − Σ q_i·|i − top| / uniform_spread`. `q` = the probabilities renormalized over the labels. | The PR says these follow "the formulas the System One adapter publishes". Noul returns no confidence, only `noul = p(yes)`. |
+| **SGLang `/v1/systemone`** | `entrypoints/systemone/serving.py` → `_answer`, `_choice_confidence`, `_score_confidence` | choice: `(n·max(q) − 1)/(n − 1)` (distance of the top option above uniform). score: `1 − Σ q_i·\|i − top\| / uniform_spread`. `q` = the probabilities renormalized over the labels. | The PR says these follow "the formulas the System One adapter publishes". Noul returns no confidence, only `noul = p(yes)`. |
 | **SGLang `/v1/decisions`** | `openai/serving_decisions.py` → `_build_answer` | **No confidence field.** It returns `probabilities` + `label_mass`. | The docs: threshold on the top probability, validated on your own data |
 | **vLLM** | `structured_decisions/question_types.py` → each `QuestionType.answer()` | `probs[top] × label_mass` for choice, score **and noul** | Penalizes reads where the model wanted a non-label token. It is the chosen label's full-vocabulary probability. |
 | **Ollama** | `decision/systemone.go` → `(*Compiled).Answer` | `clamp(1 − H(p)/ln K, 0, 1)`, normalized entropy, for choice and score. Noul returns only `p(true)`. | Softmax computed here, from runner logits, with max-subtraction; non-finite logits are rejected |

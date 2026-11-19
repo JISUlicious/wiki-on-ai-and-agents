@@ -2,12 +2,14 @@
 title: "Claude Code hooks: origin statements"
 type: source
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-19
 sources: []
 year: 2025
 url: https://github.com/anthropics/claude-code/issues/712
 tags:
   - 2025
+status: complete
+importance: medium
 ---
 
 # Claude Code hooks: origin statements

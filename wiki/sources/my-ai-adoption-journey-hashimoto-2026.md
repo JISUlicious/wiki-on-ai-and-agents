@@ -2,7 +2,7 @@
 title: "My AI Adoption Journey"
 type: source
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-19
 sources:
   - my-ai-adoption-journey-hashimoto-2026.html
 authors:
@@ -11,6 +11,8 @@ year: 2026
 url: https://mitchellh.com/writing/my-ai-adoption-journey
 tags:
   - 2026
+status: complete
+importance: medium
 ---
 
 # My AI Adoption Journey

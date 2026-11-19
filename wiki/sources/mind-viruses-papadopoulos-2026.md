@@ -2,7 +2,7 @@
 title: "Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems"
 type: source
 created: 2026-08-17
-updated: 2026-08-17
+updated: 2026-11-19
 sources: []
 arxiv_id: "2608.10218"
 year: 2026
@@ -14,7 +14,6 @@ authors:
 tags:
   - 2026
   - paper
-  - safety
 status: complete
 importance: high
 ---
@@ -121,6 +120,7 @@ Three findings deserve to survive this specific paper. The **soul-file result** 
 - mind virus — the paper's central construct; no page yet.
 - subliminal learning — the related propagation channel repeatedly cited as the untested alternative; no page yet.
 - Moltbook — the real agent social network scanned for in-the-wild spread; no page yet.
+- [[ai-safety]]
 
 ## References
 

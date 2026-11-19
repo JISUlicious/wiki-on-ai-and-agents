@@ -7,6 +7,16 @@ updated: 2026-11-19
 
 # Activity Log
 
+## [2026-11-19] lint | Wiki health check
+
+Found: 31 errors, 9 warnings, 3 suggestion groups across 1,516 pages. No orphans, no index mismatches, all entity classification tags valid. Auto-fixed (option 3):
+- **Table pipes:** 21 unescaped `[[slug|alias]]` pipes in table rows across 7 files, using the two-step collapse-then-escape fix; re-scan shows zero unescaped, zero double-escaped. One more ragged row in [[decision-api-internals-prompt-output-confidence]] came from absolute-value bars in a formula; escaped by hand. Zero ragged tables remain.
+- **Broken links:** `context-window` relinked to [[long-context-llm]]; new pages [[block]], [[pac-bayes]], [[multi-token-prediction]], [[compositional-generalization]] (drafts). Broken links that remain are all in old log entries, left as written.
+- **Frontmatter:** `status: complete` / `importance: medium` added to 7 source pages. `overview.md` left as a special page.
+- **Tags:** `blog-post` merged into `blog`; `agent` (6 pages) and `safety` (4) dropped in favour of body links to [[llm-agent]] and [[ai-safety]]; `ai-for-science` promoted to [[ai-for-science]].
+
+Not fixed: 39 pages carry contradiction callouts, mostly deliberate ingest records. 427 draft and 197 single-source concept pages remain knowledge gaps. Cross-reference scan not run.
+
 ## [2026-11-19] ingest | Newsletter sweep 2026-11-19 (6 sources)
 
 User-requested sweep two days after the last one. One new thread: alphaXiv weekly digest (Nov 18). The NLP Newsletter issues of Nov 14–16 were already processed. Six papers, none previously ingested. Three have verified arXiv IDs (2611.08438, 2611.14149, 2611.20818); three are alphaXiv-only with `arxivId: null`, recorded by alphaXiv slug as in earlier alphaXiv-only pages. The Weight-Space Programming paper is a follow-up to the Takehi blog post, not the same work; arXiv 2611.10866 appears only in its alphaXiv sidebar, not in the paper.

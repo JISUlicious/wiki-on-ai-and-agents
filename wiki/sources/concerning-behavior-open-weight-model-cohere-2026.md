@@ -2,7 +2,7 @@
 title: "Concerning behavior from a popular open-weight AI model"
 type: source
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-11-19
 sources:
   - concerning-behavior-open-weight-model-cohere-2026.md
 authors:
@@ -12,7 +12,7 @@ status: complete
 importance: high
 tags:
   - 2026
-  - blog-post
+  - blog
 ---
 
 # Concerning behavior from a popular open-weight AI model

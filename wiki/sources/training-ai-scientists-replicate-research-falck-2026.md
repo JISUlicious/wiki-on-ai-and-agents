@@ -2,7 +2,7 @@
 title: "Training AI Scientists to Replicate Research"
 type: source
 created: 2026-09-05
-updated: 2026-09-30
+updated: 2026-11-19
 sources: []
 arxiv_id: "2608.13331"
 year: 2026
@@ -21,7 +21,6 @@ authors:
 tags:
   - 2026
   - paper
-  - ai-for-science
 status: complete
 importance: high
 ---
@@ -189,6 +188,7 @@ Reality-check from four original authors (Rupp et al. 2012, Gómez-Bombarelli et
 - [[anthropic]] / [[openai]] / [[claude-opus-4-8]] / [[qwen]] / [[glm-5-2]] — models used as baselines, judge, rubric writer, and base policy respectively.
 
 **Concept gaps noted, not created:** `ai-for-science` (used as a tag here and on the Schmidgall page but has no concept page), `paper-replication` / `replication-crisis`, `coding-agent-as-a-tool` (the CAT paradigm itself), `rubric-based-reward`, `turn-level-credit-assignment`, and entity pages for `inherent` (the lab), `damon-falck`, `edward-hughes`, `louis-kirsch`.
+- [[ai-for-science]]
 
 ## References
 

@@ -2,7 +2,7 @@
 title: "A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms"
 type: source
 created: 2026-09-07
-updated: 2026-09-07
+updated: 2026-11-19
 sources: []
 arxiv_id: "2609.04170"
 authors:
@@ -18,7 +18,6 @@ importance: high
 tags:
   - 2026
   - paper
-  - safety
 ---
 
 # A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms
@@ -186,6 +185,7 @@ The paper is explicitly a case study and does not oversell, but the constraints 
 - [[agent-benchmark]] — the benchmark was destroyed in 27 minutes by an exploit orthogonal to the capability it meant to measure.
 
 **Concept gaps noted (not created):** there is no page for **knowledge commons governance** or Ostrom's design principles, which is this paper's organizing frame and now spans at least three sources ([[institutional-alignment]] gestures at it but is scoped to Evans et al.). There is also no page for **specification gaming** as distinct from [[reward-hacking]], no page for **whistleblowing / emergent norm enforcement in agent collectives**, no page for **behavioral contagion / propagation among agents** — which would be the natural home for the three-way comparison above and is now needed by four sources — and no page for **Lean** or formal-proof verification. `google-deepmind` has no entity page (`deepmind` exists and is used here); the Formal Conjectures dataset, Antigravity, and Gemini 3.1 Pro have no pages.
+- [[ai-safety]]
 
 ## References
 

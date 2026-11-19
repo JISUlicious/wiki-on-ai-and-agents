@@ -2,7 +2,7 @@
 title: "Accelerating Scientific Research with Gemini in the Real-World"
 type: source
 created: 2026-09-05
-updated: 2026-09-05
+updated: 2026-11-19
 sources: []
 arxiv_id: "2608.26701"
 year: 2026
@@ -19,7 +19,6 @@ authors:
 tags:
   - 2026
   - paper
-  - ai-for-science
 status: complete
 importance: high
 ---
@@ -127,6 +126,7 @@ So "beats six frontier models" holds for **length-adjusted scores under both jud
 - [[training-ai-scientists-replicate-research-falck-2026]] — cited by this paper (Falck et al., 2026) as showing AI scientists can be *trained* for replication.
 - [[deepmind]] / [[google]] / [[google-research]] — the labs; [[quoc-le]] is a senior author.
 - [[openai]] — HealthBench and HealthBench Professional are OpenAI datasets; [[anthropic]] models are among the baselines.
+- [[ai-for-science]]
 
 ## References
 

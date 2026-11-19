@@ -2,7 +2,7 @@
 title: "Lean Formalization of the Classification of Finite Simple Groups"
 type: source
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-11-19
 sources:
   - lean-formalization-cfsg-axiom-2026.md
 authors:
@@ -15,7 +15,7 @@ status: complete
 importance: high
 tags:
   - 2026
-  - blog-post
+  - blog
 ---
 
 # Lean Formalization of the Classification of Finite Simple Groups

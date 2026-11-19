@@ -53,7 +53,7 @@ Google announces **[[gemini-1-5|Gemini 1.5]]**, one week after Gemini 1.0 Ultra 
 
 | Date | Milestone |
 |---|---|
-| March 2023 | [[gpt-4|GPT-4]]: 8K, with 32K |
+| March 2023 | [[gpt-4\|GPT-4]]: 8K, with 32K |
 | July 2023 | Lost in the Middle shows position effects |
 | Feb 2024 | **Gemini 1.5 Pro**: 128K standard, 1M preview, 10M in research |
 | later | Claude 1M variants, see [[long-context-llm]] |

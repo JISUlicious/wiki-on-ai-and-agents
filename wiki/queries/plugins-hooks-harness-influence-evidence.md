@@ -23,9 +23,9 @@ Evidence for [[ai-agent-influence-graph]]. **Confirmed** means the later side's 
 
 | Product | First code | Public | Wiki before this check |
 |---|---|---|---|
-| [[pi-mono|Pi]] | monorepo 2025-08-09; coding agent 2025-10-17 | npm 2025-10-22; write-up 2025-11-30 | 2024-12-01, no support found |
-| [[hermes-agent|Hermes Agent]] | 2025-07-22 | launch 2026-02-25/26, secondary only; first tag 2026-03-12 | 2025 |
-| [[openclaw|OpenClaw]] | 2025-11-24 as Warelay | names: Clawdis 2025-12-03, Clawdbot 2026-01-04, Moltbot 2026-01-27, OpenClaw 2026-01-30 | 2025 |
+| [[pi-mono\|Pi]] | monorepo 2025-08-09; coding agent 2025-10-17 | npm 2025-10-22; write-up 2025-11-30 | 2024-12-01, no support found |
+| [[hermes-agent\|Hermes Agent]] | 2025-07-22 | launch 2026-02-25/26, secondary only; first tag 2026-03-12 | 2025 |
+| [[openclaw\|OpenClaw]] | 2025-11-24 as Warelay | names: Clawdis 2025-12-03, Clawdbot 2026-01-04, Moltbot 2026-01-27, OpenClaw 2026-01-30 | 2025 |
 
 Commits are listed in [[agent-products-repo-history-2026]].
 
@@ -44,21 +44,21 @@ Commits are listed in [[agent-products-repo-history-2026]].
 | ACP → Hermes, OpenClaw | Confirmed | Support | `features/acp.md`; `docs/cli/acp.md`. Not found for Pi |
 | AGENTS.md → all three | Confirmed | Support | Zechner post; Hermes context files; OpenClaw `docs/concepts/agent.md` |
 | ReAct, Aider → any of the three | Not found | | Aider appears only in passing in Hermes; a "ReAct" search of Hermes drowned in React matches, so that one is inconclusive |
-| [[gepa-agrawal-2025|GEPA]] → Hermes ecosystem | Confirmed for a separate repo | Skill optimizer | [[hermes-agent-self-evolution-nous-2026]]. Not shown for the built-in learning loop |
+| [[gepa-agrawal-2025\|GEPA]] → Hermes ecosystem | Confirmed for a separate repo | Skill optimizer | [[hermes-agent-self-evolution-nous-2026]]. Not shown for the built-in learning loop |
 
 ## Plugin, hook and callback cases
 
 | Date | Case | Source |
 |---|---|---|
 | 2023-01-04 | LangChain callbacks | [[langchain-callbacks-middleware-history]] |
-| 2023-03-23 | [[chatgpt-plugins|ChatGPT plugins]] | Wiki. Tool extension, not lifecycle hooks |
+| 2023-03-23 | [[chatgpt-plugins\|ChatGPT plugins]] | Wiki. Tool extension, not lifecycle hooks |
 | 2025-03-11 | OpenAI Agents SDK lifecycle hooks | [[langchain-callbacks-middleware-history]] |
 | 2025-06-30 | Claude Code hooks | [[claude-code-hooks-origin-2025]] |
 | 2025-09-07 | LangChain middleware commit (GA 2025-10-22) | [[langchain-callbacks-middleware-history]] |
 | 2025-10-09 | Claude Code plugins | [[hooks-in-modern-agents]] |
 | 2025-12-09 | Pi hooks | [[agent-products-repo-history-2026]] |
 | 2026-02-15 | Hermes hooks | [[agent-products-repo-history-2026]] |
-| 2026-10-01 | [[claude-code-mods|Claude Code mods]] | [[claude-code-changelog-2026]] |
+| 2026-10-01 | [[claude-code-mods\|Claude Code mods]] | [[claude-code-changelog-2026]] |
 
 **No inheritance between vendors is documented**, so these edges are Unconfirmed. Two links within one vendor are stated: LangChain's middleware post names its earlier pre- and post-model hooks, and Claude Code's changelog credits user issue #712. For Claude Code hooks, the stated origin is users and the core team.
 

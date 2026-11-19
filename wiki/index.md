@@ -7,7 +7,7 @@ updated: 2026-11-19
 
 # Wiki Index
 
-A catalog of all pages in this wiki, organized by category. The wiki currently covers 826 sources, 258 entities, 388 concepts, 10 comparisons, 31 queries.
+A catalog of all pages in this wiki, organized by category. The wiki currently covers 826 sources, 259 entities, 392 concepts, 10 comparisons, 31 queries.
 
 ## Entities
 
@@ -209,6 +209,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[daniel-kahneman]] — Psychologist; *Thinking, Fast and Slow* (2011) popularized System 1 / System 2
 
 ### Organizations
+- [[block]] — company that created the goose agent; goose now under AAIF / Linux Foundation governance
 - [[anthropic]] — Founded 2021 by Amodei et al.; Claude family
 - [[openai]] — Source of GPT family, ChatGPT, the OpenAI API
 - [[google]] — Parent of Google Research / DeepMind / Brain
@@ -309,6 +310,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 ## Concepts
 
 ### Core architectures and components
+- [[multi-token-prediction]] — predicting several future tokens per position (DeepSeek-V3 MTP module); doubles as speculative drafts
 - [[transformer-architecture]] — The architectural pattern: attention-only sequence model
 - [[decoder-only-transformer]] — The dominant variant for modern LLMs
 - [[mixture-of-experts]] — Sparse expert routing; decouples total capacity from per-token compute (active vs total params)
@@ -376,6 +378,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[process-reward-model]] — Step-level reward or verifier (Lightman 2023: 78.2% vs ORM 72.4% on MATH)
 
 ### Capabilities and prompting
+- [[compositional-generalization]] — combining known pieces in unseen combinations; with length generalization, the main OOD shift for reasoning
 - [[in-context-learning]] — Learning from prompt examples (GPT-3)
 - [[reasoning]] — Umbrella: multi-step inference, from CoT to RL-trained reasoning models
 - [[code-generation]] — Producing source code from specs; HumanEval/SWE-bench
@@ -401,6 +404,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[gepa]] — Genetic-Pareto reflective prompt evolution; beats GRPO on 5 of 6 tasks with up to 35× fewer rollouts
 
 ### Agents, tools, and orchestration
+- [[ai-for-science]] — LLMs and agents doing research work: literature, hypotheses, experiments, proofs
 - [[repo-map]] — Ranked codebase summary as context
 - [[self-rag]]
 - [[corrective-rag]]
@@ -695,6 +699,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 
 
 ### Behavior, safety, interpretability
+- [[pac-bayes]] — generalisation bounds; compression-based form used to certify LLM safety judges
 - [[hallucination]] — Confident fabrication
 - [[hallucination-detection]] — Detecting/localizing hallucinated content; single-step LLM-judge vs process-based (PROBE) framings
 - [[mechanistic-interpretability]] — Reverse-engineering trained networks

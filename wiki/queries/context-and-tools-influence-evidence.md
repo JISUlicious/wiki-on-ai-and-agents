@@ -22,17 +22,17 @@ Continues [[ai-agent-influence-graph]] with the same grading. Page numbers are P
 | Item | Date | Source |
 |---|---|---|
 | [[bm25]] | 1995 cited form (Robertson et al., via Toolformer) | [[bm25]] |
-| [[drqa-chen-2017|DrQA]] | 2017-03 | [arXiv:1704.00051](https://arxiv.org/abs/1704.00051) |
+| [[drqa-chen-2017\|DrQA]] | 2017-03 | [arXiv:1704.00051](https://arxiv.org/abs/1704.00051) |
 | [[realm]] | 2020-02 | [arXiv:2002.08909](https://arxiv.org/abs/2002.08909) |
 | [[dpr]] | 2020-04 | [arXiv:2004.04906](https://arxiv.org/abs/2004.04906) |
 | [[rag]] | 2020-05 | [arXiv:2005.11401](https://arxiv.org/abs/2005.11401) |
-| [[openai-codex|Codex]] | 2021-07 | [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) |
+| [[openai-codex\|Codex]] | 2021-07 | [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) |
 | [[github-copilot]] | 2021-06 | [GitHub](https://github.blog/2021-06-29-introducing-github-copilot-ai-pair-programmer/) |
 | [[retro]] | 2021-12 | [arXiv:2112.04426](https://arxiv.org/abs/2112.04426) |
 | [[mrkl]] | 2022-05 | [arXiv:2205.00445](https://arxiv.org/abs/2205.00445) |
 | [[talm]] | 2022-05 | [arXiv:2205.12255](https://arxiv.org/abs/2205.12255) |
 | [[atlas]] | 2022-08 | [arXiv:2208.03299](https://arxiv.org/abs/2208.03299) |
-| [[pal-gao-2023|PAL]] | 2022-11 | [arXiv:2211.10435](https://arxiv.org/abs/2211.10435) |
+| [[pal-gao-2023\|PAL]] | 2022-11 | [arXiv:2211.10435](https://arxiv.org/abs/2211.10435) |
 | [[llamaindex]] | 2022-11 (repo) | [GitHub](https://github.com/run-llama/llama_index) |
 | [[hyde]] | 2022-12 | [arXiv:2212.10496](https://arxiv.org/abs/2212.10496) |
 | [[code-interpreter]] | 2023-03 | [OpenAI](https://openai.com/blog/chatgpt-plugins) |
@@ -49,7 +49,7 @@ Continues [[ai-agent-influence-graph]] with the same grading. Page numbers are P
 | [[late-chunking]] | 2024-09 | [arXiv:2409.04701](https://arxiv.org/abs/2409.04701) |
 | [[contextual-retrieval]] | 2024-09 | [Anthropic](https://www.anthropic.com/engineering/contextual-retrieval) |
 | Writing tools guide | 2025-09 | [Anthropic](https://www.anthropic.com/engineering/writing-tools-for-agents) |
-| [[effective-context-engineering-anthropic-2025|Anthropic context engineering]] | 2025-09 | [[effective-context-engineering-anthropic-2025]] |
+| [[effective-context-engineering-anthropic-2025\|Anthropic context engineering]] | 2025-09 | [[effective-context-engineering-anthropic-2025]] |
 | [[programmatic-tool-calling]], [[tool-search]] | 2025-11 | [Anthropic](https://www.anthropic.com/engineering/advanced-tool-use) |
 | [[llm-wiki]] | 2026-04 | [Gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) |
 

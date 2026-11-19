@@ -2,7 +2,7 @@
 title: RL Environment Synthesis
 type: concept
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-11-19
 sources:
   - autogym-blueprint-first-verifiable-agent-gyms-noronha-2026.md
   - vera-verifiable-environments-agentic-co-evolution-liu-2026.md
@@ -17,7 +17,6 @@ status: draft
 importance: high
 tags:
   - 2026
-  - agent
 ---
 
 # RL Environment Synthesis
@@ -56,3 +55,4 @@ tags:
 ## Related
 
 - [[agentic-rl]] · [[harnessed-agentic-rl]] · [[verifier]] · [[agent-skills]] · [[swe-gym]] · [[recursive-self-improvement]] · [[self-improving-agent]]
+- [[llm-agent]]

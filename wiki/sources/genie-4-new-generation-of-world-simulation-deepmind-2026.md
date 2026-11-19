@@ -2,7 +2,7 @@
 title: "Genie 4: A New Generation of World Simulation"
 type: source
 created: 2026-10-30
-updated: 2026-10-30
+updated: 2026-11-19
 sources:
   - genie-4-new-generation-of-world-simulation-deepmind-2026.md
 authors:
@@ -17,7 +17,7 @@ status: complete
 importance: high
 tags:
   - 2026
-  - blog-post
+  - blog
 ---
 
 # Genie 4: A New Generation of World Simulation

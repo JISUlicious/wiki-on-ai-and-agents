@@ -2,12 +2,14 @@
 title: "Pi, Hermes Agent and OpenClaw: repository history"
 type: source
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-19
 sources: []
 year: 2026
 url: https://github.com/openclaw/openclaw
 tags:
   - 2026
+status: complete
+importance: medium
 ---
 
 # Pi, Hermes Agent and OpenClaw: repository history

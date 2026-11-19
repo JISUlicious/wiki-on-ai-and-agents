@@ -2,7 +2,7 @@
 title: "Harness engineering: leveraging Codex in an agent-first world"
 type: source
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-19
 sources: []
 authors:
   - Ryan Lopopolo
@@ -11,6 +11,7 @@ url: https://openai.com/index/harness-engineering/
 status: draft
 tags:
   - 2026
+importance: medium
 ---
 
 # Harness engineering: leveraging Codex in an agent-first world

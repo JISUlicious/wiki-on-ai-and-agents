@@ -2,7 +2,7 @@
 title: Context Compaction
 type: concept
 created: 2026-10-29
-updated: 2026-11-17
+updated: 2026-11-19
 sources:
   - context-language-models-shao-2026.md
   - autocompact-learning-when-to-compact-zhang-2026.md
@@ -18,7 +18,6 @@ status: draft
 importance: high
 tags:
   - 2026
-  - agent
 ---
 
 # Context Compaction
@@ -55,6 +54,7 @@ Any edit to the prefix invalidates the [[kv-cache]] after it, so the surviving s
 ## Related
 
 - [[context-engineering]] · [[agentic-context-engineering]] · [[memory-management]] · [[context-rot]] · [[long-context-llm]] · [[kv-cache-eviction]] · [[subagents]]
+- [[llm-agent]]
 
 ## Newer evidence (2026-11-10 sweep)
 

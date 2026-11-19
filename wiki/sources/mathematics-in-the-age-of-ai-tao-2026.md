@@ -2,7 +2,7 @@
 title: "Mathematics in the age of AI"
 type: source
 created: 2026-09-05
-updated: 2026-09-30
+updated: 2026-11-19
 sources: []
 arxiv_id: "2608.16753"
 venue: Submitted to the Proceedings of the ICM 2026
@@ -12,7 +12,6 @@ year: 2026
 tags:
   - 2026
   - essay
-  - ai-for-science
 status: complete
 importance: high
 ---
@@ -158,6 +157,7 @@ Worth being explicit, since the title invites over-reading:
 - [[test-time-compute]] — First Proof's "tens to hundreds of dollars per problem" is the cost axis of the capability conjecture, one of Tao's four routinely undisclosed variables.
 
 **Concept and entity gaps noted, not created:** `terence-tao` (person entity — a Fields Medalist with no page despite this essay and *What is good mathematics?*), `ai-for-science` (used as a tag here and on two other 2026 sources with no concept page), `formal-verification` / `proof-assistant` / `lean` (Mathlib, Lean, Rocq, HOL are all referenced and none has a page), `goodharts-law` (arguably distinct from [[reward-hacking]] and cited across several wiki pages), `ucla` (university entity).
+- [[ai-for-science]]
 
 ## References
 

@@ -2,14 +2,13 @@
 title: Embodied Agent
 type: concept
 created: 2026-05-21
-updated: 2026-11-17
+updated: 2026-11-19
 sources:
   - magma-yang-2025.md
   - lingbot-touch-heterogeneous-tactile-representation-han-2026.md
 status: draft
 importance: medium
-tags:
-  - agent
+tags: []
 ---
 
 An **embodied agent** is the physical-world counterpart to a [[computer-use-agent]]: a policy that perceives via cameras / sensors and acts on a robot body or simulated environment with continuous motor commands. Vision-language-action models like [[magma]] aim to unify GUI agents and embodied agents under a single multimodal foundation policy.
@@ -20,6 +19,10 @@ An **embodied agent** is the physical-world counterpart to a [[computer-use-agen
 - [[magma]]'s [[trace-of-mark]] provides motion supervision aligned with this setting
 
 Related: [[vision-language-action-model]], [[magma]], [[computer-use-agent]], [[trace-of-mark]]
+
+## Related
+
+- [[llm-agent]]
 
 ## References
 - [[magma-yang-2025]]

@@ -23,12 +23,12 @@ Evidence for a graph of how AI agents developed, from classical agents to 2026. 
 |---|---|---|
 | [[eliza]] | 1966-01 | [CACM](https://web.stanford.edu/class/cs124/p36-weizenabaum.pdf) |
 | [[strips]] | 1971 (paper not read) | [IJCAI](https://mlanthology.org/ijcai/1971/fikes1971ijcai-strips) |
-| [[bdi-agent|BDI (Rao & Georgeff)]] | 1995 | [ICMAS](https://www.aaai.org/Papers/ICMAS/1995/ICMAS95-042.pdf) |
-| [[intelligent-agent|AIMA 1st ed.]] | 1995 (not from a primary source) | [[intelligent-agent]] |
+| [[bdi-agent\|BDI (Rao & Georgeff)]] | 1995 | [ICMAS](https://www.aaai.org/Papers/ICMAS/1995/ICMAS95-042.pdf) |
+| [[intelligent-agent\|AIMA 1st ed.]] | 1995 (not from a primary source) | [[intelligent-agent]] |
 | [[word2vec]] | 2013-01 | [arXiv:1301.3781](https://arxiv.org/abs/1301.3781) |
 | [[seq2seq]] | 2014-09 | [arXiv:1409.3215](https://arxiv.org/abs/1409.3215) |
-| [[attention-mechanism|Attention]] | 2014-09 | [arXiv:1409.0473](https://arxiv.org/abs/1409.0473) |
-| [[rlhf|RLHF]] | 2017-06 | [arXiv:1706.03741](https://arxiv.org/abs/1706.03741) |
+| [[attention-mechanism\|Attention]] | 2014-09 | [arXiv:1409.0473](https://arxiv.org/abs/1409.0473) |
+| [[rlhf\|RLHF]] | 2017-06 | [arXiv:1706.03741](https://arxiv.org/abs/1706.03741) |
 | [[transformer]] | 2017-06 | [arXiv:1706.03762](https://arxiv.org/abs/1706.03762) |
 | [[gpt-1]] | 2018-06 | [OpenAI PDF](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf) |
 | [[gpt-2]] | 2019-02 | [OpenAI PDF](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf) |
@@ -51,7 +51,7 @@ Evidence for a graph of how AI agents developed, from classical agents to 2026. 
 | [[langgraph]] | 2024-01 | [LangChain](https://blog.langchain.com/langgraph/) |
 | [[devin]] | 2024-03 | [Cognition](https://cognition.ai/blog/introducing-devin) |
 | [[swe-agent]] | 2024-04 (repo), 2024-05 (arXiv) | [arXiv:2405.15793](https://arxiv.org/abs/2405.15793) |
-| [[computer-use-agent|Claude computer use]] | 2024-10 | [Anthropic](https://www.anthropic.com/news/3-5-models-and-computer-use) |
+| [[computer-use-agent\|Claude computer use]] | 2024-10 | [Anthropic](https://www.anthropic.com/news/3-5-models-and-computer-use) |
 | [[mcp]] | 2024-11 | [Anthropic](https://www.anthropic.com/news/model-context-protocol) |
 | [[operator]] | 2025-01 | [OpenAI](https://openai.com/index/introducing-operator/) |
 | [[claude-code]] | 2025-02 | [[claude-code]] |

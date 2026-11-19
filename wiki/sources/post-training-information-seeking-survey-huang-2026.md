@@ -42,9 +42,9 @@ The paper reports no new experiments and no aggregate numbers. Its value is the 
 | Epistemic awareness / retrieval utility | Is acquiring information worth its cost? | CoBRA (tool/no-tool counterfactual margins), s3, Calibrate-then-Act |
 | Information-need formulation | What query expresses the gap? | StepSearch, QREF (refiner only) |
 | Information-space exploration | Where to look next? | MARAG-R1 (multi-retriever coverage), diversity-driven PO |
-| Evidence evaluation | Support, sufficiency, source reliability | [[corrective-rag|CRAG]], RLSeek, S2G-RAG, AuthorityBench |
-| Evidence integration / belief revision | How evidence updates conclusions | RAFT, GuarantRAG (DPO), CARE, [[memory-r1|Memory-R1]] |
-| Adaptive search control | Continue, reformulate, verify, switch, or stop | [[self-rag|Self-RAG]], [[search-r1|Search-R1]], AutoSearch, AnySearch |
+| Evidence evaluation | Support, sufficiency, source reliability | [[corrective-rag\|CRAG]], RLSeek, S2G-RAG, AuthorityBench |
+| Evidence integration / belief revision | How evidence updates conclusions | RAFT, GuarantRAG (DPO), CARE, [[memory-r1\|Memory-R1]] |
+| Adaptive search control | Continue, reformulate, verify, switch, or stop | [[self-rag\|Self-RAG]], [[search-r1\|Search-R1]], AutoSearch, AnySearch |
 
 **How it is learned** (Table 2 compares 9 representative methods):
 - Signals range from demonstrations ([[supervised-fine-tuning|SFT]]) to terminal [[outcome-based-reward|outcome rewards]] (Search-R1) to behavior-specific rewards (CoBRA margins, StepSearch information gain plus redundancy penalty) to preferences (GuarantRAG via [[dpo|DPO]]).

@@ -2,7 +2,7 @@
 title: ProgramBench
 type: concept
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-11-19
 sources:
   - agensh-scaling-organizational-intelligence-1024-agents-zhan-2026.md
   - gitswarm-decentralized-compounding-inference-shah-2026.md
@@ -13,7 +13,6 @@ status: draft
 importance: medium
 tags:
   - 2026
-  - agent
 ---
 
 # ProgramBench
@@ -46,3 +45,4 @@ The spread itself is the lesson: frontier models score in the high 70s in Kimi K
 ## Related
 
 - [[agent-benchmark]] · [[multi-agent]] · [[agentic-harness-engineering]] · [[terminal-bench]] · [[swe-bench-verified]]
+- [[llm-agent]]

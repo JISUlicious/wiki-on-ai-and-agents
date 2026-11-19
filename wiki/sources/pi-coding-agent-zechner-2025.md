@@ -2,7 +2,7 @@
 title: "What I learned building an opinionated and minimal coding agent"
 type: source
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-19
 sources:
   - pi-coding-agent-zechner-2025.html
 authors:
@@ -11,6 +11,8 @@ year: 2025
 url: https://mariozechner.at/posts/2025-11-30-pi-coding-agent/
 tags:
   - 2025
+status: complete
+importance: medium
 ---
 
 # What I learned building an opinionated and minimal coding agent

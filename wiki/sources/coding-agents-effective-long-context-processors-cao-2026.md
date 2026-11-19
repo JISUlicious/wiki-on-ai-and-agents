@@ -2,7 +2,7 @@
 title: "Coding Agents are Effective Long-Context Processors"
 type: source
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-11-19
 sources:
   - coding-agents-effective-long-context-processors-cao-2026.md
 arxiv_id: "2603.20432"
@@ -39,7 +39,7 @@ Used as a general interface across long-context reasoning, retrieval-augmented g
 
 ## Concepts & entities
 
-[[long-context-llm]] · [[code-as-harness]] · [[llm-agent]] · [[retrieval-augmented-generation]] · [[attention-mechanism|attention]] · [[tool-use]] · open domain question answering · [[context-window]]
+[[long-context-llm]] · [[code-as-harness]] · [[llm-agent]] · [[retrieval-augmented-generation]] · [[attention-mechanism|attention]] · [[tool-use]] · open domain question answering · [[long-context-llm|context window]]
 
 ## References
 

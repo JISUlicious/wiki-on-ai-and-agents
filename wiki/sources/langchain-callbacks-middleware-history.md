@@ -2,12 +2,14 @@
 title: "LangChain callbacks and middleware: first commits"
 type: source
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-19
 sources: []
 year: 2025
 url: https://www.langchain.com/blog/agent-middleware
 tags:
   - 2025
+status: complete
+importance: medium
 ---
 
 # LangChain callbacks and middleware: first commits
