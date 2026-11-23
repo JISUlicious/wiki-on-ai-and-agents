@@ -2,7 +2,7 @@
 title: Indirect Prompt Injection
 type: concept
 created: 2026-05-14
-updated: 2026-10-07
+updated: 2026-11-23
 sources:
   - greshake-indirect-injection-2023.md
 builds-on: "[[prompt-injection]]"
@@ -59,3 +59,7 @@ As of the 2024 OWASP LLM Top 10, prompt injection (direct + indirect) is the top
 ## Lineage sources
 
 - [[function-calling-api-updates-openai-2023]] — OpenAI's 2023 warning: untrusted tool output can instruct the model
+
+## Related 2026 sources
+
+- [[safe-personal-rsi-personal-agent-updates-pei-2026]] — 29-case email/calendar/health/marketplace injection suite used to vet an agent's self-updates

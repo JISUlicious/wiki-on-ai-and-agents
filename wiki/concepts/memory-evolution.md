@@ -2,7 +2,7 @@
 title: Memory Evolution
 type: concept
 created: 2026-05-16
-updated: 2026-05-16
+updated: 2026-11-23
 sources:
   - a-mem-xu-2025.md
 status: draft
@@ -26,3 +26,7 @@ This breaks the **append-only** assumption that underlies most prior LLM-agent m
 ## References
 
 - [[a-mem-xu-2025]]
+
+## Related 2026 sources
+
+- [[self-improvement-memory-continual-rsi-yu-2026]] — memory for the harness optimizer (edits, rationale, outcomes) rather than for the task policy

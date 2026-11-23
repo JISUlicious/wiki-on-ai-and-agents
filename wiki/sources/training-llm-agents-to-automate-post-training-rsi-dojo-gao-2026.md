@@ -2,7 +2,7 @@
 title: "Training LLM Agents to Automate LLM Post-Training with RSI-Dojo"
 type: source
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-11-23
 sources:
   - training-llm-agents-to-automate-post-training-rsi-dojo-gao-2026.md
 tags:
@@ -58,3 +58,7 @@ The authors ran on weaker GPUs than PostTrainBench requires, pre-downloaded data
 - [arXiv:2611.03698](https://arxiv.org/abs/2611.03698)
 
 See also: [[posttrainbench]] (concept page).
+
+## Related 2026 sources
+
+- [[autorl-multi-agent-autonomous-rl-tang-2026]] — agents automating post-training; AutoRL intervenes inside one run rather than across experiments

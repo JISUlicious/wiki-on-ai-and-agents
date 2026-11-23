@@ -2,12 +2,12 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-11-19
+updated: 2026-11-23
 ---
 
 # Wiki Index
 
-A catalog of all pages in this wiki, organized by category. The wiki currently covers 827 sources, 261 entities, 393 concepts, 10 comparisons, 31 queries.
+A catalog of all pages in this wiki, organized by category. The wiki currently covers 837 sources, 261 entities, 393 concepts, 10 comparisons, 31 queries.
 
 ## Entities
 
@@ -962,6 +962,19 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[context-engineering-lessons-manus-ji-2025]] — Lessons from building Manus (2025-07-18)
 - [[crewai-readme-2026]] — CrewAI README
 - [[autogpt-readme-2026]] — AutoGPT README
+
+### Newsletter sweep 2026-11-23
+**NLP Newsletter — Top AI Papers of the Week (Nov 22)**
+- [[self-improvement-memory-continual-rsi-yu-2026]] — Self-Improvement Memory: the harness optimizer keeps problem-grouped edits with rationale and predicted vs observed outcomes; beats harness-only continuation in all 6 cross-dataset and 4 Opus→Gemini settings (arXiv 2611.18856, Google Cloud AI / DeepMind / Penn State)
+- [[guard-regret-guided-recursive-self-improvement-zhang-2026]] — GUARD: grader-free harness RSI with pre-execution self-checks and a non-regression gate; 80.8% on 43 SDK tasks (+8.9 pts, 54.5% fewer tokens than Meta-Harness) (arXiv 2611.23476, Google Cloud)
+- [[safe-personal-rsi-personal-agent-updates-pei-2026]] — admission gate for a personal assistant's prompt updates; rejects 20 of 21 risky updates, an admitted repair cuts attack violations 10.7% → 0% (arXiv 2611.23651, Kicker team / CMU / UCSD / Berkeley)
+- [[do-llm-agents-need-to-be-told-how-to-self-improve-sundaram-2026]] — frozen models with tools and a budget build their own self-improvement loop on self-made games; gains transfer to ARC-AGI-3 (+21%) (arXiv 2611.23219, MIT CSAIL / Tübingen)
+- [[autorl-multi-agent-autonomous-rl-tang-2026]] — agents supervise and patch a live RL run; Qwen3-4B AIME24 46.7 → 66.7, a 14.7-day coding-agent run survives 11 failures (arXiv 2611.17790, Meituan et al.)
+- [[efficientskill-token-efficient-agents-shah-2026]] — learn a skill for accuracy, then prune it for tokens; output tokens down on 11/12 configs (up to 80%) while accuracy rises (arXiv 2611.19823, Google / Purdue)
+- [[compoundingkernel-self-improving-kernels-qu-2026]] — 1,000+ agents write GPU kernels by archive-guided search; #1 on SOL-ExecBench L1/L2/Quantization (B200), 4.40× over baseline (arXiv 2611.19230, Amazon)
+- [[interpretable-weight-space-programming-mehta-2026]] — iWSP: an agent hand-writes interpretable transformer and brain-encoding weights; Opus 5.5 solves 13 algorithmic tasks at 100% with a median of 166 parameters (arXiv 2611.18114, Microsoft Research et al.)
+- [[against-all-likelihood-lopez-paz-2026]] — essay: maximum likelihood is neither necessary nor sufficient for truth; truth as invariance across environments (arXiv 2611.09385, FAIR at Meta)
+- [[qda-llm-quantization-design-agents-li-2026]] — an agent designs PTQ recipes scored by KL on hidden traces; beats the best public recipe by 0.9–2.2 pts, 98.3% of FP8 at NVFP4 on GLM-5.3-Flash (arXiv 2611.23388, MIT / NVIDIA)
 
 ### Newsletter sweep 2026-11-19
 **alphaXiv weekly digest (Nov 18)**

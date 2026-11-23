@@ -2,7 +2,7 @@
 title: "JAXBench: Benchmarking Autonomous TPU Kernel Optimization"
 type: source
 created: 2026-08-05
-updated: 2026-08-05
+updated: 2026-11-23
 sources:
   - jaxbench-tpu-kernel-optimization-tschand-2026.md
 arxiv_id: "2607.20466"
@@ -82,3 +82,7 @@ Autocomp reaches roughly **77% of the hand-tuned geomean**, exceeding Tokamax on
 ## References
 
 - [arXiv:2607.20466](https://arxiv.org/abs/2607.20466)
+
+## Related 2026 sources
+
+- [[compoundingkernel-self-improving-kernels-qu-2026]] — GPU counterpart: agentic kernel search on Blackwell

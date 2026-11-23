@@ -2,7 +2,7 @@
 title: Agent Skills (Anthropic)
 type: concept
 created: 2026-05-16
-updated: 2026-11-17
+updated: 2026-11-23
 sources:
   - anthropic-agent-skills-2025.md
   - anthropic-engineering-skills-2025.md
@@ -200,3 +200,4 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - [[babyagi-variants-nakajima-2023]] — BabyFoxAGI's chainable 'skills' (2023)
 - [[adk-optimize-docs-2026]] — ADK optimizes skill instructions with GEPA
 - [[claude-code-mods-docs-2026]] — official comparison: mods vs settings hooks vs skills vs MCP
+- [[efficientskill-token-efficient-agents-shah-2026]] — moving code into workspace utilities removes its prompt-token cost; bloated skills cause stalled loops

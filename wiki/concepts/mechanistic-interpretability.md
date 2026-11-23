@@ -2,7 +2,7 @@
 title: Mechanistic Interpretability
 type: concept
 created: 2026-05-13
-updated: 2026-11-19
+updated: 2026-11-23
 sources:
   - emotion-concepts-anthropic-2026.md
   - neuron-explorer-lyramakesmusic-2026.md
@@ -83,3 +83,4 @@ Surfaced via newsletter ingests; see [[index]].
 - [[weight-space-programming-takehi-2026]] — [[weight-space-programming|Weight-Space Programming]]: GPT-6 Astra reads small networks' weights (finding induction heads unprompted) and removes a looping direction from Qwen3.5-0.8B; failed to read sycophancy from weights alone
 - [[qwen-scope-sparse-features-development-tools-deng-2026]]: Qwen-Scope, an open SAE suite for Qwen3/3.5 framed as model-development tooling rather than post-hoc analysis
 - **Survey (Nov 2026):** [[understanding-ai-from-the-inside-mi-safety-barez-2026]] — five evaluation dimensions (attribution faithfulness, completeness, stability, causal validity, human interpretability), six research orientations, and the claim that MI's safety value is largely untested.
+- [[interpretable-weight-space-programming-mehta-2026]] — models interpretable by construction (hand-written weights) instead of explained after training

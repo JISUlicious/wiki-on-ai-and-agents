@@ -2,7 +2,7 @@
 title: SKILL.md Format (Agent Skills)
 type: concept
 created: 2026-05-14
-updated: 2026-11-04
+updated: 2026-11-23
 sources:
   - claude-code.md
   - opencode.md
@@ -107,3 +107,4 @@ The trade-off: skills are *prompt-engineering artifacts*, not executable code. T
 - [[skill2env-capability-oriented-environment-synthesis-allspark-2026]] — Skill2Env: 3K public skills hardened into executable tasks; Terminal-Bench 2.1 44.9→58.4 (no distillation control)
 - [[terminal-mac-govijr-github]] — a tool that versions its skill with the binary: `terminal-mac skills get` prints the SKILL.md matching the installed release, so an `AGENTS.md` can point to it instead of copying it
 - [[lessons-from-building-claude-code-how-we-use-skills-shihipar-2026]] — Anthropic's internal skill practice: categories, gotchas sections, trigger-style descriptions, on-demand hooks
+- [[efficientskill-token-efficient-agents-shah-2026]] — SKILL.md shrinks 20–59% in words with no accuracy loss

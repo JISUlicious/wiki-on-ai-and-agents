@@ -2,7 +2,7 @@
 title: "Harness Engineering for Self-Improvement (Lil'Log)"
 type: source
 created: 2026-10-07
-updated: 2026-10-29
+updated: 2026-11-23
 sources:
   - harness-engineering-self-improvement-weng-2026.md
 authors:
@@ -106,3 +106,7 @@ For lineage, it ties the 2023 component model (planning, memory, tools) to the 2
 ## Lineage sources
 
 - [[harness2-recursive-agent-harnessing-xu-2026]] — Harness² takes this post's "Agent = Model + Harness" framing and calls optimizing the harness "harnessing".
+
+## Related 2026 sources
+
+- [[do-llm-agents-need-to-be-told-how-to-self-improve-sundaram-2026]] — puts the self-improvement loop itself under the model's control

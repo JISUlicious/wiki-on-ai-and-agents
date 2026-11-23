@@ -2,7 +2,7 @@
 title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights"
 type: source
 created: 2026-11-03
-updated: 2026-11-19
+updated: 2026-11-23
 sources:
   - weight-space-programming-takehi-2026.md
 authors:
@@ -94,3 +94,7 @@ The evaluation sets were never shown to Astra. Sampling: temperature 0.6, top-p 
 - [Blog post](https://rikiyat.github.io/blog/weight-space-programming/)
 - [Logs](https://github.com/RikiyaT/lm_understand-logs) · [Edited model](https://huggingface.co/RikiyaT/Qwen3.5-0.8B-weight-space-programming) · [Hugging Face demo](https://huggingface.co/spaces/akhaliq/weight-space-programming-demo)
 - [[gpt-6-astra-edits-qwen-weights-runtimewire-2026]]
+
+## Related 2026 sources
+
+- [[interpretable-weight-space-programming-mehta-2026]] — follow-up that cites this post as the origin of WSP and adds an interpretability requirement

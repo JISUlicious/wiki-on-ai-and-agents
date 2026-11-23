@@ -2,7 +2,7 @@
 title: Autoregressive Language Modeling
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-11-23
 sources:
   - gpt-1-radford-2018.md
 status: complete
@@ -42,3 +42,7 @@ Autoregressive LMs naturally generate text by sampling token-by-token from the l
 ## References
 
 - [[gpt-1-radford-2018]]
+
+## Related 2026 sources
+
+- [[against-all-likelihood-lopez-paz-2026]] — essay critiquing the maximum-likelihood next-token objective as a criterion for truth

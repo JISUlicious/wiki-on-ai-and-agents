@@ -2,7 +2,7 @@
 title: "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses"
 type: source
 created: 2026-09-30
-updated: 2026-10-29
+updated: 2026-11-23
 sources:
   - rrsi-regularized-recursive-self-improvement-agent-harnesses-xia-2026.md
 arxiv_id: "2609.24972"
@@ -82,3 +82,8 @@ The trade is explicit: **RRSI posts the smallest evolve-set gain of any evolved 
 
 - [arXiv:2609.24972](https://arxiv.org/abs/2609.24972)
 - Baselines: Meta-Harness (Lee et al.), AHE (Lin et al., arXiv:2604.25850), TTHE (Nie et al.), HarnessX (Chen et al., arXiv:2606.14249).
+
+## Related 2026 sources
+
+- [[self-improvement-memory-continual-rsi-yu-2026]] — reuses RRSI's environments; RRSI keeps edit histories, SIM keeps problem-grouped outcomes
+- [[guard-regret-guided-recursive-self-improvement-zhang-2026]] — uses RRSI as a baseline; RRSI ends below the base agent on Drift Gauntlet (67.9% vs 69.9%)

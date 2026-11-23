@@ -2,7 +2,7 @@
 title: AI for Science
 type: concept
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-11-23
 sources:
   - accelerating-scientific-research-gemini-real-world-schmidgall-2026.md
   - training-ai-scientists-replicate-research-falck-2026.md
@@ -27,3 +27,7 @@ Using LLMs and agents to do parts of research: reading literature, forming hypot
 - [[accelerating-scientific-research-gemini-real-world-schmidgall-2026]]
 - [[training-ai-scientists-replicate-research-falck-2026]]
 - [[mathematics-in-the-age-of-ai-tao-2026]]
+
+## Related 2026 sources
+
+- [[interpretable-weight-space-programming-mehta-2026]] — agent-built interpretable encoding models for visual cortex, language fMRI (found a confound) and auditory ECoG

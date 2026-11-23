@@ -2,7 +2,7 @@
 title: NVIDIA
 type: entity
 created: 2026-06-19
-updated: 2026-10-27
+updated: 2026-11-23
 sources:
   - cosmos-3-omnimodal-world-models-for-physical-ai-nvidia-2026.md
   - nemotron-3-super-nvidia-2026.md
@@ -43,3 +43,4 @@ tags:
   - [[sonic]] ([[sonic-supersizing-motion-tracking-luo-2025]]): GEAR's scaled humanoid tracking policy.
 - [[dgx-spark]] — the 128 GB unified-memory desktop. Fits bf16 LoRA of Qwen3.5-35B-A3B after a shard-by-shard loading fix ([[dgx-spark-bf16-lora-qwen3.5-35b-a3b-forum-2026]]).
 - [[gated-delta-networks-yang-2024]] — Gated DeltaNet (NVIDIA, ICLR 2025): the gated delta rule used in Qwen3.8-Flash-Next and the base of KDA
+- [[compoundingkernel-self-improving-kernels-qu-2026]] — tops NVIDIA's SOL-ExecBench boards on the B200

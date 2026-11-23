@@ -2,7 +2,7 @@
 title: Agentic RL
 type: concept
 created: 2026-05-17
-updated: 2026-11-17
+updated: 2026-11-23
 sources:
   - deepseek-r1-2025.md
   - search-r1-jin-2025.md
@@ -59,3 +59,4 @@ Surfaced via newsletter ingests; see [[index]].
 - [[sharpening-tax-in-post-training-oh-2026]] — base models out-cover post-trained ones at pass@128 on agentic benchmarks (36/42 cases)
 - [[logra-low-rank-gradient-sketches-rl-zhang-2026]] — full-weight RL with low-rank gradient sketches; −45.7% memory at 7B
 - [[s3-simple-scaling-of-swarms-jha-2026]] — team-level GRPO advantage (G = 8 team attempts per problem) trains task actions and messaging together; beats matched best-of-N, individual rewards create a public-goods dilemma
+- [[autorl-multi-agent-autonomous-rl-tang-2026]] — process-level agent supervision of RL, including a 14.7-day asynchronous coding-agent RL run

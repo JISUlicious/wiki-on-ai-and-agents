@@ -2,7 +2,7 @@
 title: "Quantization Quality: Perplexity and Capability Preservation"
 type: concept
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-11-23
 sources:
   - accuracy-is-not-all-you-need-dutta-2024.md
   - scaling-laws-for-precision-kumar-2024.md
@@ -158,3 +158,7 @@ This is corroborated from two independent directions:
 ## References
 
 - [[accuracy-is-not-all-you-need-dutta-2024]] · [[multilingual-quantization-marchisio-2024]] · [[long-context-quantization-mekala-2025]] · [[quantization-hurts-reasoning-liu-2025]] · [[scaling-laws-for-precision-kumar-2024]] · [[low-bit-favors-undertrained-ouyang-2024]] · [[give-me-bf16-or-give-me-death-kurtic-2024]]
+
+## Related 2026 sources
+
+- [[qda-llm-quantization-design-agents-li-2026]] — KL from the original model ranks quantized checkpoints in accuracy order 82% of the time (vs 73% for layer-wise error)

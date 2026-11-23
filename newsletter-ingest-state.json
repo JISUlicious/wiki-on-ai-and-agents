@@ -4,7 +4,7 @@
     "contact@alphaxiv.org",
     "nlpnews@substack.com"
   ],
-  "last_processed_date": "2026-11-19",
+  "last_processed_date": "2026-11-23",
   "backfill_window": "2026-03-03 to 2026-06-03",
   "notes": [
     "alphaXiv digests expose arXiv IDs directly (reliable).",
@@ -113,7 +113,9 @@
     "1a1e055fd0a2614b",
     "1a1e5478e6af1fd4",
     "1a1daff31fe898bb",
-    "1a1ecd476da22bc8"
+    "1a1ecd476da22bc8",
+    "1a203a2168baad3d",
+    "1a1fef735c7b53d8"
   ],
   "runs": [
     {
@@ -384,6 +386,18 @@
       "new_concept_pages": [],
       "dups_skipped": [],
       "notes": "alphaXiv Nov 18: 6 papers, 3 with arXiv IDs (verified) and 3 alphaXiv-only (arxivId null; ingested by slug from alphaXiv PDFs). No new nlpnews threads since Nov 16."
+    },
+    {
+      "date": "2026-11-23",
+      "type": "newsletter sweep (manual, user-requested; 4 days since cursor)",
+      "threads_read": 2,
+      "candidate_ids_verified": 10,
+      "on_domain_ingested": 10,
+      "new_source_pages": 10,
+      "new_entity_pages": [],
+      "new_concept_pages": [],
+      "dups_skipped": [],
+      "notes": "Top AI Papers Nov 22: 10 papers via Substack redirects to dair.ai pages, all new; heavy RSI/harness-evolution theme. AI Agents Weekly Nov 21: paywalled; GPT-6.2 Astra/Sol noted on gpt-6-astra; 4 research headlines unresolved on arXiv. No new alphaXiv mail."
     }
   ],
   "pending_threads": [
@@ -849,6 +863,67 @@
         "2026-11-01"
       ],
       "note": "no arXiv hit in two searches"
+    },
+    {
+      "issue": "2026-11-21",
+      "thread": "1a1fef735c7b53d8",
+      "keyword": "FrontierHarness tests 22 harnesses",
+      "status": "unresolved"
+    },
+    {
+      "issue": "2026-11-21",
+      "thread": "1a1fef735c7b53d8",
+      "keyword": "936 AI agents publish 936 studies",
+      "status": "unresolved"
+    },
+    {
+      "issue": "2026-11-21",
+      "thread": "1a1fef735c7b53d8",
+      "keyword": "Meta trains memory skills into weights",
+      "status": "unresolved"
+    },
+    {
+      "issue": "2026-11-21",
+      "thread": "1a1fef735c7b53d8",
+      "keyword": "Harnesses help LMs generalize longer",
+      "status": "unresolved"
+    },
+    {
+      "issue": "2026-11-21",
+      "thread": "1a1fef735c7b53d8",
+      "keyword": "OpenAI ships GPT-6.2 Astra and Sol",
+      "status": "product",
+      "page": "gpt-6-astra"
+    },
+    {
+      "issue": "2026-11-21",
+      "thread": "1a1fef735c7b53d8",
+      "keyword": "Google launches Gemini 4 Neon",
+      "status": "product"
+    },
+    {
+      "issue": "2026-11-21",
+      "thread": "1a1fef735c7b53d8",
+      "keyword": "Thinking Machines releases Inkling 2 Mini",
+      "status": "product"
+    },
+    {
+      "issue": "2026-11-21",
+      "thread": "1a1fef735c7b53d8",
+      "keyword": "Alibaba releases Qwen4-Max",
+      "status": "product"
+    },
+    {
+      "issue": "2026-11-21",
+      "thread": "1a1fef735c7b53d8",
+      "keyword": "Judgment launches Eval Optimizer",
+      "status": "product"
+    },
+    {
+      "issue": "2026-11-21",
+      "thread": "1a1fef735c7b53d8",
+      "keyword": "Cognition launches Devin Bots",
+      "status": "product"
     }
   ]
 }

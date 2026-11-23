@@ -2,7 +2,7 @@
 title: "On the Fragility of Self-Improving Agents: Variance, Task Order, and Underspecification"
 type: source
 created: 2026-09-05
-updated: 2026-09-29
+updated: 2026-11-23
 sources: []
 arxiv_id: "2608.18066"
 year: 2026
@@ -138,3 +138,7 @@ Consistent with, and sharpening, three other pages: [[frontis-ma1-ai4ai-recursiv
 - [arXiv:2608.18066](https://arxiv.org/abs/2608.18066)
 - Code and data: `github.com/SalesforceAIResearch/self-improve-fragility`
 - Re-evaluated methods: Agent Workflow Memory (Wang, Mao, Fried, Neubig, ICML 2025); ReasoningBank (Ouyang et al., arXiv:2509.25140)
+
+## Related 2026 sources
+
+- [[guard-regret-guided-recursive-self-improvement-zhang-2026]] — a fix for self-edits that degrade agents: accept an edit only when its gains outweigh its regressions

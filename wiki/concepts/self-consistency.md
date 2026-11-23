@@ -2,7 +2,7 @@
 title: Self-Consistency
 type: concept
 created: 2026-05-14
-updated: 2026-10-06
+updated: 2026-11-23
 sources:
   - wang-self-consistency-2022.md
 builds-on: "[[chain-of-thought-prompting]]"
@@ -70,3 +70,4 @@ Surfaced via newsletter ingests; see [[index]].
 
 - [[training-verifiers-math-word-problems-cobbe-2021]] — the verifier-reranking baseline (2021)
 - [[gsm8k]] — the benchmark of its headline gains
+- [[against-all-likelihood-lopez-paz-2026]] — vary the context (personas, framings) and keep the invariant core of the answers, instead of majority-voting under one context

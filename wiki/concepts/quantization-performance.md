@@ -2,7 +2,7 @@
 title: "Quantization Performance: Memory, Prefill (pp) and Decode (tg)"
 type: concept
 created: 2026-07-07
-updated: 2026-10-23
+updated: 2026-11-23
 sources:
   - llm-inference-roofline-yuan-2024.md
   - marlin-frantar-2024.md
@@ -181,3 +181,4 @@ Surfaced via newsletter ingests; see [[index]].
 
 - [[kv-cache-size-vs-active-parameters]] — derives this page's `kv_bytes` formula from parameter counts, and the batch-1 decode crossover `T > b_w·P_active / (b_kv·c_tok)`
 - [[kv-cache-quantization]] — KIVI and KVQuant are now ingested as primary sources ([[kivi-2bit-kv-cache-quantization-liu-2024]], [[kvquant-10-million-context-kv-quantization-hooper-2024]]).
+- [[qda-llm-quantization-design-agents-li-2026]] — keeps standard GPTQ/AWQ/NVFP4 kernels, so no inference overhead; 1.30–1.75× faster decode than ParoQuant at W4A16

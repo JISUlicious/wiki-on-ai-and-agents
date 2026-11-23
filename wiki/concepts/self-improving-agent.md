@@ -2,7 +2,7 @@
 title: Self-Improving Agent
 type: concept
 created: 2026-05-17
-updated: 2026-11-10
+updated: 2026-11-23
 sources:
   - darwin-godel-machine-zhang-2025.md
   - voyager-wang-2023.md
@@ -116,3 +116,5 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 
 - SPAR stores lessons as testable hypotheses gated by causal attribution; +15.8% conversion in a live A/B test vs Reflexion's +9.6%. ([[spar-experience-driven-strategy-evolution-b2b-sales-zhang-2026]])
 - EMMA keeps a multi-agent configuration as scoped episodic memory, one guarded edit per failure. ([[emma-structured-episodic-memory-multi-agent-workflow-niu-2026]])
+- [[compoundingkernel-self-improving-kernels-qu-2026]] — the model stays fixed; the harness improves over warm restarts, and an archive outside the model holds every correct kernel
+- [[safe-personal-rsi-personal-agent-updates-pei-2026]] — gate that rejects 20 of 21 risky prompt updates to a personal assistant

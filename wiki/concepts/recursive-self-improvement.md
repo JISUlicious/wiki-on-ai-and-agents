@@ -2,7 +2,7 @@
 title: Recursive Self-Improvement
 type: concept
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-11-23
 sources:
   - last-ai-built-by-humans-recursive-self-improvement-duan-2026.md
   - harness-engineering-self-improvement-weng-2026.md
@@ -78,3 +78,8 @@ The survey calls effective L5 (better successors under matched budgets and indep
 
 - [[posttrainbench-rank-2026]] — PostTrainBench: best agent post-trains base LLMs to 23.2% vs 51.1% for official instruct models in 10 H100-hours
 - [[no-second-run-cai-2026]] — No Second Run: RSI applied to a whole frontier pre-training run by splitting it into debugging, headroom and experience-to-metric loops; 22-benchmark mean at 1T tokens 47.78 → 56.83
+- [[autorl-multi-agent-autonomous-rl-tang-2026]] — agents supervise and patch a live RL run; they tuned and repaired recipes, but none of their 3 learning-rule redesigns was deployed
+- [[self-improvement-memory-continual-rsi-yu-2026]] — continual RSI: carries the optimizer's memory of past edits across benchmark and model changes
+- [[guard-regret-guided-recursive-self-improvement-zhang-2026]] — stabilizes grader-free harness RSI against over-triggering, forgetting and memory pollution
+- [[safe-personal-rsi-personal-agent-updates-pei-2026]] — the safety side of RSI: when to reject or repair a self-update
+- [[do-llm-agents-need-to-be-told-how-to-self-improve-sundaram-2026]] — capable models build their own self-improvement procedure without a prescribed loop

@@ -2,7 +2,7 @@
 title: Hallucination
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-11-23
 sources:
   - rag-lewis-2020.md
 status: draft
@@ -35,3 +35,7 @@ Separate from *reducing* hallucination is *detecting* it — the measurement lay
 
 - [[rag-lewis-2020]]
 - [[hallucination-detection]] — the detection/measurement sub-area
+
+## Related 2026 sources
+
+- [[against-all-likelihood-lopez-paz-2026]] — blames hallucination on likelihood rewarding surface frequency over truth; abstain when answers across contexts share no core

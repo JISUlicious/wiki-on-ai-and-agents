@@ -2,7 +2,7 @@
 title: Quantization
 type: concept
 created: 2026-07-07
-updated: 2026-11-11
+updated: 2026-11-23
 sources:
   - gptq-frantar-2022.md
   - awq-lin-2023.md
@@ -135,3 +135,4 @@ Dettmers & Zettlemoyer's **k-bit inference [[scaling-laws|scaling laws]]** ([arX
 ## Newer evidence (2026-11-11)
 
 - Codebook-style quantizers depend on [[k-means]]. e-means is a faster, tuning-free solver (a lower loss than Lloyd in a tenth of the epochs). ([[e-means-outperforming-k-means-bessa-2026]])
+- [[qda-llm-quantization-design-agents-li-2026]] — an agent searches stacked PTQ recipes per model and precision; no universal recipe exists

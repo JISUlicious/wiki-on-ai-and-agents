@@ -2,7 +2,7 @@
 title: Guardrailing
 type: concept
 created: 2026-05-14
-updated: 2026-11-19
+updated: 2026-11-23
 sources:
   - rlhf-christiano-2017.md
   - constitutional-ai-bai-2022.md
@@ -91,3 +91,4 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 
 - [[claude-code-mods-docs-2026]] — sec-default guard, policy mods, managed controls; mods can approve tool calls before the prompt
 - [[adk-system-one-integration-status-2026]] — LiteLLM proxy guardrail hooks backed by decision models (typesafe, decision_model)
+- [[safe-personal-rsi-personal-agent-updates-pei-2026]] — risk- and utility-gated admission of prompt updates, with a veto on unauthorized disclosure

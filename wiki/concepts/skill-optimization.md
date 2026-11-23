@@ -2,7 +2,7 @@
 title: Skill Optimization
 type: concept
 created: 2026-06-02
-updated: 2026-10-08
+updated: 2026-11-23
 sources:
   - skillopt-yang-2026.md
   - skillmoo-gong-2026.md
@@ -85,3 +85,5 @@ These connect to the RL-trained memory-operation policies ([[memory-r1]], [[mem-
 
 - [[gepa]] — GEPA, the reflective evolutionary optimizer many skill optimizers build on or compare against
 - [[adk-optimize-docs-2026]] — Google ADK's GEPARootAgentOptimizer co-optimizes root and skill instructions
+- [[efficientskill-token-efficient-agents-shah-2026]] — adds a token-pruning phase after accuracy-only skill evolution; pruning also acts as regularization
+- [[do-llm-agents-need-to-be-told-how-to-self-improve-sundaram-2026]] — teacher-written skill files match GEPA on real games without real data

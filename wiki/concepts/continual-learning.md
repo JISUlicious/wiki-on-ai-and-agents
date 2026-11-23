@@ -2,7 +2,7 @@
 title: Continual Learning
 type: concept
 created: 2026-08-17
-updated: 2026-11-11
+updated: 2026-11-23
 sources:
   - continualskillbench-guan-2026.md
   - why-does-claude-md-keep-growing-chakrabarti-2026.md
@@ -59,3 +59,5 @@ Neither the parametric nor the non-parametric route currently consolidates. Grad
 ## Newer evidence (2026-11-11)
 
 - [[deletion-tuning|Deletion Tuning]] keeps prior-task accuracy within one point of base during GRPO, while FFT, LoRA and random sparse fine-tuning lose up to 5.4 points. Matching numbers of edited weights (MTH 99.95%) still forget, so deleting rather than editing seems to be what limits forgetting. Not yet tested over a sequence of tasks. ([[the-surprising-effectiveness-of-deleting-weights-lu-2026]])
+- [[against-all-likelihood-lopez-paz-2026]] — reframes continual learning as learning what is invariant across environments
+- [[guard-regret-guided-recursive-self-improvement-zhang-2026]] — continual harness evolution with zero post-block forgetting

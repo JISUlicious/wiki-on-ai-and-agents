@@ -2,7 +2,7 @@
 title: GRPO (Group Relative Policy Optimization)
 type: concept
 created: 2026-05-16
-updated: 2026-11-11
+updated: 2026-11-23
 sources:
   - deepseekmath-shao-2024.pdf
   - memory-r1-yan-2025.md
@@ -61,3 +61,4 @@ The original paper gives two reasons for dropping the critic. A value model is u
 ## Newer evidence (2026-11-11)
 
 - GRPO with only a learned binary mask over gate projections ([[deletion-tuning|Deletion Tuning]]) matches full-fine-tuning GRPO at Llama3-8B, Qwen2.5-7B/14B and Qwen3-30B-A3B, and raises pass@128 over the base model. ([[the-surprising-effectiveness-of-deleting-weights-lu-2026]])
+- [[autorl-multi-agent-autonomous-rl-tang-2026]] — agents adjust a GRPO recipe during training (grader fixes, KL, entropy) and beat the static recipe

@@ -2,10 +2,14 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-11-19
+updated: 2026-11-23
 ---
 
 # Activity Log
+
+## [2026-11-23] ingest | Newsletter sweep 2026-11-23 — 10 sources
+
+Read 2 new nlpnews threads (Top AI Papers of the Week, Nov 22; AI Agents Weekly, Nov 21). Top AI Papers: 10 papers via Substack → dair.ai redirects, all verified on arXiv, none already in the wiki; 7 of 10 are about recursive self-improvement, harness evolution or agent-driven research. AI Agents Weekly was a paywalled preview: product news (GPT-6.2 Astra and Sol, noted on [[gpt-6-astra]]; Gemini 4 Neon, Inkling 2 Mini, Qwen4-Max, Devin Bots) and four research headlines that did not resolve on arXiv (FrontierHarness, 936-agent "society of AI scientists", Meta memory-skills-in-weights, harnesses for length generalization), kept on the state watchlist. No new alphaXiv mail since Nov 18. Pages created: [[self-improvement-memory-continual-rsi-yu-2026]], [[guard-regret-guided-recursive-self-improvement-zhang-2026]], [[safe-personal-rsi-personal-agent-updates-pei-2026]], [[do-llm-agents-need-to-be-told-how-to-self-improve-sundaram-2026]], [[autorl-multi-agent-autonomous-rl-tang-2026]], [[efficientskill-token-efficient-agents-shah-2026]], [[compoundingkernel-self-improving-kernels-qu-2026]], [[interpretable-weight-space-programming-mehta-2026]], [[against-all-likelihood-lopez-paz-2026]], [[qda-llm-quantization-design-agents-li-2026]]. Backlinks added on 27 existing pages, including [[recursive-self-improvement]], [[weight-space-programming]], [[quantization]], [[skill-optimization]].
 
 ## [2026-11-19] ingest | Frontier Design Benchmark leaderboard (Contra Labs × BenchFlow)
 

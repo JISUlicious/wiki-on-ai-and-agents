@@ -2,7 +2,7 @@
 title: ALFWorld
 type: concept
 created: 2026-08-17
-updated: 2026-08-17
+updated: 2026-11-23
 sources:
   - memharness-memory-is-reconstructed-not-replayed-wu-2026.md
   - agentopsd-recursive-self-distillation-agentic-rl-wang-2026.md
@@ -45,3 +45,7 @@ ALFWorld is referenced by more than twenty pages here. It is the shared axis alo
 ## References
 
 - [[memharness-memory-is-reconstructed-not-replayed-wu-2026]] · [[agentopsd-recursive-self-distillation-agentic-rl-wang-2026]] · [[harness-r1-learning-to-edit-runtime-harnesses-shao-2026]] · [[reason-wide-not-deep-singh-2026]]
+
+## Related 2026 sources
+
+- [[efficientskill-token-efficient-agents-shah-2026]] — ALFWorld output tokens cut 60–80% for Opus/Gemini, with Opus accuracy 88.9 → 93.2
