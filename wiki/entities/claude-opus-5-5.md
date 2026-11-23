@@ -70,3 +70,4 @@ Successor to Claude Opus 5 (no page yet), which every comparison in the posts us
 ## Related 2026 sources
 
 - Writer LLM in [[weight-space-programming-doesnt-need-transformers-ok-2026]]: hand-wrote sparse fact-table models without gradients.
+- [[frontier-design-benchmark-contra-labs-2026]] — #4 on the Frontier Design Benchmark (Elo 1691, 73% win rate), behind Claude Fable 5.2 and the human baseline

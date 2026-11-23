@@ -2,7 +2,7 @@
 title: Chatbot Arena
 type: concept
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-19
 sources:
   - judging-llm-as-a-judge-zheng-2023.md
 status: draft
@@ -25,8 +25,13 @@ A **crowdsourced evaluation platform**. Users chat with two anonymous models sid
 
 ## Related
 
+- [[frontier-design-benchmark]] — expert-judged design variant of the arena method (2026)
 [[mt-bench]] · [[llm-as-a-judge]] · [[benchmark]] · [[rlhf]]
 
 ## References
 
 - [[judging-llm-as-a-judge-zheng-2023]]
+
+## Related 2026 sources
+
+- [[frontier-design-benchmark-contra-labs-2026]] — Frontier Design Benchmark: the same pairwise-Elo method with professional designers as judges and real client briefs; a stealth model, Gestalt, tops it above the human baseline

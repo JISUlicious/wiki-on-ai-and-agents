@@ -7,7 +7,7 @@ updated: 2026-11-19
 
 # Wiki Index
 
-A catalog of all pages in this wiki, organized by category. The wiki currently covers 826 sources, 259 entities, 392 concepts, 10 comparisons, 31 queries.
+A catalog of all pages in this wiki, organized by category. The wiki currently covers 827 sources, 261 entities, 393 concepts, 10 comparisons, 31 queries.
 
 ## Entities
 
@@ -30,6 +30,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[webgpt]] — GPT-3 fine-tuned to operate a web browser (Nakano 2021)
 
 ### Models — Other LLMs
+- [[gestalt-stealth-model]] — Undisclosed model that tops the Frontier Design Benchmark (Elo 1931), above human-picked designs; maker unknown (Nov 2026)
 - [[claude]] — Anthropic's model family
 - [[claude-opus-4-8]] — Anthropic's mid-2026 flagship Opus; enables dynamic workflows in Claude Code
 - [[glm-5-2]] — Z.ai's coding-first 1M-context MoE (744B/40B-active) with IndexShare sparse attention (2026)
@@ -209,6 +210,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[daniel-kahneman]] — Psychologist; *Thinking, Fast and Slow* (2011) popularized System 1 / System 2
 
 ### Organizations
+- [[contra-labs]] — Research arm of the Contra freelance marketplace; runs the Frontier Design Benchmark
 - [[block]] — company that created the goose agent; goose now under AAIF / Linux Foundation governance
 - [[anthropic]] — Founded 2021 by Amodei et al.; Claude family
 - [[openai]] — Source of GPT family, ChatGPT, the OpenAI API
@@ -695,6 +697,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[gsm8k]] — Grade-school math, 8.5K problems (Cobbe 2021)
 - [[mt-bench]] — 80 multi-turn questions graded by an LLM judge (Zheng 2023)
 - [[chatbot-arena]] — Crowdsourced pairwise human-preference platform (LMSYS 2023)
+- [[frontier-design-benchmark]] — Designers vote blind on websites models build from real client briefs (Contra Labs, 2026); stealth model Gestalt is #1
 - [[programbench]] — build-a-program-from-scratch benchmark; scores not comparable across papers (different subsets/metrics)
 
 
@@ -827,6 +830,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[memex-rl-wang-2026]] — Memex(RL): indexed experience memory, compress-without-discard + RL read/write (Wang et al., Accenture 2026)
 
 ### Frontier-era (2026)
+- [[frontier-design-benchmark-contra-labs-2026]] — Frontier Design Benchmark leaderboard: Gestalt 1931 > Human golden 1739 > Claude Fable 5.2 1713 (Contra Labs × BenchFlow, Nov 2026)
 - [[weight-space-programming-takehi-2026]] — GPT-6 Astra reads, fixes and writes network weights; removes Qwen3.5-0.8B's looping direction, MATH-500 7.9% → 48.1% (Takehi et al., MIT CSAIL, Nov 2026)
 - [[gpt-6-astra-edits-qwen-weights-runtimewire-2026]] — Runtime Wire news report on the Weight-Space Programming post (Nov 2026)
 - [[platonic-representation-hypothesis-jepas-balestriero-2026]] — Platonic Representation Theorem for JEPAs; a 109M text JEPA out-aligns 72B LLMs with DINOv2 (Balestriero & LeCun, Oct 2026)

@@ -2,7 +2,7 @@
 title: Moonshot AI
 type: entity
 created: 2026-07-28
-updated: 2026-10-20
+updated: 2026-11-19
 sources:
   - flash-kda-moonshot-2026.md
   - attention-residuals-kimi-team-2026.md
@@ -58,3 +58,4 @@ Anthropic's September 2026 [[anthropic-threat-intelligence-report-september-2026
 - [[qwen3.8-flash-next]] — convergent design: Qwen's Gated DeltaNet + [[sparse-attention|sparse attention]] hybrid lands on the same 3:1 linear-to-full ratio as Kimi Linear, reached independently
 - [[moba-mixture-of-block-attention-lu-2025]] — MoBA — block attention with an MoE-style gate, deployed for Kimi's long-context serving; 6.5× at 1M
 - [[trained-sparse-attention]] — the lineage page
+- [[frontier-design-benchmark-contra-labs-2026]] — Kimi K3.1 Pro #7 on the Frontier Design Benchmark (Elo 1663, 71%), the only non-US model in the top tier; Kimi K3 #10 (1415)

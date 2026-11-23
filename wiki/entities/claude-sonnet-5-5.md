@@ -2,7 +2,7 @@
 title: Claude Sonnet 5.5
 type: entity
 created: 2026-10-02
-updated: 2026-10-02
+updated: 2026-11-19
 sources:
   - building-with-claude-sonnet-5-5-osmani-2026.md
 family: claude
@@ -59,3 +59,7 @@ Successor to Claude Sonnet 5 (no page yet), with the same tokenizer and prices. 
 ## References
 
 - [[building-with-claude-sonnet-5-5-osmani-2026]]
+
+## Related 2026 sources
+
+- [[frontier-design-benchmark-contra-labs-2026]] — #6 on the Frontier Design Benchmark (Elo 1667, 69% win rate)

@@ -7,6 +7,10 @@ updated: 2026-11-19
 
 # Activity Log
 
+## [2026-11-19] ingest | Frontier Design Benchmark leaderboard (Contra Labs × BenchFlow)
+
+Web leaderboard, captured after the user asked who makes the "Gestalt" model. Gestalt is an undisclosed stealth entry at #1 (Elo 1931, 90% win rate), above the human-picked baseline (1739) and Claude Fable 5.2 (1713). Its maker is unknown; GeWu-Lab's unrelated Gestalt (arXiv:2610.00576) is noted on its page to prevent confusion. Pages created: [[frontier-design-benchmark-contra-labs-2026]], [[frontier-design-benchmark]], [[gestalt-stealth-model]], [[contra-labs]]. Backlinks added: [[chatbot-arena]], [[benchmark]], [[claude-opus-5-5]], [[claude-sonnet-5-5]], [[gpt-6-astra]], [[moonshot-ai]].
+
 ## [2026-11-19] lint | Wiki health check
 
 Found: 31 errors, 9 warnings, 3 suggestion groups across 1,516 pages. No orphans, no index mismatches, all entity classification tags valid. Auto-fixed (option 3):

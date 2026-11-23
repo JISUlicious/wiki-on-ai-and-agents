@@ -2,7 +2,7 @@
 title: Benchmark
 type: concept
 created: 2026-09-29
-updated: 2026-11-17
+updated: 2026-11-19
 sources:
   - when-ai-benchmarks-plateau-akhtar-2026.md
 status: draft
@@ -80,3 +80,4 @@ See [[agent-benchmark]] for what distinguishes agent evaluation, and [[agent-eva
 ## Related 2026 sources
 
 - [[when-ai-benchmarks-plateau-akhtar-2026]] — saturation index over 60 LLM benchmarks: 29 are highly saturated, the share rises with age (42.9% → 54.5%), and private test sets don't slow it
+- [[frontier-design-benchmark-contra-labs-2026]] — [[frontier-design-benchmark]]: designers vote blind on websites built from 33 real briefs; Elo ranking with a human-picked baseline

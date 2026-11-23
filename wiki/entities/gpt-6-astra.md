@@ -36,3 +36,4 @@ It belongs to the [[gpt-family|GPT family]] after the GPT-5.x models; the wiki's
 ## Related 2026 sources
 
 - Writer LLM in [[weight-space-programming-doesnt-need-transformers-ok-2026]]: like the other writers, chose sparse fact tables over Transformers.
+- [[frontier-design-benchmark-contra-labs-2026]] — #8 on the Frontier Design Benchmark (Elo 1638, 66%); GPT-6.1 Sol ranks #5 (1668)
