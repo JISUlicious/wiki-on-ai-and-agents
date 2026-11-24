@@ -2,7 +2,7 @@
 title: Multi-Agent Systems (LLM)
 type: concept
 created: 2026-06-03
-updated: 2026-11-17
+updated: 2026-11-24
 sources:
   - reaching-agreement-among-reasoning-llm-agents-ruan-2025.md
   - single-agent-vs-multi-agent-tran-2026.md
@@ -96,3 +96,4 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 
 - [[subagents]] — context-isolated child agents
 - [[agentic-workflow-patterns]] — orchestrator-workers and parallelization
+- [[building-effective-ai-agents-guide-anthropic-2025]] — Anthropic guide: centralized vs decentralized multi-agent patterns; ~10–15× tokens vs single agents; 90.2% gain on parallel-exploration tasks (internal research)

@@ -2,10 +2,14 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-11-23
+updated: 2026-11-24
 ---
 
 # Activity Log
+
+## [2026-11-24] ingest | Building Effective AI Agents (Anthropic enterprise guide)
+
+Ingested the claude.com guide "Building Effective AI Agents: Architecture Patterns and Implementation Frameworks" from its 30-page PDF (created 2025-12-03; no authors named). It is a separate document from the 2024 "Building effective agents" post and regroups that post's patterns: single agent → centralized (hierarchical/supervisory) and decentralized (collaborative/swarm) multi-agent systems, with "agentic workflows" (sequential, parallel, evaluator-optimizer) now meaning the structure between agents. Routing and orchestrator-workers are folded into the hierarchical family. The vocabulary shift is recorded as a mapping table on [[agentic-workflow-patterns]], not as a contradiction. Pages created: [[building-effective-ai-agents-guide-anthropic-2025]]. Updated: [[agentic-workflow-patterns]], [[building-effective-agents-anthropic-2024]], [[multi-agent]], [[agent-skills]], [[context-engineering]].
 
 ## [2026-11-23] ingest | Newsletter sweep 2026-11-23 — 10 sources
 

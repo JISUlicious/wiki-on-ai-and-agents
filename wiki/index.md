@@ -2,12 +2,12 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-11-23
+updated: 2026-11-24
 ---
 
 # Wiki Index
 
-A catalog of all pages in this wiki, organized by category. The wiki currently covers 837 sources, 261 entities, 393 concepts, 10 comparisons, 31 queries.
+A catalog of all pages in this wiki, organized by category. The wiki currently covers 838 sources, 261 entities, 393 concepts, 10 comparisons, 31 queries.
 
 ## Entities
 
@@ -1787,6 +1787,7 @@ Surfaced from the alphaXiv weekly digest (ingested 2026-06-18).
 
 ### Lineage gap-fill for game006 (ingested 2026-10-06)
 - [[building-effective-agents-anthropic-2024]] — Anthropic: workflows vs agents, five patterns, ACI (2024-12-19)
+- [[building-effective-ai-agents-guide-anthropic-2025]] — Anthropic enterprise guide (30-page PDF, 2025-12-03): single vs multi-agent architectures, workflows between agents, Skills, decision framework
 - [[llm-powered-autonomous-agents-weng-2023]] — Lilian Weng: planning / memory / tool use (2023-06-23)
 - [[effective-context-engineering-anthropic-2025]] — Anthropic's definition of context engineering; compaction, notes, sub-agents (2025-09-29)
 - [[lost-in-the-middle-liu-2023]] — U-shaped use of long context (Jul 2023; TACL 2024)

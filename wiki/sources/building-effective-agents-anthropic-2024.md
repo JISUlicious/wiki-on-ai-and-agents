@@ -2,7 +2,7 @@
 title: "Building effective agents"
 type: source
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-24
 sources:
   - building-effective-agents-anthropic-2024.md
 authors:
@@ -68,3 +68,7 @@ This is the origin of the wiki's **workflow vs agent** distinction and its patte
 ## Concepts & entities
 
 [[agentic-workflow-patterns]] · [[prompt-chaining]] · [[llm-agent]] · [[agent-computer-interface]] · [[tool-use]] · [[mcp]] · [[multi-agent]] · [[verifier]] · [[anthropic]] · [[swe-bench-verified]] · [[computer-use-agent]]
+
+## Related 2026 sources
+
+- [[building-effective-ai-agents-guide-anthropic-2025]] — Anthropic's 2025 enterprise guide that builds on this post, regrouping its patterns into single-agent, hierarchical, collaborative and workflow architectures

@@ -2,7 +2,7 @@
 title: Context Engineering
 type: concept
 created: 2026-10-06
-updated: 2026-11-02
+updated: 2026-11-24
 sources:
   - effective-context-engineering-anthropic-2025.md
   - pre-train-prompt-predict-liu-2021.md
@@ -82,3 +82,7 @@ Steps 5 and 6 are this wiki's extension of Liu et al., not a succession any sour
 - [[claude-code-mods-docs-2026]] — prompt.section / prompt.attachment / session.compact hooks make context assembly editable by plugins
 
 For how retrieval and tool use merge here, see [[context-and-tools-influence-evidence]].
+
+## Related 2026 sources
+
+- [[building-effective-ai-agents-guide-anthropic-2025]] — orchestrator context management: context editing, file-based memory tools, tool responses capped near 25K tokens
