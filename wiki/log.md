@@ -2,10 +2,14 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-11-24
+updated: 2026-12-02
 ---
 
 # Activity Log
+
+## [2026-12-02] ingest | Always-on agents: Claude Duet, OpenAI dots, Grok Bot, Meta Muse + 8 open-source clones
+
+Ingested seven vendor posts (Duet launch and safety, dots launch and safety, Grok Bot beta and 1.0, Muse launch) and eight code studies of open-source clones read on 2026-12-01 (OpenDuet, Suparagent, Rakazo, OpenMausBot, kwant, CopilotKit/OpenDots, AnyModelBot, Hermes Proactive Radar), with six READMEs/docs as supporting sources. "Grok Dots" does not exist; Grok Bot is xAI's counterpart. Pages created: [[introducing-claude-duet-anthropic-2026]], [[claude-duet-safety-anthropic-2026]], [[introducing-dots-openai-2026]], [[dots-safety-openai-2026]], [[introducing-grok-bot-xai-2026]], [[grok-bot-1-0-xai-2026]], [[introducing-muse-meta-2026]], [[openduet-codebase-study-2026]], [[suparagent-codebase-study-2026]], [[rakazo-codebase-study-2026]], [[openmausbot-codebase-study-2026]], [[kwant-codebase-study-2026]], [[copilotkit-opendots-codebase-study-2026]], [[anymodelbot-codebase-study-2026]], [[hermes-proactive-radar-codebase-study-2026]], [[claude-duet]], [[openai-dots]], [[grok-bot]], [[meta-muse]], [[xai]], [[always-on-agent]], [[always-on-agent-implementations]]. Pages updated: [[openclaw]], [[hermes-agent]], [[cursor]], [[anthropic]], [[openai]], [[meta]], [[claude-opus-5-5]], [[gpt-6-astra]], [[computer-use-agent]], [[prompt-injection]]. Contradictions noted: Duet launch vs safety post on which messages need approval; Meta's "world's first personal AI agent" claim vs Grok Bot and OpenClaw; Cursor page predates the 2026-11-30 rename to Grok Build. Key takeaway: vendors agree on keeping the action gate, browser and credentials outside the model; the clones show proactivity is mostly a cheap code check before waking the model, and that permissive defaults are their weak point.
 
 ## [2026-11-24] ingest | Building Effective AI Agents (Anthropic enterprise guide)
 

@@ -2,10 +2,11 @@
 title: GPT-6 Astra
 type: entity
 created: 2026-11-03
-updated: 2026-11-23
+updated: 2026-12-02
 sources:
   - weight-space-programming-takehi-2026.md
   - priced-guidance-future-research-ideas-wen-2026.md
+  - introducing-dots-openai-2026.md
 family: gpt
 status: draft
 importance: medium
@@ -45,6 +46,7 @@ On the [[frontier-design-benchmark]] (November 2026), GPT-6 Astra ranks #8 and G
 
 ## Related 2026 sources
 
+- [[introducing-dots-openai-2026]] — GPT-6 Astra powers [[openai-dots|dots]] at launch (2026-09-29); GPT-6.1 Terra was added 2026-11-03 and one dot can mix models
 - Writer LLM in [[weight-space-programming-doesnt-need-transformers-ok-2026]]: like the other writers, chose sparse fact tables over Transformers.
 - [[frontier-design-benchmark-contra-labs-2026]] — #8 on the Frontier Design Benchmark (Elo 1638, 66%); GPT-6.1 Sol ranks #5 (1668)
 - [[do-llm-agents-need-to-be-told-how-to-self-improve-sundaram-2026]] — self-improves +10% on PuzzleScript games; its artifacts lift an Opus-5 player 25.4% → 47.5%

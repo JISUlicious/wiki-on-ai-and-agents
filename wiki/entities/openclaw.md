@@ -2,11 +2,13 @@
 title: OpenClaw
 type: entity
 created: 2026-05-14
-updated: 2026-11-18
+updated: 2026-12-02
 sources:
   - openclaw.md
   - comparison.md
   - openclaw-codebase-study-2026-11-18.md
+  - openclaw-automation-index-doc.md
+  - introducing-muse-meta-2026.md
 family: agent-product
 parameters: "n/a (own @openclaw/agent-core runtime; 76 provider plugins)"
 release_date: 2026-01-30
@@ -75,3 +77,9 @@ OpenClaw is a single-operator, multi-channel personal AI assistant. It runs as a
 
 - [[illicit-distillation]] — named twice in Anthropic's 2026 report: Xiaomi allegedly replayed its users' OpenClaw sessions through Claude for training data, and attackers prompt-injected OpenClaw deployments to steal API keys
 - [[skill2env-capability-oriented-environment-synthesis-allspark-2026]] — Skill2Env: 3K public skills hardened into executable tasks; Terminal-Bench 2.1 44.9→58.4 (no distillation control)
+
+## Always-on agent context (December 2026)
+
+- OpenClaw is the main open-source precursor of the 2026 vendor [[always-on-agent|always-on agents]] ([[claude-duet]], [[openai-dots]], [[grok-bot]], [[meta-muse]]). Meta's claim that Muse is the "world's first personal AI agent" ignores OpenClaw, which was public by January 2026 ([[introducing-muse-meta-2026]]).
+- The heartbeat monitor is being migrated into ordinary editable cron "Automations" jobs, each with scratch notes, `activeHours`/`idleOnly` and a `NO_REPLY` silence convention. Setup creates one disabled "Proactive check" job, and the "inferred commitments" feature was removed in v2026.8.1 (`sources/openclaw-automation-index-doc.md`).
+- Vendor and clone designs are compared in [[always-on-agent-implementations]].

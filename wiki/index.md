@@ -2,7 +2,7 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-11-24
+updated: 2026-12-02
 ---
 
 # Wiki Index
@@ -61,6 +61,10 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[realm]] — Retrieval-augmented pre-training with a learned retriever (Guu 2020); precedes DPR and RAG
 
 ### Agent products (2026 era)
+- [[claude-duet]] — Anthropic's always-on personal agent (2026-10-21, Opus 5.5): separate browser VM, credential proxy, classifiers outside the model
+- [[openai-dots]] — OpenAI's persistent agents (2026-09-29): one cloud computer per dot, read-only proactive research, Auto-review
+- [[grok-bot]] — xAI's team-of-Bots agent (beta 2026-08-11, 1.0 2026-11-11): chief of staff, routines learned by watching; least documented
+- [[meta-muse]] — Meta's personal agent (2026-09-08, Muse Spark): per-user Secure VM, Sentinel agent gating all egress
 - [[cursor]] — Anysphere's AI code editor plus CLI, cloud agents and SDKs; 21 hooks, auto-review classifier, Grok and Composer models (studied 2026-11-18)
 - [[llamaindex]] — LLM data framework
 - [[pinecone]] — Vector database
@@ -210,6 +214,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[daniel-kahneman]] — Psychologist; *Thinking, Fast and Slow* (2011) popularized System 1 / System 2
 
 ### Organizations
+- [[xai]] — Grok models and products (posts branded SpaceX Super Intelligence in 2026); Grok Bot, Grok Build
 - [[contra-labs]] — Research arm of the Contra freelance marketplace; runs the Frontier Design Benchmark
 - [[block]] — company that created the goose agent; goose now under AAIF / Linux Foundation governance
 - [[anthropic]] — Founded 2021 by Amodei et al.; Claude family
@@ -406,6 +411,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[gepa]] — Genetic-Pareto reflective prompt evolution; beats GRPO on 5 of 6 tasks with up to 35× fewer rollouts
 
 ### Agents, tools, and orchestration
+- [[always-on-agent]] — persistent proactive personal agents (Duet, dots, Grok Bot, Muse): what "proactive" means per vendor, shared architecture, the proactive loop
 - [[ai-for-science]] — LLMs and agents doing research work: literature, hypotheses, experiments, proofs
 - [[repo-map]] — Ranked codebase summary as context
 - [[self-rag]]
@@ -1870,7 +1876,25 @@ Surfaced from the alphaXiv weekly digest (ingested 2026-06-18).
 - [[claude-code-hooks-origin-2025]] — Issue #712, v1.0.38 and team statements on where hooks came from (2025)
 - [[langchain-callbacks-middleware-history]] — LangChain callbacks (2023-01-04) and middleware (2025-09-07) first commits
 
+### Always-on agents and open-source clones (ingested 2026-12-02)
+- [[introducing-claude-duet-anthropic-2026]] — Claude Duet launch post (2026-10-21)
+- [[claude-duet-safety-anthropic-2026]] — Duet safety architecture: browser VM, placeholder credentials, two classifiers (2026-10-23)
+- [[introducing-dots-openai-2026]] — OpenAI dots launch (2026-09-29)
+- [[dots-safety-openai-2026]] — dots safety: read-only proactive research, Auto-review, secure sign-in (2026-09-29)
+- [[introducing-grok-bot-xai-2026]] — Grok Bot beta (2026-08-11)
+- [[grok-bot-1-0-xai-2026]] — Grok Bot 1.0: Slack/Teams/calls, proactivity as headline feature (2026-11-11)
+- [[introducing-muse-meta-2026]] — Meta Muse launch: Secure VM + Sentinel (2026-09-08)
+- [[openduet-codebase-study-2026]] — OpenDuet: Duet clone with effect broker, payload-hash approvals, no-model pulse
+- [[suparagent-codebase-study-2026]] — Suparagent (ex open-duet): three-layer approvals over user CLIs
+- [[rakazo-codebase-study-2026]] — Rakazo: Grok Bot clone on Pi, LLM approval judge that fails to ask
+- [[openmausbot-codebase-study-2026]] — OpenMausBot: Grok Bot clone, chief of staff over 31 CLI drivers
+- [[kwant-codebase-study-2026]] — kwant: Rust/SQLite, trigger-enforced verified tasks
+- [[copilotkit-opendots-codebase-study-2026]] — CopilotKit/OpenDots: dots clone, exact-argument one-shot approvals (frozen)
+- [[anymodelbot-codebase-study-2026]] — AnyModelBot: any-model local bot, verb-class gates, observe→act rules
+- [[hermes-proactive-radar-codebase-study-2026]] — Hermes plugin: HMAC consent tokens, ask-first cron proposals
+
 ## Comparisons
+- [[always-on-agent-implementations]] — Duet / dots / Grok Bot / Muse vs eight open-source clones: gates, credentials, cadence, defaults
 - [[layer-depth-hierarchy-cnn-vs-llm]] — CNN layer hierarchy vs transformer LLMs: general → specific holds in both; spatial ladder vs hourglass ending in vocabulary; read vs write evidence
 - [[fine-tuning-hardware-requirements-local-llms]] — memory to train or fine-tune 2026 local LLMs: method rules (16–18×P / 8×P / 2×P / 0.5×P), Qwen3.5 and Gemma 4 tables, hardware tiers, MoE total-parameter rule
 - [[decision-api-server-implementations]] — SGLang vs vLLM vs Ollama decision endpoints (/v1/systemone, /v1/decisions), code-verified 2026-10-12

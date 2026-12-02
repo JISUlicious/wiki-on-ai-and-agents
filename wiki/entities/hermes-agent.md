@@ -2,11 +2,14 @@
 title: Hermes Agent
 type: entity
 created: 2026-05-14
-updated: 2026-11-18
+updated: 2026-12-02
 sources:
   - hermes-agent.md
   - comparison.md
   - hermes-agent-codebase-study-2026-11-18.md
+  - hermes-automation-blueprints-doc.md
+  - hermes-proactive-radar-codebase-study-2026-12-01.md
+  - openduet-codebase-study-2026-12-01.md
 family: agent-product
 parameters: "n/a (provider-agnostic, OpenAI-format chat completions)"
 release_date: 2026-02-25
@@ -72,3 +75,10 @@ Concretely:
 ## Related 2026 sources
 
 - [[ollama]] — Ollama: local model runner on llama.cpp/GGUF; native /v1/systemone decision models since v0.35.0
+
+## Always-on agent context (December 2026)
+
+- Hermes ships **automation blueprints** for three trigger types: cron (`cronjob_manage` or `/cron`), signed GitHub webhooks and API webhooks. Delivery goes to Telegram, Discord, Slack, SMS, email, GitHub comments or files, and a `[SILENT]` reply suppresses delivery (`sources/hermes-automation-blueprints-doc.md`).
+- [[hermes-proactive-radar-codebase-study-2026|Hermes Proactive Radar]] is a plugin that makes Hermes proactive. It mines patterns into ask-first cron proposals and gates actions with single-use HMAC consent tokens.
+- [[openduet-codebase-study-2026|OpenDuet]], a [[claude-duet|Claude Duet]] clone, runs a pinned, patched Hermes as its inner loop, with Hermes memory, cron and shell switched off.
+- See [[always-on-agent]] and [[always-on-agent-implementations]].

@@ -2,7 +2,7 @@
 title: Computer-Use Agent
 type: concept
 created: 2026-05-17
-updated: 2026-11-10
+updated: 2026-12-02
 sources:
   - introducing-operator-openai-2025.md
   - computer-use-claude-3-5-anthropic-2024.md
@@ -10,6 +10,9 @@ sources:
   - magma-yang-2025.md
   - terminal-mac-govijr-github.md
   - northcua-technical-report-zhang-2026.md
+  - claude-duet-safety-anthropic-2026.md
+  - dots-safety-openai-2026.md
+  - introducing-muse-meta-2026.md
 status: complete
 importance: high
 tags:
@@ -58,3 +61,7 @@ Surfaced via newsletter ingests; see [[index]].
 ## Newer evidence (2026-11-10 sweep)
 
 - NorthCUA-Pro (open, 397B) reports 88.6% on OSWorld-Verified from verified experience collection plus desktop–web GRPO. ([[northcua-technical-report-zhang-2026]])
+
+## Always-on agents (2026)
+
+- The 2026 [[always-on-agent|always-on agents]] run computer use on their own cloud computers. [[claude-duet|Claude Duet]] moves the browser onto a separate VM driven by a fixed command set (open, click, type), so cookies and site code never reach the model's machine. [[openai-dots|dots]] give each agent its own computer with OpenAI-maintained Chrome. [[meta-muse|Muse]] runs inside a per-user Secure VM whose outbound traffic is gated by a separate Sentinel agent. Compared in [[always-on-agent-implementations]].

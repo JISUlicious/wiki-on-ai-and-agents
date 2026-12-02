@@ -2,13 +2,14 @@
 title: Claude Opus 5.5
 type: entity
 created: 2026-10-02
-updated: 2026-11-19
+updated: 2026-12-02
 sources:
   - getting-the-most-out-of-opus-5-5-osmani-2026.md
   - what-a-task-costs-on-opus-5-5-osmani-2026.md
   - building-with-claude-sonnet-5-5-osmani-2026.md
   - why-is-ai-generated-language-so-hard-to-understand-clark-2026.md
   - measuring-ai-agents-as-teammates-collaborative-intelligence-wu-2026.md
+  - claude-duet-anthropic-2026.md
 family: claude
 predecessor: [[claude]]
 successors: []
@@ -69,5 +70,6 @@ Successor to Claude Opus 5 (no page yet), which every comparison in the posts us
 
 ## Related 2026 sources
 
+- [[introducing-claude-duet-anthropic-2026]] — Opus 5.5 powers [[claude-duet|Claude Duet]], Anthropic's always-on agent (2026-10-21)
 - Writer LLM in [[weight-space-programming-doesnt-need-transformers-ok-2026]]: hand-wrote sparse fact-table models without gradients.
 - [[frontier-design-benchmark-contra-labs-2026]] — #4 on the Frontier Design Benchmark (Elo 1691, 73% win rate), behind Claude Fable 5.2 and the human baseline

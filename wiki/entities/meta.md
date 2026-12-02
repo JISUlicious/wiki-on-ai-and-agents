@@ -2,9 +2,10 @@
 title: Meta
 type: entity
 created: 2026-05-17
-updated: 2026-05-17
+updated: 2026-12-02
 sources:
   - gaia-mialon-2023.md
+  - introducing-muse-meta-2026.md
 status: draft
 importance: medium
 tags:
@@ -27,3 +28,7 @@ Meta is the steward of the LLaMA open-weights model family — a major driver of
 - [[fair]]
 - [[gaia-mialon-2023]]
 - [[llama]]
+
+## Muse (2026)
+
+- [[meta-muse|Meta Muse]] (2026-09-08) is Meta's always-on personal agent on the Muse Spark model, with a per-user Secure VM and a separate Sentinel agent that approves all outbound traffic ([[introducing-muse-meta-2026]]). See [[always-on-agent]].

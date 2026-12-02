@@ -2,10 +2,13 @@
 title: Prompt Injection
 type: concept
 created: 2026-05-14
-updated: 2026-11-04
+updated: 2026-12-02
 sources:
   - greshake-indirect-injection-2023.md
   - terminal-mac-govijr-github.md
+  - claude-duet-safety-anthropic-2026.md
+  - dots-safety-openai-2026.md
+  - introducing-muse-meta-2026.md
 status: complete
 importance: high
 ---
@@ -58,3 +61,11 @@ Distinguishing "instruction" from "data" requires reasoning about *intent*, *tru
 
 - [[chatgpt-plugins-openai-2023]] — red-teamers found 'sophisticated prompt injection' via plugins (2023)
 - [[claude-code-mods-docs-2026]] — in-process mods with user permissions as a supply-chain surface
+
+## Architectural defenses in always-on agents (2026)
+
+- [[always-on-agent|Always-on agents]] read untrusted mail, web pages and chats without the user watching, so the 2026 vendors answer injection mostly with architecture:
+  - **[[claude-duet|Claude Duet]]**: a classifier outside the model, a separate browser VM, and credential placeholders swapped in by an outside proxy.
+  - **[[openai-dots|dots]]**: read-only tools for proactive work, and Auto-review in a control plane the dot cannot switch off.
+  - **[[meta-muse|Muse]]**: an egress-gating Sentinel agent.
+  - **Open-source clones**: plain-code gates such as payload-hash-bound approvals, origin trust for recipients and amounts, and taint tracking ([[always-on-agent-implementations]]).

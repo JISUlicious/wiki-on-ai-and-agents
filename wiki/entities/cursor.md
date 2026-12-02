@@ -2,11 +2,14 @@
 title: Cursor
 type: entity
 created: 2026-11-01
-updated: 2026-11-18
+updated: 2026-12-02
 sources:
   - cursor-early-changelog-archive.md
   - cursor-semantic-search-blog-2025.md
   - cursor-public-surface-study-2026-11-18.md
+  - introducing-grok-bot-xai-2026.md
+  - grok-bot-1-0-xai-2026.md
+  - grok-bot-reconstructed-readme.md
 status: draft
 importance: high
 tags:
@@ -46,3 +49,9 @@ Everything below comes from public docs. The product is closed source, so none o
 - By September 2026: search docs say it does not store codebase embeddings for search ([[cursor-docs-search-history]]). No reason was found. The 2026-11-18 docs say the same.
 
 See [[agentic-search]], [[composer-2-technical-report-cursor-2026]] and [[cursor-public-surface-study-2026]].
+
+## Grok Bot and the rename to Grok Build (2026)
+
+- The [[grok-bot|Grok Bot]] beta (2026-08-11) was offered to Cursor Pro, Pro+, Ultra and Teams subscribers alongside SuperGrok plans ([[introducing-grok-bot-xai-2026]]).
+- An unofficial reconstruction of the Grok Bot 0.18 macOS app credits the shipped app to Anysphere and uses Cursor as its default inference route (`sources/grok-bot-reconstructed-readme.md`).
+- The Grok Bot 1.0 page notes that **Cursor was renamed Grok Build on 2026-11-30** ([[grok-bot-1-0-xai-2026]]), under [[xai]]. The product description above predates the rename.
