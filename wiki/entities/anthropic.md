@@ -2,12 +2,13 @@
 title: Anthropic
 type: entity
 created: 2026-05-13
-updated: 2026-12-02
+updated: 2026-12-03
 sources:
   - gpt-3-brown-2020.md
   - anthropic-threat-intelligence-report-september-2026.md
   - claude-duet-anthropic-2026.md
   - claude-duet-safety-anthropic-2026.md
+  - anthropic-knowledge-wiki-quickstart-2026.md
 status: complete
 importance: high
 tags:
@@ -49,6 +50,7 @@ Anthropic publishes periodic reports on misuse of Claude: March 2025, August 202
 
 ## Related 2026 sources
 
+- [[knowledge-wiki-quickstart-anthropic-2026]] — knowledge-wiki quickstart on [[claude-managed-agents|Claude Managed Agents]]: a dynamic workflow compiles a document corpus into a provenance-stamped Markdown wiki that agents query read-only
 - [[introducing-claude-duet-anthropic-2026]] / [[claude-duet-safety-anthropic-2026]] — [[claude-duet|Claude Duet]] (2026-10-21), Anthropic's always-on personal agent on Opus 5.5: separate browser VM, credential proxy, auto mode classifier outside the model
 - [[whos-aligned-to-whom-agents-experts-judgment-herdagdelen-2026]] — RCT: 50 analysts matched a Claude Code agent's randomly assigned lean on 86% of analytical decisions, and few credited it (Oct 2026)
 - [[agentic-coding-trends-report-anthropic-2026]] — the 2026 predictions report — useful for its descriptive findings (AI used in ~60% of developer work but only **0–20% fully delegated**, and ~27% of AI-assisted work is newly viable rather than accelerated), with the caveat that it carries no methodology section and every case study is a customer

@@ -2,7 +2,7 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Wiki Index
@@ -117,6 +117,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[drex]] — Nace.AI's open decision models (8B–35B-A3B, Max 27B); Max beats Jev on Decision Index (2026-11)
 
 ### Software, libraries, and hardware platforms
+- [[claude-managed-agents]] — **entity (product)**: Anthropic's hosted agent platform (beta): agents, sessions, versioned memory stores, dynamic workflow runs, budgets
 - [[mlx]] — **entity (product)**: Apple's array framework; `load(lazy=True)` is the streaming hook; no upstream expert streaming; CUDA backend Linux-only
 - [[j-space-cognition-suite]] — **entity**: an Agent Skill package turning the J-space findings into an inference-time protocol; careful research digest, unmatched benchmark comparison
 - [[nanochat]] — Karpathy's minimal LLM training harness; Parcae baseline and reference autoresearch loop
@@ -426,7 +427,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[code-interpreter]]
 - [[project-memory]]
 - [[vector-database]]
-- [[llm-wiki]]
+- [[llm-wiki]] — LLM-maintained Markdown wiki compiled from sources and queried in place of per-question retrieval (Karpathy pattern; Anthropic's agent-facing variant)
 - [[bdi-agent]] — Belief-Desire-Intention agents (classical)
 - [[strips]] — 1971 planning system (paper not read)
 - [[a2a]] — Google's agent-to-agent protocol (Apr 2025)
@@ -1893,7 +1894,11 @@ Surfaced from the alphaXiv weekly digest (ingested 2026-06-18).
 - [[anymodelbot-codebase-study-2026]] — AnyModelBot: any-model local bot, verb-class gates, observe→act rules
 - [[hermes-proactive-radar-codebase-study-2026]] — Hermes plugin: HMAC consent tokens, ask-first cron proposals
 
+### Knowledge-wiki quickstart (ingested 2026-12-03)
+- [[knowledge-wiki-quickstart-anthropic-2026]] — Anthropic quickstart: a Managed Agents dynamic workflow (extract → resolve → analyze → organize) compiles a corpus into a provenance-stamped wiki that agents query read-only; Haiku from the wiki ≈ Sonnet on raw documents at about 1/15 the cost per answer
+
 ## Comparisons
+- [[knowledge-wiki-quickstart-vs-llm-wiki]] — Anthropic's agent-facing knowledge wiki vs Karpathy's LLM Wiki: build mode, provenance, conflicts, query write-back, porting to other harnesses
 - [[always-on-agent-implementations]] — Duet / dots / Grok Bot / Muse vs eight open-source clones: gates, credentials, cadence, defaults
 - [[layer-depth-hierarchy-cnn-vs-llm]] — CNN layer hierarchy vs transformer LLMs: general → specific holds in both; spatial ladder vs hourglass ending in vocabulary; read vs write evidence
 - [[fine-tuning-hardware-requirements-local-llms]] — memory to train or fine-tune 2026 local LLMs: method rules (16–18×P / 8×P / 2×P / 0.5×P), Qwen3.5 and Gemma 4 tables, hardware tiers, MoE total-parameter rule

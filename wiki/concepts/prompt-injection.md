@@ -2,13 +2,14 @@
 title: Prompt Injection
 type: concept
 created: 2026-05-14
-updated: 2026-12-02
+updated: 2026-12-03
 sources:
   - greshake-indirect-injection-2023.md
   - terminal-mac-govijr-github.md
   - claude-duet-safety-anthropic-2026.md
   - dots-safety-openai-2026.md
   - introducing-muse-meta-2026.md
+  - anthropic-knowledge-wiki-quickstart-2026.md
 status: complete
 importance: high
 ---
@@ -51,6 +52,7 @@ Distinguishing "instruction" from "data" requires reasoning about *intent*, *tru
 
 ## Related 2026 sources
 
+- [[knowledge-wiki-quickstart-anthropic-2026]] — documents compiled into a shared wiki are treated as untrusted: every prompt says that what it reads is data, agents have file tools only and no network, each tool call goes through the `auto` permission policy, and every memory write can be rolled back
 - [[stealing-reasoning-traces-panfilov-2026]] — injections hidden entirely inside encrypted reasoning blocks, invisible in the visible transcript
 - [[mind-viruses-papadopoulos-2026]] — self-propagating payloads that survive a context wipe by living in the agent's own writable instruction file
 - [[ai-enabled-cyber-operations]] — prompt injection as a route to stolen API keys: attackers compromised AI wrapper services' LiteLLM implementations and OpenClaw deployments to exfiltrate production credentials, then used the stolen access as attack compute and as cover

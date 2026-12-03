@@ -2,9 +2,10 @@
 title: Claude Sonnet 5.5
 type: entity
 created: 2026-10-02
-updated: 2026-11-19
+updated: 2026-12-03
 sources:
   - building-with-claude-sonnet-5-5-osmani-2026.md
+  - anthropic-knowledge-wiki-quickstart-2026.md
 family: claude
 predecessor: [[claude]]
 successors: []
@@ -62,4 +63,5 @@ Successor to Claude Sonnet 5 (no page yet), with the same tokenizer and prices. 
 
 ## Related 2026 sources
 
+- [[knowledge-wiki-quickstart-anthropic-2026]] — Sonnet 5.5 is the lead agent that writes the build workflow and the raw-documents baseline (92.8); a Haiku 5.5 analyst reading the wiki scores 91.9 at about 1/15 the cost per answer
 - [[frontier-design-benchmark-contra-labs-2026]] — #6 on the Frontier Design Benchmark (Elo 1667, 69% win rate)

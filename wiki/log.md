@@ -2,10 +2,14 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Activity Log
+
+## [2026-12-03] ingest | Anthropic knowledge-wiki quickstart (claude-quickstarts/managed-agents/knowledge-wiki)
+
+Ingested `sources/anthropic-knowledge-wiki-quickstart-2026.md`, a snapshot of the repository folder at commit 4a4224b (2026-11-06): README, CLAUDE.md, skill.md, the four prompts, and the notebook's text and agent setup. The code was read, not run. Pages created: [[knowledge-wiki-quickstart-anthropic-2026]], [[claude-managed-agents]], [[knowledge-wiki-quickstart-vs-llm-wiki]]. Pages updated: [[llm-wiki]] (stub expanded to a full page), [[dynamic-workflows]], [[memory-consolidation]], [[multi-agent-memory]], [[retrieval-augmented-generation]], [[prompt-injection]], [[anthropic]], [[claude-sonnet-5-5]]. Key takeaways: the quickstart is the LLM Wiki pattern rebuilt for agents. It is built in one unattended multi-agent run, carries provenance on every fact, keeps CONFLICT marks, and is queried read-only with no write-back. The content (schema, prompts, Markdown) ports to other harnesses; the memory store, workflow runs, budget and permission policy are Managed Agents–specific. No contradictions with existing pages.
 
 ## [2026-12-02] ingest | Always-on agents: Claude Duet, OpenAI dots, Grok Bot, Meta Muse + 8 open-source clones
 

@@ -2,10 +2,11 @@
 title: Dynamic Workflows (Claude Code)
 type: concept
 created: 2026-06-03
-updated: 2026-10-06
+updated: 2026-12-03
 sources:
   - claude-code-dynamic-workflows-2026.md
   - claude-code-dynamic-workflows-harness-2026.md
+  - anthropic-knowledge-wiki-quickstart-2026.md
 status: complete
 importance: high
 builds-on:
@@ -100,3 +101,8 @@ The engineering post catalogs reusable patterns the script encodes:
 - [[agentic-workflow-patterns]] — the human-written workflows this replaces
 - [[subagents]] — the unit dynamic workflows fan out
 - [[claude-code-changelog-2026]] — dated /loop (2026-03-06) and /goal (2026-05-11)
+
+## Managed Agents variant (2026)
+
+- On [[claude-managed-agents|Claude Managed Agents]], a lead agent with a `multiagent_20261001` block writes and starts **workflow runs** from one plain `user.message`. The run can be limited to named **predefined agents**, with inline agents and subagents off. A run works up to 64 threads at a time, and the session budget caps total spend.
+- The [[knowledge-wiki-quickstart-anthropic-2026|knowledge-wiki quickstart]] uses this to build a wiki: 25 extractors → 1 resolver → 25 analyzers → 1 organizer on its `core` corpus. The notebook then checks the platform's run records against what was meant to run ("the records win" over the lead agent's own account).

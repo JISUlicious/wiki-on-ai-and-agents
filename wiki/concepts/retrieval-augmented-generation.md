@@ -2,11 +2,12 @@
 title: Retrieval-Augmented Generation (RAG)
 type: concept
 created: 2026-05-13
-updated: 2026-11-10
+updated: 2026-12-03
 sources:
   - rag-lewis-2020.md
   - retriever-free-retrieval-decision-models-wan-2026.md
   - is-complex-agentic-memory-always-needed-naive-rag-bao-2026.md
+  - anthropic-knowledge-wiki-quickstart-2026.md
 status: complete
 importance: high
 ---
@@ -65,6 +66,7 @@ Common variations:
 
 ## Related 2026 sources
 
+- [[knowledge-wiki-quickstart-anthropic-2026]] — compiled-wiki alternative to per-question search: agents read a pre-built Markdown wiki instead of the raw documents; Anthropic reports Haiku from the wiki ≈ Sonnet on raw documents at about 1/15 the cost per answer, break-even about 240 questions
 Surfaced via newsletter ingests; see [[index]] for full grouping.
 
 - [[agentir-reasoning-aware-retrieval-chen-2026]] — AgentIR Reasoning Aware Retrieval for Deep Research Agents
