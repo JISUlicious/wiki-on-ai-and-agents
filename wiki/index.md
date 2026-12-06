@@ -2,7 +2,7 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 # Wiki Index
@@ -59,6 +59,15 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[genie-3]] — DeepMind Genie 3 (Aug 2025): the first real-time interactive world model; 720p/24fps, consistent for a few minutes, promptable world events
 - [[genie-4]] — DeepMind Genie 4 (Oct 2026): real-time world model with native audio and dialogue, steered by Gemini in the loop; research preview
 - [[realm]] — Retrieval-augmented pre-training with a learned retriever (Guu 2020); precedes DPR and RAG
+
+### Models — JEPA family
+- [[i-jepa]] — Meta FAIR's image JEPA (2023): latent block prediction; 81.1 ImageNet linear probe
+- [[v-jepa]] — FAIR's video JEPA (2024): latent 3D-tube prediction, L1 loss, attentive probe; SSv2 72.2
+- [[v-jepa-2]] — FAIR's 1B video JEPA (2025) on 1M+ hours; V-JEPA 2-AC plans robot arms zero-shot
+- [[v-jepa-2-1]] — V-JEPA 2.1 (2026): dense context losses and deep supervision fix patch features; 2B parameters
+- [[lejepa]] — LeJEPA (2025): SIGReg as the only anti-collapse term; one hyperparameter, no EMA teacher or predictor
+- [[levljepa]] — LeVLJEPA (2026): non-contrastive image–text JEPA with SIGReg; best frozen VLM backbone at ViT-B
+- [[levjepa]] — LeVJEPA (2026): video LeJEPA, 95% token drop, causal attention; 5.6–20.8× fewer FLOPs than V-JEPA 2, tested up to ViT-L only
 
 ### Agent products (2026 era)
 - [[claude-duet]] — Anthropic's always-on personal agent (2026-10-21, Opus 5.5): separate browser VM, credential proxy, classifiers outside the model
@@ -213,6 +222,8 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[sid-bidasaria]] — Anthropic MTS; co-author of the dynamic-workflows engineering post
 - [[francois-chollet]] — Keras creator, ARC Prize co-founder; designer of ARC-AGI 1/2/3, the wiki's harness-effect test bed
 - [[daniel-kahneman]] — Psychologist; *Thinking, Fast and Slow* (2011) popularized System 1 / System 2
+- [[randall-balestriero]] — Brown University / Meta FAIR; first author of LeJEPA, SIGReg and the JEPA Platonic theorem
+- [[mahmoud-assran]] — Meta FAIR; first author of I-JEPA and V-JEPA 2
 
 ### Organizations
 - [[xai]] — Grok models and products (posts branded SpaceX Super Intelligence in 2026); Grok Bot, Grok Build
@@ -324,6 +335,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[mixture-of-experts]] — Sparse expert routing; decouples total capacity from per-token compute (active vs total params)
 - [[world-model]] — Learned model of environment dynamics; predict latent states, not just tokens (Cosmos 3, Mirage, JEPA, Genie 3/4)
 - [[jepa]] — Joint-Embedding Predictive Architecture: predict embeddings, not tokens or pixels (LeCun 2022)
+- [[sigreg]] — Sketched Isotropic Gaussian Regularization: Epps–Pulley test on random 1-D projections pushes embeddings toward N(0, I)
 - [[state-space-model]] — Fixed-state linear recurrences: S4 → Mamba → Mamba-2 (SSD = linear attention) → Gated DeltaNet; recall limit and hybrids (rewritten from primary sources 2026-10-27)
 - [[encoder-decoder]] — Two-stack architecture for seq2seq tasks
 - [[attention-mechanism]] — Query/key/value weighted aggregation
@@ -1897,7 +1909,17 @@ Surfaced from the alphaXiv weekly digest (ingested 2026-06-18).
 ### Knowledge-wiki quickstart (ingested 2026-12-03)
 - [[knowledge-wiki-quickstart-anthropic-2026]] — Anthropic quickstart: a Managed Agents dynamic workflow (extract → resolve → analyze → organize) compiles a corpus into a provenance-stamped wiki that agents query read-only; Haiku from the wiki ≈ Sonnet on raw documents at about 1/15 the cost per answer
 
+### JEPA lineage (ingested 2026-12-06)
+- [[i-jepa-assran-2023]] — I-JEPA: image representations by predicting latent target blocks (Assran et al., 2023, arXiv 2301.08243)
+- [[v-jepa-bardes-2024]] — V-JEPA: feature prediction alone learns video representations (Bardes et al., 2024, arXiv 2404.08471)
+- [[v-jepa-2-assran-2025]] — V-JEPA 2: scaled video JEPA for understanding, prediction and zero-shot robot planning (Assran et al., 2025, arXiv 2506.09985)
+- [[lejepa-balestriero-2025]] — LeJEPA: isotropic Gaussian embeddings are optimal; SIGReg replaces JEPA heuristics (Balestriero & LeCun, 2025, arXiv 2511.08544)
+- [[v-jepa-2-1-mur-labadia-2026]] — V-JEPA 2.1: dense predictive loss and deep self-supervision for patch features (Mur-Labadia et al., 2026)
+- [[levljepa-kuhn-2026]] — LeVLJEPA: non-contrastive vision–language pretraining with SIGReg (Kuhn et al., 2026, arXiv 2607.00784)
+- [[levjepa-kuhn-2026]] — LeVJEPA: efficient video JEPA with SIGReg, token dropping and causal attention; scalability shown to ViT-L only (Kuhn et al., 2026)
+
 ## Comparisons
+- [[jepa-model-lineage]] — I-JEPA → LeVJEPA: FAIR's V-JEPA branch vs the SIGReg "Le-" branch, with a scalability row
 - [[knowledge-wiki-quickstart-vs-llm-wiki]] — Anthropic's agent-facing knowledge wiki vs Karpathy's LLM Wiki: build mode, provenance, conflicts, query write-back, porting to other harnesses
 - [[always-on-agent-implementations]] — Duet / dots / Grok Bot / Muse vs eight open-source clones: gates, credentials, cadence, defaults
 - [[layer-depth-hierarchy-cnn-vs-llm]] — CNN layer hierarchy vs transformer LLMs: general → specific holds in both; spatial ladder vs hourglass ending in vocabulary; read vs write evidence

@@ -2,7 +2,7 @@
 title: World Model
 type: concept
 created: 2026-06-19
-updated: 2026-11-03
+updated: 2026-12-06
 sources:
   - cosmos-3-omnimodal-world-models-for-physical-ai-nvidia-2026.md
   - latent-spatial-memory-for-video-world-models-wang-2026.md
@@ -10,6 +10,9 @@ sources:
   - agentic-world-modeling-foundations-capabilities-laws-chu-2026.md
   - genie-4-new-generation-of-world-simulation-deepmind-2026.md
   - platonic-representation-hypothesis-jepas-balestriero-2026.md
+  - v-jepa-2-assran-2025.md
+  - v-jepa-2-1-mur-labadia-2026.md
+  - levjepa-kuhn-2026.md
 status: draft
 importance: medium
 tags:
@@ -49,6 +52,7 @@ World models are the bridge between language agents and **embodied / physical AI
 
 ## Related 2026 sources
 
+- [[v-jepa-2-assran-2025]] / [[v-jepa-2-1-mur-labadia-2026]] — the strongest JEPA world-model evidence in the wiki. V-JEPA 2-AC learns an action-conditioned latent predictor from under 62 hours of unlabeled robot video and plans by CEM+MPC (16 s per action). It reaches 65–80% zero-shot pick-and-place, against 10–15% for Octo. V-JEPA 2.1 lifts grasp success to 80% and makes navigation planning 10× faster than NWM. [[levjepa-kuhn-2026]] builds causality into the encoder but does not test planning.
 Surfaced via newsletter ingests; see [[index]].
 
 - [[can-llm-agents-infer-world-models-menaged-2026]] — world-model inference as agentic DFA learning

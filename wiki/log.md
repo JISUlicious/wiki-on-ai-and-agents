@@ -2,10 +2,25 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 # Activity Log
+
+## [2026-12-06] ingest | JEPA lineage: I-JEPA → V-JEPA → V-JEPA 2 → V-JEPA 2.1, LeJEPA → LeVLJEPA / LeVJEPA
+
+Ingested 7 arXiv papers (`sources/i-jepa-assran-2023`, `v-jepa-bardes-2024`, `v-jepa-2-assran-2025`, `lejepa-balestriero-2025`, `v-jepa-2-1-mur-labadia-2026`, `levljepa-kuhn-2026`, `levjepa-kuhn-2026`, each .pdf + .md). Pages created: [[i-jepa-assran-2023]], [[v-jepa-bardes-2024]], [[v-jepa-2-assran-2025]], [[lejepa-balestriero-2025]], [[v-jepa-2-1-mur-labadia-2026]], [[levljepa-kuhn-2026]], [[levjepa-kuhn-2026]], [[i-jepa]], [[v-jepa]], [[v-jepa-2]], [[v-jepa-2-1]], [[lejepa]], [[levljepa]], [[levjepa]], [[randall-balestriero]], [[mahmoud-assran]], [[sigreg]], [[jepa-model-lineage]]. Pages updated: [[jepa]] (named members linked, lineage section, draft → complete), [[yann-lecun]], [[world-model]], [[dinov2]], [[clip]], [[fair]], [[platonic-representation-hypothesis-jepas-balestriero-2026]]. The user also asked about LeVJEPA's scalability. [[levjepa-kuhn-2026]] has a Scalability section, and [[jepa-model-lineage]] has a scalability row. Measured against epoch-matched V-JEPA 2 reproductions, LeVJEPA's FLOP saving shrinks with model size: 20.8× at ViT-S, about 7.6× at ViT-B and 5.6× at ViT-L. There are no runs above ViT-L and no scaling-law fit, and absolute accuracy is far below published V-JEPA 2. Caveats recorded:
+- LeJEPA's 79% ImageNet figure appears only in its abstract.
+- I-JEPA+STOP beats LeJEPA on its own transfer table.
+- V-JEPA 2.1 reports no compute.
+- LeVLJEPA trails on zero-shot accuracy.
+- The "Le-" papers share authors.
+
+No contradictions with existing pages.
+
+## [2026-12-06] query | JEPA model
+
+Question: "jepa model". Not filed. Key pages consulted: [[jepa]], [[world-model]], [[yann-lecun]], [[platonic-representation-hypothesis-jepas-balestriero-2026]], [[learn-from-your-own-latents-korchinski-2026]], [[lingbot-touch-heterogeneous-tactile-representation-han-2026]], [[dinov2]], [[ncp-archpreview-next-concept-prediction-shanghai-ai-lab-2026]].
 
 ## [2026-12-03] ingest | Anthropic knowledge-wiki quickstart (claude-quickstarts/managed-agents/knowledge-wiki)
 

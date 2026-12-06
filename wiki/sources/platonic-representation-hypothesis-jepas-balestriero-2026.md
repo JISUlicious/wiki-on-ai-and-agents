@@ -2,9 +2,10 @@
 title: "Proving and Improving the Platonic Representation Hypothesis with JEPAs"
 type: source
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-06
 sources:
   - platonic-representation-hypothesis-jepas-balestriero-2026.md
+  - lejepa-balestriero-2025.md
 arxiv_id: "2610.39302"
 authors:
   - Randall Balestriero
@@ -91,3 +92,7 @@ Most experiments vary the text encoder (a BERT trained from scratch with the LeJ
 - Huh, Cheung, Wang and Isola, "Position: The Platonic Representation Hypothesis", ICML 2024 ([arXiv:2405.07987](https://arxiv.org/abs/2405.07987)), the hypothesis being proved
 - Balestriero and LeCun, "LeJEPA" ([arXiv:2511.08544](https://arxiv.org/abs/2511.08544)), the training objective
 - Schnaus et al., "Shared geometry as a rosetta stone" ([arXiv:2610.09411](https://arxiv.org/abs/2610.09411)), the pair-free alignment method
+
+## Related JEPA pages
+
+- The training objective is [[lejepa]] / [[sigreg|SIGReg]] ([[lejepa-balestriero-2025]]). The first author is [[randall-balestriero]]. Family overview: [[jepa-model-lineage]].

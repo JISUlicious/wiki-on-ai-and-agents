@@ -2,9 +2,16 @@
 title: Yann LeCun
 type: entity
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-06
 sources:
   - platonic-representation-hypothesis-jepas-balestriero-2026.md
+  - i-jepa-assran-2023.md
+  - v-jepa-bardes-2024.md
+  - v-jepa-2-assran-2025.md
+  - lejepa-balestriero-2025.md
+  - v-jepa-2-1-mur-labadia-2026.md
+  - levljepa-kuhn-2026.md
+  - levjepa-kuhn-2026.md
 affiliations:
   - org: [[meta]]
     start: 2013
@@ -43,3 +50,10 @@ LeCun is a long-standing critic of autoregressive next-token prediction as a pat
 
 - [[platonic-representation-hypothesis-jepas-balestriero-2026]]
 - [AMI Labs coverage, Built In](https://builtin.com/articles/ami-labs-yann-lecun)
+
+## JEPA models (2023–2026)
+
+- He is a co-author of FAIR's [[i-jepa]], [[v-jepa]], [[v-jepa-2]] and [[v-jepa-2-1]].
+- With [[randall-balestriero|Balestriero]] he wrote [[lejepa]], which introduced [[sigreg|SIGReg]].
+- He is on [[levjepa]] with an AMI Labs affiliation. That paper is the group's first to list AMI Labs.
+- See [[jepa-model-lineage]].

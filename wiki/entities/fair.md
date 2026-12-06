@@ -2,9 +2,13 @@
 title: FAIR (Facebook AI Research / Meta AI)
 type: entity
 created: 2026-05-13
-updated: 2026-09-30
+updated: 2026-12-06
 sources:
   - dpr-karpukhin-2020.md
+  - i-jepa-assran-2023.md
+  - v-jepa-bardes-2024.md
+  - v-jepa-2-assran-2025.md
+  - v-jepa-2-1-mur-labadia-2026.md
 status: draft
 importance: high
 tags:
@@ -28,4 +32,5 @@ In this wiki, FAIR is the origin of [[dpr-karpukhin-2020|DPR]] and [[rag-lewis-2
 
 ## Related 2026 sources
 
+- [[i-jepa-assran-2023]] / [[v-jepa-bardes-2024]] / [[v-jepa-2-assran-2025]] / [[v-jepa-2-1-mur-labadia-2026]] — FAIR's JEPA line: [[i-jepa]], [[v-jepa]], [[v-jepa-2]] (with V-JEPA 2-AC robot planning) and [[v-jepa-2-1]]. See [[jepa-model-lineage]].
 - [[breaking-the-token-ceiling-byte-model-distillation-marathe-2026]] — Meta: token→byte logit distillation; ~1B byte students overtake token students at high compute (extrapolated)

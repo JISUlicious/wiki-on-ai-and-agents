@@ -2,9 +2,10 @@
 title: CLIP
 type: entity
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-06
 sources:
   - platonic-representation-hypothesis-jepas-balestriero-2026.md
+  - levljepa-kuhn-2026.md
 family: clip
 builds-on:
   - [[vit]]
@@ -35,3 +36,9 @@ The model details on this page come from the CLIP paper, which has no source pag
 
 - [[platonic-representation-hypothesis-jepas-balestriero-2026]]
 - [CLIP, arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+
+## Non-contrastive alternative (2026)
+
+- [[levljepa]] replaces CLIP's InfoNCE with cross-modal latent prediction plus [[sigreg|SIGReg]], so it needs no negatives.
+- At ViT-B/16 on Datacomp-L it trails on zero-shot (ImageNet 42.45 vs 47.32 for InfoNCE and 50.78 for SigLIP) and ties on linear probes.
+- It is the better frozen VLM backbone (+2.6 to +4.8 on VQAv2).

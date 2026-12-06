@@ -2,12 +2,19 @@
 title: JEPA (Joint-Embedding Predictive Architecture)
 type: concept
 created: 2026-11-03
-updated: 2026-11-17
+updated: 2026-12-06
 sources:
   - platonic-representation-hypothesis-jepas-balestriero-2026.md
   - learn-from-your-own-latents-korchinski-2026.md
   - lingbot-touch-heterogeneous-tactile-representation-han-2026.md
-status: draft
+  - i-jepa-assran-2023.md
+  - v-jepa-bardes-2024.md
+  - v-jepa-2-assran-2025.md
+  - lejepa-balestriero-2025.md
+  - v-jepa-2-1-mur-labadia-2026.md
+  - levljepa-kuhn-2026.md
+  - levjepa-kuhn-2026.md
+status: complete
 importance: medium
 ---
 
@@ -21,7 +28,7 @@ A **Joint-Embedding Predictive Architecture** is a self-supervised learning setu
 - **A prediction term.** One embedding is predicted from the other, either directly or through a learned predictor that may be conditioned on an action.
 - **An anti-collapse term.** Without it, mapping every input to the same vector would minimize the prediction loss. Methods differ here: VICReg and Barlow Twins regularize the covariance, contrastive methods push negatives apart, and LeJEPA's **SIGReg** (Balestriero and LeCun, 2025) pushes embeddings toward an isotropic Gaussian.
 
-Named members of the family include I-JEPA (images), V-JEPA (video) and LeJEPA. These have no pages in this wiki yet.
+Named members of the family include [[i-jepa|I-JEPA]] (images), [[v-jepa|V-JEPA]], [[v-jepa-2|V-JEPA 2]] and [[v-jepa-2-1|V-JEPA 2.1]] (video), [[lejepa|LeJEPA]], [[levjepa|LeVJEPA]] (video) and [[levljepa|LeVLJEPA]] (image–text). See [[jepa-model-lineage]].
 
 ## What the wiki's sources say
 
@@ -48,3 +55,18 @@ Both results come from the JEPA side of a debate with next-token prediction, and
 ## Related 2026 sources
 
 - [[lingbot-touch-heterogeneous-tactile-representation-han-2026]] — Tactile-JEPA (Robbyant): latent masked prediction on 5K hours of touch beats VAE/MAE reconstruction (0.90 vs 3.03/3.07 mm contact error at 1K h), and the VAE gets worse with more data
+
+## Model lineage (2023–2026)
+
+Two branches grew out of LeCun's proposal. They are compared in [[jepa-model-lineage]].
+
+- **FAIR's V-JEPA line keeps the EMA teacher, stop-gradient and predictor, and scales up.**
+  - [[i-jepa]] (2023): latent block prediction on images; 81.1 ImageNet linear probe.
+  - [[v-jepa]] (2024): 3D tube masking on video, with an L1 loss and an attentive probe.
+  - [[v-jepa-2]] (2025): 1B parameters and over 1M hours of video. V-JEPA 2-AC plans robot arms zero-shot from under 62 hours of robot video.
+  - [[v-jepa-2-1]] (2026): adds dense context losses and deep supervision to fix noisy patch features; 2B parameters.
+- **Balestriero and LeCun's "Le-" line replaces the heuristics with theory.**
+  - [[lejepa]] (2025) proves that an isotropic Gaussian embedding is optimal for downstream probes and enforces it with [[sigreg|SIGReg]]. It uses one hyperparameter and no EMA teacher or predictor.
+  - [[levljepa]] (2026) applies this to image–text pretraining without negatives.
+  - [[levjepa]] (2026) applies it to video with 95% token dropping and causal attention. Its authors report matching a retrained V-JEPA 2 at 5.6–20.8× fewer FLOPs, measured up to ViT-L only.
+- **The strongest JEPA evidence for world models is still V-JEPA 2-AC and V-JEPA 2.1.** Both branches publish from the same circle of authors (FAIR, LeCun, Balestriero and later AMI Labs), so independent replication remains thin.

@@ -2,10 +2,14 @@
 title: DINOv2
 type: entity
 created: 2026-11-03
-updated: 2026-11-11
+updated: 2026-12-06
 sources:
   - platonic-representation-hypothesis-jepas-balestriero-2026.md
   - e-means-outperforming-k-means-bessa-2026.md
+  - v-jepa-bardes-2024.md
+  - v-jepa-2-assran-2025.md
+  - v-jepa-2-1-mur-labadia-2026.md
+  - levjepa-kuhn-2026.md
 family: dino
 builds-on:
   - [[vit]]
@@ -42,3 +46,9 @@ The model details on this page come from the DINOv2 paper, which has no source p
 ## Newer evidence (2026-11-11)
 
 - DINO10B, a 10-billion-vector dataset of DINO features (1024 dimensions), was released with e-means as a benchmark for clustering and nearest-neighbour search at scale. ([[e-means-outperforming-k-means-bessa-2026]])
+
+## As a JEPA baseline (2024–2026)
+
+- [[v-jepa]] beats DINOv2 by more than 21 points on SSv2 but trails it on appearance tasks (ImageNet 77.4 vs 86.2).
+- [[v-jepa-2-1]] trains on DINOv2's LVD-142M images.
+- In [[levjepa]], a DINOv2 trained on the same video frames at matched FLOPs gets 53.8 on ImageNet against LeVJEPA's 50.7, but only 16.9 on SSv2 against 30.4.
