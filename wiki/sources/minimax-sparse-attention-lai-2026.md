@@ -2,9 +2,11 @@
 title: "MiniMax Sparse Attention"
 type: source
 created: 2026-06-18
-updated: 2026-06-18
+updated: 2026-12-07
 sources:
   - minimax-sparse-attention-lai-2026.md
+  - mflashkv-minimax-2026.md
+  - minimax-m4-technical-report-2026.md
 arxiv_id: "2606.13392"
 authors:
   - Xunhao Lai
@@ -53,4 +55,5 @@ The design follows a simplicity/scalability principle (Occam's razor over ablate
 
 ## Related 2026 sources
 
+- [[mflashkv-xu-2026]] / [[minimax-m4]] — the successor, MSA2: shared-KV MQA (4× smaller per-token KV than MSA), 16-token blocks with k=128 instead of 128-token blocks with k=16, and a 2-layer-lookahead pooled indexer that lets [[mflashkv]] keep the KV on SSD
 - [[sparse-attention]] — the concept page: [[trained-sparse-attention|trained sparse attention]] (this, QSA) vs offline-assigned (MInference) vs online (FlexPrefill, Token Sparse Attention), and the attention-share bound they all live under

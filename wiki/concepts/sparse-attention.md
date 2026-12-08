@@ -2,11 +2,12 @@
 title: Sparse Attention
 type: concept
 created: 2026-09-03
-updated: 2026-09-30
+updated: 2026-12-07
 sources:
   - minference-dynamic-sparse-attention-jiang-2024.md
   - token-sparse-attention-jo-2026.md
   - minimax-sparse-attention-lai-2026.md
+  - mflashkv-minimax-2026.md
 builds-on:
   - [[attention-mechanism]]
 status: complete
@@ -68,6 +69,7 @@ Trained sparse attention — [[minimax-sparse-attention-lai-2026|MiniMax]]'s 28.
 
 ## Related 2026 sources
 
+- [[mflashkv-xu-2026]] — block-sparse selection makes per-step KV reads small enough to serve from SSD, once the model is trained to make its selection two layers early ([[kv-cache-offloading]])
 - [[language-models-can-control-their-own-attention-ho-2026]] — a fourth answer to *who decides* the sparsity pattern — **the model declares it in its own chain-of-thought** and the engine parses it like a tool call, driving selection cost from O(N) to zero. **Decode-time, not prefill**: attended tokens fall 52.0% on [[gemma|Gemma]]-4-31B for 1.27 pp of accuracy
 - [[trained-sparse-attention]] — the lineage where the selector is trained in — NSA, MoBA, DeepSeek-V3.2's DSA — and why a retrofit cannot afford the sparsity a trained model can
 - [[native-sparse-attention-yuan-2025]] — three-branch trained sparsity, ACL 2025 best paper; 9× kernel at 64K, no end-to-end number anywhere

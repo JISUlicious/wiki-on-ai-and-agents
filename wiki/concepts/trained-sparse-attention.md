@@ -2,7 +2,7 @@
 title: Trained Sparse Attention
 type: concept
 created: 2026-09-10
-updated: 2026-09-30
+updated: 2026-12-07
 sources:
   - native-sparse-attention-yuan-2025.md
   - moba-mixture-of-block-attention-lu-2025.md
@@ -10,6 +10,7 @@ sources:
   - flashmemory-lookahead-sparse-attention-wang-2026.md
   - misa-mixture-of-indexer-sparse-attention-zhou-2026.md
   - gated-sparse-attention-shen-2026.md
+  - mflashkv-minimax-2026.md
 status: complete
 importance: high
 ---
@@ -74,5 +75,6 @@ The practical consequence for anyone choosing a model rather than a kernel: **a 
 
 ## Related 2026 sources
 
+- [[mflashkv-xu-2026]] — MSA2 in MiniMax-M4 trains the indexer to select from layer ℓ−2's state with a 4× learned-pooled FP4 index. Retrained, it recovers RULER-512K. Applied without retraining, multi-key retrieval falls from 81.8% to 32.8%. The early selection is what lets KV be fetched from SSD in time
 - [[deepseek-v4.1-flash-kv-cache-compression-deepseek-2026]] — DeepSeek-V4.1-Flash: encoder–decoder prefill split, cross-layer sparse KV reuse, FP4 KV; indexer cut to 32 heads, top-k 512
 - [[hysparse2-hybrid-sparse-attention-two-level-kv-sharing-wei-2026]] — HySparse2 (Xiaomi): YOCO-style KV bridging plus token-level sparse KV reuse; prefill exits at half depth

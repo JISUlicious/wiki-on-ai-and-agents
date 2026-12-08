@@ -2,9 +2,10 @@
 title: KV-Cache
 type: concept
 created: 2026-05-16
-updated: 2026-10-23
+updated: 2026-12-07
 sources:
   - em-llm-fountas-2024.md
+  - mflashkv-minimax-2026.md
 status: draft
 importance: medium
 tags:
@@ -45,6 +46,7 @@ The cache is a memory consumer independent of parameter count, scaling with cont
 
 ## Related 2026 sources
 
+- [[mflashkv-xu-2026]] — MiniMax's MFlashKV: the model is trained to pick KV blocks two layers early, so the KV can live on a disaggregated SSD pool (one 16-token FP8 block = one 4 KiB page) at 99.3% of all-HBM throughput. See [[kv-cache-offloading]]
 - [[toktier-exact-stateful-tokenization-zhang-2026]] — once prefix caching works the bottleneck moves upstream: tokenization grows to 64% of TTFT, because caching cannot start until token IDs exist
 - [[sparse-prefill]] — every token-dropping method leaves dropped tokens with **no KV entry** — gone for the generation and later turns; only LazyLLM and SlimInfer can revive them
 - [[token-pruning]] — distinct from KV *eviction* (SnapKV, H2O): pruning skips the tokens' attention and FFN during prefill, eviction prefills everything then forgets

@@ -7,6 +7,39 @@ updated: 2026-12-06
 
 # Activity Log
 
+## [2026-12-07] ingest | MFlashKV (MiniMax) — KV cache on SSD for sparse attention
+
+Ingested the MFlashKV paper (`sources/mflashkv-minimax-2026.pdf/.md`, from github.com/MiniMax-AI/MFlashKV at commit d9abc9d), and the repository's README and file layout. The MiniMax-M4 technical report (`sources/minimax-m4-technical-report-2026.pdf/.md`) was read only for MSA2 (§2.1) and MFlashKV (§3.3.2); its other sections are not summarized. Pages created: [[mflashkv-xu-2026]], [[mflashkv]], [[minimax-m4]], [[kv-cache-offloading]]. Pages updated: [[minimax]], [[kv-cache]], [[trained-sparse-attention]], [[sparse-attention]], [[minimax-sparse-attention-lai-2026]], [[qwen3.8-flash-next]].
+
+Key takeaways:
+- MiniMax trains the model so each layer selects its KV blocks two layers early. That window hides the index scan (4× learned-pooled FP4, resident in HBM) and the SSD fetches.
+- A 16-token FP8 block of shared 256-dimensional KV is exactly one 4 KiB page.
+- GPU-driven RDMA–NVMe I/O needs no per-I/O CPU work.
+- Throughput: 99.3% of all-HBM while the KV fits in HBM; 1.5–1.8× Janus; 1.39× HiCache under a 25 ms TPOT target.
+- Caveats: it needs a model trained for it, results come from one vendor's testbed, and the post-SFT table is mixed.
+
+No contradictions.
+
+## [2026-12-06] query | Filed: JEPA vs transformers and JEPA for generative AI
+
+Filed the four JEPA queries asked earlier today as [[jepa-for-generative-ai]]. They covered transformers vs JEPA, why the objective matters, embedding vs generation, and a JEPA encoder + LLM with LoRA. Index updated under Queries.
+
+## [2026-12-06] query | JEPA encoder + open-weights LLM with LoRA as a low-cost generator
+
+Question: "how about JEPA encodes the input and attached LLM (mostly pre-trained, just like open weights) modded with LoRA do the generations? will it utilizes JEPA's encoding ability with smallest resources?". Not filed. Key pages consulted: [[multimodal-llm]], [[lora]], [[levljepa-kuhn-2026]], [[v-jepa-2-assran-2025]], [[platonic-representation-hypothesis-jepas-balestriero-2026]], [[jepa]].
+
+## [2026-12-06] query | Is JEPA an embedding model, and can it be made to generate?
+
+Question: "JEPA is not generating but learning the representations? like embedding models? can it be modified to generate or plug-in to some generator to be used as a gen ai?". Not filed. Key pages consulted: [[jepa]], [[v-jepa-2-assran-2025]], [[platonic-representation-hypothesis-jepas-balestriero-2026]], [[levljepa-kuhn-2026]], [[cola-continuous-latent-diffusion-language-model-guo-2026]], [[ncp-archpreview-next-concept-prediction-shanghai-ai-lab-2026]], [[dual-encoder]], [[clip]].
+
+## [2026-12-06] query | Why the training objective changes so much, how big the JEPA gap is, and why JEPA is not a product
+
+Question: "how does it makes it different by just modding the training objective? how much difference does it makes and why it is not commercially available if it is powerful?". Not filed. Key pages consulted: [[bert]], [[v-jepa-bardes-2024]], [[lingbot-touch-heterogeneous-tactile-representation-han-2026]], [[platonic-representation-hypothesis-jepas-balestriero-2026]], [[ncp-archpreview-next-concept-prediction-shanghai-ai-lab-2026]], [[v-jepa-2-assran-2025]], [[levljepa-kuhn-2026]], [[levjepa-kuhn-2026]], [[yann-lecun]], [[jepa-model-lineage]].
+
+## [2026-12-06] query | Transformers vs JEPA, and whether JEPA could follow the transformer
+
+Question: "compare transformers and jepa. What makes jepa special and has potential of taking place of post-transformer architecture?". Not filed. Key pages consulted: [[transformer-architecture]], [[jepa]], [[jepa-model-lineage]], [[state-space-model]], [[world-model]], [[yann-lecun]], [[learn-from-your-own-latents-korchinski-2026]], [[platonic-representation-hypothesis-jepas-balestriero-2026]], [[v-jepa-2-assran-2025]], [[levjepa-kuhn-2026]], [[ncp-archpreview-next-concept-prediction-shanghai-ai-lab-2026]], [[latent-reasoning]].
+
 ## [2026-12-06] ingest | JEPA lineage: I-JEPA → V-JEPA → V-JEPA 2 → V-JEPA 2.1, LeJEPA → LeVLJEPA / LeVJEPA
 
 Ingested 7 arXiv papers (`sources/i-jepa-assran-2023`, `v-jepa-bardes-2024`, `v-jepa-2-assran-2025`, `lejepa-balestriero-2025`, `v-jepa-2-1-mur-labadia-2026`, `levljepa-kuhn-2026`, `levjepa-kuhn-2026`, each .pdf + .md). Pages created: [[i-jepa-assran-2023]], [[v-jepa-bardes-2024]], [[v-jepa-2-assran-2025]], [[lejepa-balestriero-2025]], [[v-jepa-2-1-mur-labadia-2026]], [[levljepa-kuhn-2026]], [[levjepa-kuhn-2026]], [[i-jepa]], [[v-jepa]], [[v-jepa-2]], [[v-jepa-2-1]], [[lejepa]], [[levljepa]], [[levjepa]], [[randall-balestriero]], [[mahmoud-assran]], [[sigreg]], [[jepa-model-lineage]]. Pages updated: [[jepa]] (named members linked, lineage section, draft → complete), [[yann-lecun]], [[world-model]], [[dinov2]], [[clip]], [[fair]], [[platonic-representation-hypothesis-jepas-balestriero-2026]]. The user also asked about LeVJEPA's scalability. [[levjepa-kuhn-2026]] has a Scalability section, and [[jepa-model-lineage]] has a scalability row. Measured against epoch-matched V-JEPA 2 reproductions, LeVJEPA's FLOP saving shrinks with model size: 20.8× at ViT-S, about 7.6× at ViT-B and 5.6× at ViT-L. There are no runs above ViT-L and no scaling-law fit, and absolute accuracy is far below published V-JEPA 2. Caveats recorded:

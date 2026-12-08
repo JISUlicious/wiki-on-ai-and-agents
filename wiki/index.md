@@ -2,7 +2,7 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Wiki Index
@@ -45,6 +45,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[retro]] — Retrieval-Enhanced Transformer at trillion-token scale (Borgeaud 2021)
 - [[qwen]] · [[alibaba]] — the family and org, closing a 110-page reference gap
 - [[qwen3.8-flash-next]] — **entity**: 125B/6B-activated multimodal MoE; 36 of 48 layers linear, sparse attention with a 2K budget, 256K native → 1M by opt-in YaRN
+- [[minimax-m4]] — **entity**: MiniMax's 2.74T/66B-active multimodal MoE (Dec 2026), 1M context, MSA2 sparse attention with a 2-layer-lookahead indexer; co-designed with MFlashKV
 - [[qwen-2-5]] — Alibaba's Sep-2024 open model generation (0.5B–72B); default backbone for agentic-RL and memory work
 - [[llama-3]] — Meta's third open-weights generation; Llama-3.1-8B is the standard long-context/inference test bed
 - [[deepseek-v3]] — DeepSeek's 671B/37B-active MoE; base model of DeepSeek-R1
@@ -126,6 +127,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[drex]] — Nace.AI's open decision models (8B–35B-A3B, Max 27B); Max beats Jev on Decision Index (2026-11)
 
 ### Software, libraries, and hardware platforms
+- [[mflashkv]] — MiniMax's KV-on-SSD serving system for sparse attention (MIT; GPU-driven NVMe-over-RDMA I/O for CUDA SM90+ and Ascend 950)
 - [[claude-managed-agents]] — **entity (product)**: Anthropic's hosted agent platform (beta): agents, sessions, versioned memory stores, dynamic workflow runs, budgets
 - [[mlx]] — **entity (product)**: Apple's array framework; `load(lazy=True)` is the streaming hook; no upstream expert streaming; CUDA backend Linux-only
 - [[j-space-cognition-suite]] — **entity**: an Agent Skill package turning the J-space findings into an inference-time protocol; careful research digest, unmatched benchmark comparison
@@ -659,6 +661,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[circuits]] — features + weights as readable subgraphs; equivariance, unioning over cases, superposition
 - [[probing]] — classifiers on frozen layers: what is encoded where (edge probing, linear readout)
 - [[paged-attention]] — OS-style KV paging; utilization 20–38% → 96.3%, 2–4× throughput, ref-counted prefix sharing
+- [[kv-cache-offloading]] — keeping KV in DRAM, local SSD or a disaggregated SSD pool; dense prefix reuse vs sparse attention, where the read set is known only at the last moment
 - [[prefix-caching]] — reuse KV so repeated prompt content is never prefilled twice; exact (RadixAttention) vs modular (Prompt Cache)
 - [[cross-model-kv-cache-transfer]] — reuse KV across *different* models so a router swap skips prefill; closed-form linear map, 4–25×, but 2 of 6 pairs fail
 - [[prompt-compression]] — fewer tokens into prefill; LLMLingua 20× on GSM8K but −13 pts on BBH
@@ -1790,6 +1793,7 @@ Surfaced from the alphaXiv weekly digest (ingested 2026-06-18).
 - [[from-agi-to-asi-genewein-2026]] — analytical framework mapping AGI→ASI: four pathways, frictions/bottlenecks (Genewein et al., Google DeepMind 2026)
 - [[self-harness-harnesses-that-improve-themselves-zhang-2026]] — Self-Harness: a fixed LLM autonomously improves its own harness on Terminal-Bench-2.0 (Zhang et al., Shanghai AI Lab 2026)
 - [[minimax-sparse-attention-lai-2026]] — MSA: blockwise sparse attention; 14.2× prefill / 7.6× decode at 1M context; powers MiniMax-M3 (Lai et al., MiniMax 2026)
+- [[mflashkv-xu-2026]] — MFlashKV: trained 2-layer lookahead + 4× learned FP4 index + 4 KiB page-aligned shared KV + GPU-driven RDMA–NVMe I/O; 99.3% of all-HBM throughput from SSD, 1.5–1.8× Janus (Xu et al., MiniMax 2026)
 - [[latent-spatial-memory-for-video-world-models-wang-2026]] — Mirage: video world model with latent spatial memory; 10.57× faster, 55× less GPU memory (Wang et al., ZJU 2026)
 - [[glm-5-2-zai-2026]] — GLM-5.2 announcement: 744B/40B-active MoE, 1M context, IndexShare sparse attention (Z.ai 2026; no formal report)
 
@@ -1935,6 +1939,7 @@ Surfaced from the alphaXiv weekly digest (ingested 2026-06-18).
 - [[kaplan-vs-chinchilla-vs-skaling]] — **comparison**: the three scaling-law forms are one nested family; Skaling = Chinchilla's exponents + Kaplan's coupling, and Chinchilla is weakest exactly in the compute-optimal band
 
 ## Queries
+- [[jepa-for-generative-ai]] — JEPA is a training objective, not a transformer successor: why the objective matters, how big the gap is, why there's no JEPA product, and JEPA encoder + LLM with LoRA as the cheapest generative use (2026-12-06)
 - [[main-components-of-top-agent-harnesses]] — Agent-core components of the most popular harnesses (OpenClaw, Hermes, opencode, Claude Code, Codex, Pi) read from code: loop, tools, context, compaction, memory, goals, sub-agents, skills, hooks, permissions, guards, verification (2026-11-18)
 
 - [[context-and-tools-influence-evidence]] — Evidence for RAG, tool use and context engineering, graded

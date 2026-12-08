@@ -2,10 +2,11 @@
 title: Qwen3.8-Flash-Next
 type: entity
 created: 2026-08-30
-updated: 2026-11-02
+updated: 2026-12-07
 sources:
   - concerning-behavior-open-weight-model-cohere-2026.md
   - qwen3.8-flash-next-model-card-2026.md
+  - mflashkv-minimax-2026.md
 family: qwen
 parameters: "125B total / 6B activated (+51B n-gram embedding, +4B MTP)"
 release_date: 2026-08-27
@@ -93,6 +94,7 @@ Part of the [[qwen|Qwen]] family; the architecture line (`qwen4_exp`) is new rat
 
 ## Related 2026 sources
 
+- [[mflashkv-xu-2026]] — MiniMax cites Qwen3.8-Flash-Next's 4× average pooling of index keys as the baseline. Applied to M4 without retraining, it drops RULER-32K multi-key accuracy from 81.8% to 28.2%. MiniMax's learned Softmax Pool scores 53.2 without retraining and recovers fully with continued training
 - [[sparse-attention]] — Qwen Sparse Attention's 2,048-token indexer budget is the *trained* form of what MInference assigns offline and Token Sparse Attention selects online
 - [[persistent-state-dataflow-accelerator-linear-attention-decode-gupta-2026]] — an FPGA accelerator targeting this architecture's GDN layers specifically — it cites 'Qwen3-Next uses 75% GDN layers', matching this page's 36-of-48 split
 - [[trained-sparse-attention]] — what the sparse-attention layers in this hybrid are, and why token-axis retrofits fit it better than attention-axis ones
