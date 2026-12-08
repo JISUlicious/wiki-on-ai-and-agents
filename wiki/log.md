@@ -2,10 +2,18 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-12-06
+updated: 2026-12-09
 ---
 
 # Activity Log
+
+## [2026-12-09] export | KG + RAG workflow whiteboard → static HTML
+
+Exported the requesting session's whiteboard to `scripts/kg-rag-data-agent-workflow.html`. It is one file with no external dependencies, a snapshot of 2026-12-09, so the diagram can be read outside claude.ai. Since the ingest the board has gained a defect root-cause-analysis worked example, a lane of DX/AX failure points and an abbreviation glossary. Pages updated: [[kg-rag-data-agent-survey-2026]] (snapshot path and the added sections).
+
+## [2026-12-08] ingest | KG + RAG data-agent survey + 4 papers
+
+Ingested, at the user's request, the KG + RAG literature survey compiled for the pd-skills session (`sources/kg-rag-data-agent-survey-2026.md`). All 34 arXiv IDs were re-checked against the arXiv API in this session and, independently, by the requesting session (2026-12-08). edgextract stays marked unverified. The page links the requester's architecture whiteboard as the derived artifact. Source pages were made only for the four papers the whiteboard cites, from arXiv abstracts. Pages created: [[kg-rag-data-agent-survey-2026]], [[cmc-multi-layer-knowledge-graph-amirmoshiri-2026]], [[magg-governed-knowledge-graph-bykampadi-2026]], [[aria-causal-aware-materials-discovery-cao-2026]], [[oa-rag-ontology-agentic-rag-yang-2026]], [[ontology]] (draft). Pages updated: [[knowledge-graph]], [[graphrag]], [[knowledge-graph-extraction]].
 
 ## [2026-12-07] ingest | MFlashKV (MiniMax) — KV cache on SSD for sparse attention
 

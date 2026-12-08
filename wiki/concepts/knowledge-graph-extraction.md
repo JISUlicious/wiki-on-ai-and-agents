@@ -2,8 +2,9 @@
 title: Knowledge Graph Extraction
 type: concept
 created: 2026-10-05
-updated: 2026-10-05
+updated: 2026-12-08
 sources:
+  - kg-rag-data-agent-survey-2026.md
   - edgextract-markdown-to-knowledge-graph-mansuy-2026.md
   - selective-forgetting-graph-based-memory-rusu-2026.md
 status: draft
@@ -36,6 +37,8 @@ Related lines in this wiki: an evolving, gated ontology for data agents ([[evoon
 ## Related
 
 - [[knowledge-graph]] · [[graph-memory]] · [[memory-construction]] · [[system-one-model]] · [[logit-scoring]] · [[structured-outputs]] · [[constrained-decoding]] · [[hallucination]]
+- [[magg-governed-knowledge-graph-bykampadi-2026]] — extraction followed by domain-expert review before triples are admitted
+- [[ontology]] — the schema an extractor follows
 
 ## References
 

@@ -2,7 +2,7 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Wiki Index
@@ -599,6 +599,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[zettelkasten-memory]] — A-MEM's note-taking-derived memory pattern
 - [[graph-memory]] — Memory as a relational graph
 - [[knowledge-graph]] — Entity/relation/entity triples; semantic web heritage
+- [[ontology]] — Formal schema behind a KG: extraction schema, reasoning substrate, MCP tool layer; BFO → IOF → domain → application
 - [[kv-cache]] — Transformer-internal cache; substrate of EM-LLM's episodic memory
 - [[long-context-llm]] — Very long context as memory representation
 - [[locomo]] — Long-term Conversational Memory benchmark (Maharana 2024)
@@ -1179,6 +1180,13 @@ Surfaced from four NLP-newsletter "Top AI Papers" digests (Sep 28 – Oct 25) an
 - [[wfm-wiki-foundation-model-agentic-reasoning-dong-2026]] — WFM: graph retriever for wiki-style agent memory; not budget-matched, some results self-described as unmeasured
 - [[gavel-graph-world-models-llm-task-planning-wang-2026]] — GAVEL: a hand-written world model repairs LLM plans; Qwen3-8B 41.2%→91.8% on BEHAVIOR-1K
 - [[evoontology-self-evolving-ontology-layer-data-agents-chong-2026]] — EvoOntology: a gated, evolving ontology served over MCP; +17.8 on DDR-Bench
+
+### KG + RAG data agents (ingested 2026-12-08)
+- [[kg-rag-data-agent-survey-2026]] — Survey: where KG/RAG/memory sit in agent harnesses, 34 arXiv-verified papers, three-axis layering, derived pipeline (edgextract unverified)
+- [[cmc-multi-layer-knowledge-graph-amirmoshiri-2026]] — CMC process docs → lexical + ontology-aligned KG with a router agent; Tier-1 95%, Tier-2 judge 85% (abstract only)
+- [[magg-governed-knowledge-graph-bykampadi-2026]] — MAGG: governed KG construction with domain-owner review; +9.0 EM over GraphRAG (abstract only)
+- [[aria-causal-aware-materials-discovery-cao-2026]] — ARIA: PSP causal KG, three-tier cascade, "contextual tunneling" (KDD 2026, abstract only)
+- [[oa-rag-ontology-agentic-rag-yang-2026]] — OA-RAG: ontology-grounded agentic RAG with per-answer grounding levels (abstract only)
 
 ### Newsletter sweep 2026-09-15
 *Agents and memory*
