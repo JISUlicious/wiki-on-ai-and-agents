@@ -7,6 +7,10 @@ updated: 2026-12-09
 
 # Activity Log
 
+## [2026-12-09] update | KG + RAG workflow whiteboard — sparse-KG memos
+
+Added two memos to the whiteboard, under stage ④ (hypothesis supply) and stage ⑥ (feedback), on running the loop while the KG is still sparse: edge provenance tiers, "not covered" vs "no relation", RAG fallback, and KG recall as the gauge for how far to trust KG hypotheses. Re-exported `scripts/kg-rag-data-agent-workflow.html`, now with the board's own font sizes. Pages updated: [[kg-rag-data-agent-survey-2026]].
+
 ## [2026-12-09] export | KG + RAG workflow whiteboard → static HTML
 
 Exported the requesting session's whiteboard to `scripts/kg-rag-data-agent-workflow.html`. It is one file with no external dependencies, a snapshot of 2026-12-09, so the diagram can be read outside claude.ai. Since the ingest the board has gained a defect root-cause-analysis worked example, a lane of DX/AX failure points and an abbreviation glossary. Pages updated: [[kg-rag-data-agent-survey-2026]] (snapshot path and the added sections).

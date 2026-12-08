@@ -35,6 +35,7 @@ A literature survey compiled on **2026-12-08** for a design session ("pd-skills"
 - **Bottom row:** the knowledge-use path (retrieve and reason → analyze and verify → feedback).
 - **Data scope:** it adopted the layering proposal below.
 - **Worked example (reference, added 2026-12-08):** a defect root-cause analysis walkthrough under the main loop. It has six analysis stages, with lanes for the expert, the knowledge layer and the data sources. Below them are the points where manufacturing DX/AX projects tend to fail, plus an abbreviation glossary.
+- **Sparse-KG memos (added 2026-12-09):** notes under stage ④ and ⑥ on how the loop runs before the KG is broad enough to trust. The KG only orders the search and the data decides. Each hypothesis shows where its edge came from: structural (MES, routing) > documented (FMEA) > LLM-extracted (8D reports) > LLM prior. A missing edge means "not covered", not "no relation", and a broken path falls back to RAG. Feedback records rejected causes as well as confirmed ones. *KG recall*, the share of confirmed root causes the KG had already listed as candidates, sets how much weight KG hypotheses get.
 
 ## Where the knowledge layer sits in agent harnesses
 
