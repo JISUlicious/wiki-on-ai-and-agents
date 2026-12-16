@@ -2,10 +2,11 @@
 title: Alibaba
 type: entity
 created: 2026-08-30
-updated: 2026-11-01
+updated: 2026-12-16
 sources:
   - qwen3.8-flash-next-model-card-2026.md
   - anthropic-threat-intelligence-report-september-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
 status: draft
 importance: medium
 tags:
@@ -36,3 +37,4 @@ Anthropic's September 2026 [[anthropic-threat-intelligence-report-september-2026
 ## References
 
 - [[qwen3.8-flash-next-model-card-2026]]
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not

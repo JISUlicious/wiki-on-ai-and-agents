@@ -2,12 +2,14 @@
 title: Qwen
 type: entity
 created: 2026-08-30
-updated: 2026-11-03
+updated: 2026-12-16
 sources:
   - qwen3.8-flash-next-model-card-2026.md
   - anthropic-threat-intelligence-report-september-2026.md
   - neuron-explorer-lyramakesmusic-2026.md
   - weight-space-programming-takehi-2026.md
+  - lore-orchestrate-own-exploration-wu-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
 family: qwen
 status: draft
 importance: high
@@ -48,6 +50,8 @@ Its significance is availability at many sizes. The family ships dense models fr
 
 - [[weight-space-programming-takehi-2026]] — GPT-6 Astra edits 0.016% of Qwen3.5-0.8B's weights to remove a thinking loop the model card warns about; MATH-500 7.9% → 48.1% (see [[weight-space-programming]])
 - [[omlx-specprefill-github-2026]] — the community-recommended pair: Qwen3.5-0.8B as SpecPrefill draft for Qwen3.8-27B — same tokenizer (vocab 248,320), both with MTP heads, target is dense
+- [[lore-orchestrate-own-exploration-wu-2026]] — LOrE: trained orchestrator delegating complementary directions to parallel executors counters exploration contraction (TCSBench 11.1 → 34.2 at 9B)
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not
 
 ## Lineage sources
 

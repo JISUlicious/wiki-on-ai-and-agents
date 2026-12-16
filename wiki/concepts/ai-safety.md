@@ -2,13 +2,16 @@
 title: AI Safety
 type: concept
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-16
 sources:
   - darwin-godel-machine-zhang-2025.md
   - hyperagents-zhang-2026.md
   - neuron-explorer-reactions-2026-10.md
   - agentic-backdoors-via-pretraining-poisoning-hu-2026.md
   - a-heart-means-recursion-tartaglini-2026.md
+  - intelligence-as-a-resource-krier-2026.md
+  - ai-agents-can-self-govern-paglieri-2026.md
+  - trusting-trust-revisited-poisoned-benchmarks-roesner-2026.md
 status: draft
 importance: medium
 ---
@@ -49,6 +52,9 @@ Both pages that link here are about [[self-improving-agent|self-improving agents
 - [[divide-consult-conquer-capability-laundering-russinovich-2026]] — Microsoft: an unaligned orchestrator composes harmful capability from individually permitted frontier-model answers
 - [[evil-qwen]] — two MLP neurons pushed at inference cut Qwen3.5-4B refusals from 90% to 8% (replication); no fine-tuning, survives 4-bit
 - [[understanding-ai-from-the-inside-mi-safety-barez-2026]] argues mechanistic interpretability is one layer of defence in depth, not a standalone safety guarantee.
+- [[intelligence-as-a-resource-krier-2026]] — Krier essay: revives Drexler's CAIS / agoric open systems; intelligence as a resource delivered as task-bounded services, not a singleton agent
+- [[ai-agents-can-self-govern-paglieri-2026]] — Follow-up swarm study: with monitoring, sanctioning and retraction tools, 100 agents retract every hack and expel every offender
+- [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] — Poisoned self-evaluation benchmarks contaminate self-modifying coding agents (Hyperagents, SICA, DGM); contamination often persists through clean evolution
 
 ## Newer evidence (2026-11-10 sweep)
 

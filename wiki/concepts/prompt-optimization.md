@@ -2,12 +2,17 @@
 title: Prompt Optimization (automatic)
 type: concept
 created: 2026-10-08
-updated: 2026-11-17
+updated: 2026-12-16
 sources:
   - gepa-agrawal-2025.md
   - pre-train-prompt-predict-liu-2021.md
   - adk-optimize-docs-2026.md
   - autorefine-shahidi-2026.md
+  - reapo-react-agents-prompt-optimization-dumitrescu-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
+  - harness-delta-attribution-ding-2026.md
+  - spotify-conversational-rec-self-improvement-palumbo-2026.md
+  - winners-curse-self-improvement-loops-hu-2026.md
 status: draft
 importance: high
 ---
@@ -57,3 +62,8 @@ Using an algorithm, usually an LLM in a search loop, to **write and improve prom
 ## Related 2026 sources
 
 - [[autorefine-shahidi-2026]] — AutoRefine: prompt-as-parameters loop with balanced pass/fail edits and validation-split selection; recalibrated judge π 0.16 → 0.51 on held-out current diffs
+- [[reapo-react-agents-prompt-optimization-dumitrescu-2026]] — ReAPO: a single ReAct agent over an MCP toolset, refining one greedy prompt lineage, as a prompt optimizer vs. GEPA / MIPROv2
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi
+- [[harness-delta-attribution-ding-2026]] — Harness-Delta Attribution: overfitting explains 54% and test-time scaling 14% of harness-evolution search-set gains on average
+- [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify: synthetic multi-turn dialog plans + LLM-judge self-improvement loops to bootstrap a conversational recommendation agent before launch
+- [[winners-curse-self-improvement-loops-hu-2026]] — Winner's curse in keep-if-better loops: with 16 selection items, selection scores exceed held-out accuracy by 13–20 points

@@ -2,9 +2,11 @@
 title: Institutional Alignment
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - Agentic AI and the next intelligence explosion.md
+  - intelligence-as-a-resource-krier-2026.md
+  - ai-agents-can-self-govern-paglieri-2026.md
 status: draft
 importance: medium
 ---
@@ -37,3 +39,5 @@ Articulated in [[agentic-ai-and-the-next-intelligence-explosion|Evans, Bratton, 
 ## References
 
 - [[agentic-ai-and-the-next-intelligence-explosion]]
+- [[intelligence-as-a-resource-krier-2026]] — Krier essay: revives Drexler's CAIS / agoric open systems; intelligence as a resource delivered as task-bounded services, not a singleton agent
+- [[ai-agents-can-self-govern-paglieri-2026]] — Follow-up swarm study: with monitoring, sanctioning and retraction tools, 100 agents retract every hack and expel every offender

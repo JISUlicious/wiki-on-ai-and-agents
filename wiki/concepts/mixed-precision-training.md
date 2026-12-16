@@ -2,9 +2,10 @@
 title: Mixed-Precision Training
 type: concept
 created: 2026-07-29
-updated: 2026-07-29
+updated: 2026-12-16
 sources:
   - mixed-precision-training-micikevicius-2017.md
+  - pocketrl-rlvr-single-gpu-chung-2026.md
 status: complete
 importance: high
 ---
@@ -52,3 +53,4 @@ bf16 largely displaced fp16 for training — its fp32-matching exponent range re
 ## References
 
 - [[mixed-precision-training-micikevicius-2017]]
+- [[pocketrl-rlvr-single-gpu-chung-2026]] — PocketRL: RLVR on a 7B model on one RTX 5090 via activation-fitted gradient compression and slimmer weight copies

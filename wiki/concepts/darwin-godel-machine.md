@@ -2,9 +2,12 @@
 title: Darwin Gödel Machine
 type: concept
 created: 2026-05-17
-updated: 2026-10-07
+updated: 2026-12-16
 sources:
   - darwin-godel-machine-zhang-2025.md
+  - flex-rsi-benchmark-zhang-2026.md
+  - waiting-for-godel-self-improving-editors-surina-2026.md
+  - trusting-trust-revisited-poisoned-benchmarks-roesner-2026.md
 status: complete
 importance: high
 tags:
@@ -39,6 +42,9 @@ Canonical 2025 instance of [[self-improving-agent]]. Inherits the skill-library 
 ## Related 2026 sources
 
 - [[self-improvement-via-fast-tree-search-fu-2026]] — SIFT (MIT/Sakana): pairwise judge + Bradley–Terry tree search for DGM-style self-improvement at a tenth of the cost
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: 24 vision/robotics tasks where agents improve both solution and own harness; self-improvement works in 85% of runs, Opus 5.5 leads (91.6)
+- [[waiting-for-godel-self-improving-editors-surina-2026]] — Editor-advantage test (target fixed, editor swapped): self-modification raises task reward, but evolved editors are not reliably better editors
+- [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] — Poisoned self-evaluation benchmarks contaminate self-modifying coding agents (Hyperagents, SICA, DGM); contamination often persists through clean evolution
 
 ## Lineage sources
 

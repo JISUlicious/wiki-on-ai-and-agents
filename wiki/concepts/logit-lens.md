@@ -2,10 +2,11 @@
 title: Logit Lens
 type: concept
 created: 2026-07-07
-updated: 2026-10-27
+updated: 2026-12-16
 sources:
   - global-workspace-in-language-models-anthropic-2026.md
   - neuron-explorer-lyramakesmusic-2026.md
+  - learning-from-recurrence-looped-lm-chen-2026.md
 builds-on:
   - [[residual-stream]]
 status: draft
@@ -54,3 +55,4 @@ The J-lens is described by its authors as "a principled refinement of the logit 
 
 - [[global-workspace-in-language-models-anthropic-2026]] — the logit-lens comparison and the refinement argument.
 - [[neuron-explorer-lyramakesmusic-2026]] — steer lens vs logit lens on single neurons
+- [[learning-from-recurrence-looped-lm-chen-2026]] — Looped OLMo-2-1B retrofit: extra recurrence mostly reshuffles already-top tokens; depth-induced preferences can be distilled back

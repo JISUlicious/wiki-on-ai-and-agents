@@ -2,9 +2,11 @@
 title: DSPy
 type: entity
 created: 2026-10-08
-updated: 2026-11-03
+updated: 2026-12-16
 sources:
   - gepa-agrawal-2025.md
+  - reapo-react-agents-prompt-optimization-dumitrescu-2026.md
+  - winners-curse-self-improvement-loops-hu-2026.md
 status: draft
 importance: medium
 tags:
@@ -27,3 +29,5 @@ An open-source framework ([[omar-khattab|Khattab]] et al., 2022 and 2024; Stanfo
 ## References
 
 - [[gepa-agrawal-2025]]
+- [[reapo-react-agents-prompt-optimization-dumitrescu-2026]] — ReAPO: a single ReAct agent over an MCP toolset, refining one greedy prompt lineage, as a prompt optimizer vs. GEPA / MIPROv2
+- [[winners-curse-self-improvement-loops-hu-2026]] — Winner's curse in keep-if-better loops: with 16 selection items, selection scores exceed held-out accuracy by 13–20 points

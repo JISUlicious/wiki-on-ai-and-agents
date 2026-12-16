@@ -2,13 +2,15 @@
 title: OpenClaw
 type: entity
 created: 2026-05-14
-updated: 2026-12-02
+updated: 2026-12-16
 sources:
   - openclaw.md
   - comparison.md
   - openclaw-codebase-study-2026-11-18.md
   - openclaw-automation-index-doc.md
   - introducing-muse-meta-2026.md
+  - coding-agents-break-owner-rules-chaperone-harizam-2026.md
+  - shellbench-models-or-harness-koc-2026.md
 family: agent-product
 parameters: "n/a (own @openclaw/agent-core runtime; 76 provider plugins)"
 release_date: 2026-01-30
@@ -77,6 +79,8 @@ OpenClaw is a single-operator, multi-channel personal AI assistant. It runs as a
 
 - [[illicit-distillation]] — named twice in Anthropic's 2026 report: Xiaomi allegedly replayed its users' OpenClaw sessions through Claude for training data, and attackers prompt-injected OpenClaw deployments to steal API keys
 - [[skill2env-capability-oriented-environment-synthesis-allspark-2026]] — Skill2Env: 3K public skills hardened into executable tasks; Terminal-Bench 2.1 44.9→58.4 (no distillation control)
+- [[coding-agents-break-owner-rules-chaperone-harizam-2026]] — Coding agents break owner rules still in context: 32.8% (start of session) and 38.1% (AGENTS.md) vs. 1.7% when restated before the task
+- [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models
 
 ## Always-on agent context (December 2026)
 

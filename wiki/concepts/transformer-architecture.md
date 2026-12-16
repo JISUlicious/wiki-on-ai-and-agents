@@ -2,9 +2,10 @@
 title: Transformer Architecture
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - transformer-vaswani-2017.md
+  - model-carving-transformer-topology-zheng-2026.md
 status: complete
 importance: high
 ---
@@ -47,6 +48,7 @@ Subsequent models differ on which parts of the architecture they keep:
 Surfaced via newsletter ingests; see [[index]].
 
 - [[variable-width-transformers-wu-2026]] — Variable-Width Transformers: x-shaped per-layer width
+- [[model-carving-transformer-topology-zheng-2026]] — Model Carving: learn sublayer gates and extra residual connections jointly with weights in one run, so the Transformer optimizes its own topology
 
 ## Residual stream (and 2017 vs modern)
 

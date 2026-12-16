@@ -2,12 +2,14 @@
 title: Long-Term Memory
 type: concept
 created: 2026-06-19
-updated: 2026-11-17
+updated: 2026-12-16
 sources:
   - a-mem-xu-2025.md
   - is-complex-agentic-memory-always-needed-naive-rag-bao-2026.md
   - lifeval-personalized-agentic-consumer-tasks-yang-2026.md
   - llm-agents-organize-own-memory-fu-2026.md
+  - memrsi-self-improving-memory-agents-liu-2026.md
+  - self-evolving-memory-failure-modes-fang-2026.md
 status: draft
 importance: high
 tags:
@@ -29,6 +31,8 @@ Long-term memory refers to information an agent persists across sessions, as opp
 - [[jev-mem-system-one-agentic-memory-jiang-2026]] · [[memt-1-0-memory-native-evolution-li-2026]] · [[in-parameter-memory-survey-huang-2026]] — non-LLM memory control; native in-model memory (Metis successor); survey of parametric memory
 - [[wfm-wiki-foundation-model-agentic-reasoning-dong-2026]] — Tencent Youtu's graph retriever for LLM-wiki-style memory; not budget-matched, and some cells self-described as unmeasured
 - [[llm-agents-organize-own-memory-fu-2026]] — SoMem: agent-edited Topic documents linked to immutable Source records, runtime-derived Graph/Timeline/Recent views; LoCoMo 88.96 vs 86.30 best baseline, removing Source costs 8.6 points
+- [[memrsi-self-improving-memory-agents-liu-2026]] — MemRSI: RL-trained memory manager that revises its own harness (schema, reward, optimization); +8.6 points over the strongest baseline
+- [[self-evolving-memory-failure-modes-fang-2026]] — Why self-evolving memory loops plateau: per-question tests of whether evaluation finds failures, edits repair them and repairs persist
 
 ## Lineage sources
 

@@ -2,9 +2,10 @@
 title: Few-Shot Learning
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - gpt-3-brown-2020.md
+  - video-models-are-in-context-learners-hochlehnert-2026.md
 status: complete
 importance: medium
 ---
@@ -39,3 +40,4 @@ Few-shot prompting was the dominant adaptation mechanism from GPT-3 (2020) until
 ## References
 
 - [[gpt-3-brown-2020]]
+- [[video-models-are-in-context-learners-hochlehnert-2026]] — Video models (Gemini Omni 1.1, Seedance 2.5) use in-context input–output examples to lower error without weight updates: a 'GPT-3 moment'

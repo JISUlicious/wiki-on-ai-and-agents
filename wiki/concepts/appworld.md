@@ -2,11 +2,13 @@
 title: AppWorld
 type: concept
 created: 2026-09-29
-updated: 2026-09-29
+updated: 2026-12-16
 sources:
   - sage-skill-library-wang-2025.md
   - agentic-context-engineering-zhang-2025.md
   - agent-skills-survey-xu-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
 status: draft
 importance: medium
 ---
@@ -28,3 +30,5 @@ importance: medium
 
 - Trivedi et al., "AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents" (2024), [arXiv:2407.18901](https://arxiv.org/abs/2407.18901)
 - [[sage-skill-library-wang-2025]] · [[agentic-context-engineering-zhang-2025]]
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not

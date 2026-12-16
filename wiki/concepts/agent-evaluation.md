@@ -2,7 +2,7 @@
 title: Agent Evaluation
 type: concept
 created: 2026-07-07
-updated: 2026-11-17
+updated: 2026-12-16
 sources:
   - demystifying-evals-for-ai-agents-anthropic-2026.md
   - agent-evaluation-readiness-checklist-langchain-2026.md
@@ -15,6 +15,15 @@ sources:
   - agent-as-a-judge-zhuge-2024.md
   - claw-eval-ye-2026.md
   - reprobridge-wang-2026.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
+  - coding-agents-over-edit-delta-residue-goel-2026.md
+  - recursive-collective-intelligence-he-2026.md
+  - seagym-self-evolving-agents-zheng-2026.md
+  - harness-delta-attribution-ding-2026.md
+  - shelf-life-of-llm-findings-queen-2026.md
+  - computewise-gpu-waste-research-agents-pakhomov-2026.md
+  - shellbench-models-or-harness-koc-2026.md
 status: complete
 importance: high
 ---
@@ -180,6 +189,15 @@ Surfaced via newsletter ingests; see [[index]].
 - [[automating-eval-design-and-hillclimbing-martin-2026]] — Lance Martin on eval design and overfit-safe hill-climbing with the claude-api skill
 - [[claw-eval-ye-2026]] — Claw-Eval: safety as a multiplicative gate plus Pass^3; error injection drops Pass^3 by up to 24 pp while Pass@3 stays flat
 - [[reprobridge-wang-2026]] — ReproBridge: on 1,029 verified ICML-2026 reproduction tasks, refined artifacts raise agent success 76.4% → 92.6%; an execution-integrity Auditor catches matching numbers that were never measured
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
+- [[coding-agents-over-edit-delta-residue-goel-2026]] — Delta Residue Attribution: most extra agent-patch lines are tests/docs; ~11% of agent code units are unneeded, and 89% of those change behaviour
+- [[recursive-collective-intelligence-he-2026]] — Equal-budget ladder for multi-agent teams: interaction rarely beats independent agents on shared information, but evidence forwarding wins on split information
+- [[seagym-self-evolving-agents-zheng-2026]] — SEAGym: RL-style evaluation environment for harness-updating agents; AHE alone improves validation, ID and OOD (40.0 → 57.1 val)
+- [[harness-delta-attribution-ding-2026]] — Harness-Delta Attribution: overfitting explains 54% and test-time scaling 14% of harness-evolution search-set gains on average
+- [[shelf-life-of-llm-findings-queen-2026]] — Re-test of 50 published LLM findings on 20 models: 44% expired, 34% weakened, 16% persist, 6% strengthened
+- [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise: research agents spend only 52% of held GPU time on needed work; one run in four takes ≥2× the reference schedule
+- [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models
 
 ## Lineage sources
 

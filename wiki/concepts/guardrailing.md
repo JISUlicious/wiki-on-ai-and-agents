@@ -2,12 +2,13 @@
 title: Guardrailing
 type: concept
 created: 2026-05-14
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - rlhf-christiano-2017.md
   - constitutional-ai-bai-2022.md
   - red-teaming-ganguli-2022.md
   - indirect-prompt-injection-greshake-2023.md
+  - coding-agents-break-owner-rules-chaperone-harizam-2026.md
 status: complete
 importance: high
 ---
@@ -86,6 +87,7 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - [[getting-started-with-claude-code-mods-osmani-2026]] — Osmani's tutorial on Claude Code mods: in-process JS/TS hook modules shipped as plugins
 - [[claude-code-mods]] — Claude Code mods: in-process, stateful hook modules shipped as plugins (Oct 2026)
 - [[pac-bayes-guarantees-llm-judges-lamb-2026]] — certifies Llama Guard 3 and Qwen3Guard adaptors against one fixed generator; changing the generator, decoding or prompt voids the certificate.
+- [[coding-agents-break-owner-rules-chaperone-harizam-2026]] — Coding agents break owner rules still in context: 32.8% (start of session) and 38.1% (AGENTS.md) vs. 1.7% when restated before the task
 
 ## Lineage sources
 

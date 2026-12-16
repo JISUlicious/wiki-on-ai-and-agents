@@ -2,7 +2,7 @@
 title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights"
 type: source
 created: 2026-11-03
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - weight-space-programming-takehi-2026.md
 authors:
@@ -98,3 +98,4 @@ The evaluation sets were never shown to Astra. Sampling: temperature 0.6, top-p 
 ## Related 2026 sources
 
 - [[interpretable-weight-space-programming-mehta-2026]] — follow-up that cites this post as the origin of WSP and adds an interpretability requirement
+- [[language-models-rewrite-own-weights-fan-2026]] — Follow-up: the model edits its own weights (self-rewriting), the future work named here

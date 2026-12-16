@@ -2,9 +2,11 @@
 title: Hallucination
 type: concept
 created: 2026-05-13
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - rag-lewis-2020.md
+  - llms-memorize-own-hallucinations-atmakuru-2026.md
+  - shelf-life-of-llm-findings-queen-2026.md
 status: draft
 importance: high
 ---
@@ -39,3 +41,5 @@ Separate from *reducing* hallucination is *detecting* it — the measurement lay
 ## Related 2026 sources
 
 - [[against-all-likelihood-lopez-paz-2026]] — blames hallucination on likelihood rewarding surface frequency over truth; abstain when answers across contexts share no core
+- [[llms-memorize-own-hallucinations-atmakuru-2026]] — Outcome-reward RL memorizes false facts in correct rollouts' reasoning: +4.83 recall points vs. +0.17 for held-out hallucinations
+- [[shelf-life-of-llm-findings-queen-2026]] — Re-test of 50 published LLM findings on 20 models: 44% expired, 34% weakened, 16% persist, 6% strengthened

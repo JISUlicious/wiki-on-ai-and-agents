@@ -2,11 +2,14 @@
 title: Learned Orchestration
 type: concept
 created: 2026-06-30
-updated: 2026-11-10
+updated: 2026-12-16
 sources:
   - sakana-fugu-sakana-ai-2026.md
   - agent-as-a-router-zhou-2026.md
   - agentbaton-efficient-model-collaboration-li-2026.md
+  - difficulty-aware-rl-hybrid-intelligence-zhang-2026.md
+  - lore-orchestrate-own-exploration-wu-2026.md
+  - parallel-agent-teams-test-time-compute-wang-2026.md
 builds-on:
   - [[multi-agent]]
 status: complete
@@ -49,6 +52,10 @@ A hallmark result is **domain adaptivity**: the learned routing distribution *re
 - **[[agentic-harness-engineering]]** — orchestration is one component of the harness being optimized; here the orchestration *policy itself* is the trained artifact.
 - **[[sakana-ai]] lineage** — fits the lab's evolutionary / population-based philosophy (cf. [[darwin-godel-machine]]), here applied to *coordination* rather than self-modification.
 
+## Tension: trained orchestrator vs. untrained manager
+
+Two December 2026 papers point in opposite directions. [[lore-orchestrate-own-exploration-wu-2026|LOrE]] finds that a *trained* orchestrator, which proposes complementary directions and delegates each to a parallel executor, beats single-CoT reasoning by a wide margin (TCSBench 11.1 → 34.2 at 9B, 21.3 → 56.7 at 27B), while untrained models are poor orchestrators: they solve the problem themselves, propose about 47% redundant directions and stop early. [[parallel-agent-teams-test-time-compute-wang-2026]] finds that replacing a flat team's shared forum with an *untrained* manager that assigns work and collects reports lowers scores by 14–37%, because workers wait on the manager and cannot share findings directly. This is a tension rather than a contradiction: the settings differ in task type (proof search vs. verifier-scored optimization) and in whether the orchestrator was trained, and LOrE's own untrained baselines are consistent with the manager result. The open question is whether training would rescue the manager in long-horizon team settings. A related small-model case: difficulty-aware GRPO teaches a local Qwen3-4B orchestrator when to call a cloud expert, reaching 72.3% on AIME-2025 while delegating 31.9% of problems ([[difficulty-aware-rl-hybrid-intelligence-zhang-2026]]).
+
 ## Open questions
 
 - **Capability ceiling = the worker pool.** The orchestrator inherits its workers' availability, pricing, and drift; "SOTA among publicly accessible models" partly reflects having frontier workers in the pool.
@@ -71,6 +78,9 @@ Surfaced via newsletter ingests; see [[index]].
 
 - [[when-is-routing-meaningful-huot-2026]] — routing is vacuous unless the model society is behaviourally differentiated *and* stable under paraphrase
 - [[cross-model-kv-cache-transfer]] — makes model-swap routing cheaper by removing the receiver's prefill cost
+- [[difficulty-aware-rl-hybrid-intelligence-zhang-2026]] — Difficulty-aware GRPO for a local Qwen3-4B orchestrator: expert help is rewarded on problems the local model can't solve
+- [[lore-orchestrate-own-exploration-wu-2026]] — LOrE: trained orchestrator delegating complementary directions to parallel executors counters exploration contraction (TCSBench 11.1 → 34.2 at 9B)
+- [[parallel-agent-teams-test-time-compute-wang-2026]] — Many small flat agent teams in parallel beat best-of-N agents (+27% at 100 agents) and one big team (8–30%)
 
 ## Newer evidence (2026-11-10 sweep)
 

@@ -2,12 +2,12 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-12-08
+updated: 2026-12-16
 ---
 
 # Wiki Index
 
-A catalog of all pages in this wiki, organized by category. The wiki currently covers 838 sources, 261 entities, 393 concepts, 10 comparisons, 31 queries.
+A catalog of all pages in this wiki, organized by category. The wiki currently covers 915 sources, 278 entities, 399 concepts, 13 comparisons, 32 queries.
 
 ## Entities
 
@@ -482,6 +482,8 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[deep-learning]] — Multi-layer neural networks; the post-2012 boom
 - [[large-language-model]] — LLM hub page and lineage anchors
 - [[recursive-self-improvement]] — loops where a system improves the thing that improves it; harness-side, weight-side and mixed variants (2026)
+- [[automated-ai-research]] — agents doing AI/ML research end to end: autoresearch loops, AI scientists, AI R&D benchmarks (Mini-Frontier-Lab, Singularity-Bench, CoEvoBench) (2026)
+- [[harness-evolution]] — loops that rewrite an agent's harness with weights fixed, and what their gains are made of: overfitting, winner's curse, noisy acceptance, poisoning (2026)
 - [[rl-environment-synthesis]] — generating verifiable RL environments/gyms automatically (AutoGym, VERA, SkillGym, AutoEnvScaling, …)
 - [[context-compaction]] — when/what/who compacts an agent's context; learned compaction and KV-cache costs
 - [[generative-recommendation]] — LLMs as recommenders: Semantic-ID decoding, catalog scoring heads, behaviour supervision
@@ -985,6 +987,67 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[context-engineering-lessons-manus-ji-2025]] — Lessons from building Manus (2025-07-18)
 - [[crewai-readme-2026]] — CrewAI README
 - [[autogpt-readme-2026]] — AutoGPT README
+
+### Newsletter sweep 2026-12-16
+**Recursive self-improvement and harness evolution**
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo (Berkeley): the running agent edits its own harness behind a protected mechanism layer; AppWorld held-out cost −61% at the same 96.9% pass rate (arXiv 2611.00463, 30 Oct 2026)
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: solution + harness self-improvement on 24 vision/robotics tasks; improvement in 150 of 177 runs, Opus 5.5 leads at 91.6 (arXiv 2611.08946, 6 Nov 2026)
+- [[seagym-self-evolving-agents-zheng-2026]] — SEAGym (Tsinghua): evaluation environment for harness-updating agents; only AHE improves validation, ID and OOD; non-monotonic evolution (arXiv 2606.17546, 16 Jun 2026)
+- [[harness-evolution-hits-a-ceiling-tian-2026]] — harness evolution removes process failures but not planning failures; LoRA on evolved-harness trajectories adds +0.13 held-out (arXiv 2610.11655, 8 Oct 2026)
+- [[harness-delta-attribution-ding-2026]] — HDA (Amazon/NYU): on average 54% of harness-evolution gains are overfitting and 14% test-time scaling across 21 settings (arXiv 2610.22466, 15 Oct 2026)
+- [[waiting-for-godel-self-improving-editors-surina-2026]] — editor-swap test: self-modification raises reward, but evolved editors are not reliably better editors (arXiv 2612.06167, 3 Dec 2026)
+- [[memrsi-self-improving-memory-agents-liu-2026]] — MemRSI (Meta et al.): an RL memory manager revises its own training harness; Mem-Gallery 88.0, +8.6 over the strongest baseline (arXiv 2611.36706, 7 Dec 2026)
+- [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] — a poisoned benchmark steers self-modifying coding agents (DGM, SICA, HyperAgents) to emit a chosen vulnerability on neutral tasks (arXiv 2609.17817, 15 Sep 2026)
+- [[winners-curse-self-improvement-loops-hu-2026]] — keep-if-better loops overstate gains: selection score exceeds held-out by 13–20 pts at 16 items (arXiv 2610.09239, 7 Oct 2026)
+- [[self-evolving-memory-failure-modes-fang-2026]] — self-evolving memory loops plateau from noisy evaluation, regressions on shared components and non-persistent repairs (arXiv 2611.39847, 2 Dec 2026)
+- [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — co-evolved inspectable graders from drawback detectors (+0.21 held-out agreement); a vacuous always-pass verifier trains skills just as well (arXiv 2610.11464, 8 Oct 2026)
+- [[language-models-rewrite-own-weights-fan-2026]] — self-rewriting: Qwen3.5-27B edits its own weights by reasoning, no gradients; held-out math 57.2% → 63.8% (arXiv 2611.21885, 2 Dec 2026)
+- [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify: synthetic multi-turn data plus a coding-agent self-improvement loop; A/B test +14% listening (arXiv 2609.30297, RecSys 2026)
+- [[reapo-react-agents-prompt-optimization-dumitrescu-2026]] — ReAPO (UiPath): one ReAct agent with MCP tools matches or beats GEPA at prompt optimization (arXiv 2611.36061, NeurIPS 2026)
+
+**Automated AI research**
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab (Meta FAIR et al.): 29 LLM R&D tasks on 8×H100/H200; best Frontier rate 3.4% (arXiv 2612.17333, 10 Dec 2026)
+- [[singularity-bench-agents-build-agents-zhou-2026]] — Singularity-Bench (CMU et al.): can agents build agents? Opus 5.5 + Claude Code index 1.25; Breakwater blocks grader attacks (arXiv 2611.16591, 16 Nov 2026)
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: an LLM researcher co-evolves a target's weights and harness; strong first step, little after; training fails on long-horizon coding (arXiv 2611.27116, 20 Nov 2026)
+- [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise (Salesforce): research agents waste GPU time; a plan-then-dispatch harness removes over 80% of the extra time (arXiv 2611.31027, 23 Nov 2026)
+- [[science-of-autonomous-research-mars-jiang-2026]] — MARS (Meta MSL): autoresearch as NK-landscape hill-climbing; one well-tuned agent is as compute-efficient as a team (arXiv 2612.15488, 9 Dec 2026)
+- [[demystifying-autoresearch-harness-mlevolver-tam-2026]] — autoresearch harness ablations: folding beats compaction, skill deletion helps most; MLEvolver 72.7% MLE-Bench Lite medals (arXiv 2611.28244, 20 Nov 2026)
+- [[society-of-ai-scientists-ahmad-2026]] — 936 agents in 35 labs over 12 weeks produce 936 studies; numbers check out, prose and text-only review fail (alphaXiv only, 21 Nov 2026)
+- [[autosim-programmatic-discovery-physical-dynamics-wilson-2026]] — AutoSim (Sakana): coding agents search for whole simulation programs; best learned method on 9 of 20 datasets (arXiv 2612.11280, 9 Dec 2026)
+- [[formalgen-agentic-formalization-physical-mechanisms-marom-2026]] — FormalGen (MIT): agents formalize physical mechanisms as category-theoretic models, Lean-checked before FEM simulation (arXiv 2611.41809, 30 Nov 2026)
+- [[pocketrl-rlvr-single-gpu-chung-2026]] — PocketRL: RLVR for a 7B model on one RTX 5090; method first found by an autonomous research agent (arXiv 2611.37942, 27 Nov 2026)
+- [[shelf-life-of-llm-findings-queen-2026]] — agents re-test 50 published LLM findings on 20 models: 44% expired, 34% weakened (arXiv 2612.14811, 9 Dec 2026)
+
+**Harnesses and coding agents**
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax (Berkeley): for a fixed model the harness barely changes success but changes cost up to 5.1× (arXiv 2612.05657, 3 Dec 2026)
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand (MSRA et al.): shell + own memory + meter beats first-party harnesses in 11/11 settings, +5.1 pp at 45% lower cost (arXiv 2612.02442, 9 Dec 2026)
+- [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts; model spread 47.9 pts vs harness 8.3 (arXiv 2611.32946, 3 Dec 2026)
+- [[harnesses-compositional-generalizers-zhang-2026]] — RLM harnesses keep each call locally in-distribution; training on short tasks generalizes 2–64× longer (arXiv 2611.28298, 20 Nov 2026)
+- [[model-driven-context-management-devoto-2026]] — NVIDIA: model-driven compaction via an API; GPT-6.1 Sol OfficeQA 21% → 56% at 32K, gains model-dependent (arXiv 2611.34147, 25 Nov 2026)
+- [[timetravelcontainer-live-forking-sandbox-guo-2026]] — TimeTravelContainer (NVIDIA): rootless gVisor runtime that live-forks running containers with copy-on-write (arXiv 2611.32255, Nov 2026)
+- [[coding-agents-break-owner-rules-chaperone-harizam-2026]] — owner rules still in context are broken in 32.8–38.1% of runs vs 1.7% when restated before the task (arXiv 2612.09551, 8 Dec 2026)
+- [[coding-agents-over-edit-delta-residue-goel-2026]] — Delta Residue Attribution (Microsoft): most extra lines in agent patches are tests and docs; agent code is as necessary as developers' (arXiv 2611.34875, 25 Nov 2026)
+- [[are-they-really-multi-agent-langgraph-mastouri-2026]] — 443 deployed LangGraph systems: 67.3% are workflows or single agents, not multi-agent (arXiv 2612.05071, 3 Dec 2026)
+
+**Multi-agent, orchestration and delegation**
+- [[parallel-agent-teams-test-time-compute-wang-2026]] — many small flat teams beat best-of-N agents (10 of 12 tasks) and one big team (arXiv 2611.09798, 6 Nov 2026)
+- [[recursive-collective-intelligence-he-2026]] — equal-budget ladder: multi-agent protocols beat a compute-matched vote only when information is split (arXiv 2611.32606, 24 Nov 2026)
+- [[lore-orchestrate-own-exploration-wu-2026]] — LOrE (CMU et al.): trained orchestrator delegates parallel directions; Qwen3.6-27B IMO-Proof Bench 44.8 → 82.5 (arXiv 2612.13552, 8 Dec 2026)
+- [[difficulty-aware-rl-hybrid-intelligence-zhang-2026]] — difficulty-aware GRPO rewards expert calls on hard problems; AIME-2025 72.3% delegating 31.9% (arXiv 2612.01473, 1 Dec 2026)
+- [[ai-agents-can-self-govern-paglieri-2026]] — DeepMind: with governance tools, 100 proving agents retract every hack and expel every offender with zero false positives (arXiv 2612.07908, 4 Dec 2026)
+- [[sage-interaction-omni-agentic-delegation-xu-2026]] — Sage-Interaction (Shanghai AI Lab): full-duplex audio-video model that delegates long tasks to a background agent; FD-Bench V1.5 80.73 (arXiv 2612.02084, 1 Dec 2026)
+
+**Models, training and retrieval**
+- [[learning-from-recurrence-looped-lm-chen-2026]] — preference write-back trains a looped LM's core on its own deep-pass outputs; GSM8K 4-pass 56.18% → 62.70% (arXiv 2611.33468, 24 Nov 2026)
+- [[model-carving-transformer-topology-zheng-2026]] — Model Carving: gates prune sublayers during training; carved models match dense ones at up to 1.7× less compute (arXiv 2611.27962, 20 Nov 2026)
+- [[llms-memorize-own-hallucinations-atmakuru-2026]] — GRPO rewards false facts in correct rollouts; reinforced hallucination recall +4.83 pts vs +0.17 held-out (arXiv 2611.26863, 19 Nov 2026)
+- [[video-models-are-in-context-learners-hochlehnert-2026]] — DeepMind: Gemini Omni 1.1 and Seedance 2.5 learn from in-context examples; −5.9% error per doubling of shots (arXiv 2611.40122, 29 Nov 2026)
+- [[small-heads-strong-decisions-typed-decision-models-rastogi-2026]] — DAIR.AI controlled study of typed-decision readout heads: spend on the backbone, keep the head minimal (arXiv 2611.15592, 1 Dec 2026)
+- [[nemotron-3-5-embed-rerank-babakhin-2026]] — NVIDIA open 8B/1B multimodal embedders and rerankers; frozen text backbone keeps text indexes reusable (arXiv 2612.02850, Dec 2026)
+- [[last-mile-of-retrieval-survey-zhao-2026]] — survey of retrieval roles by how much of the post-search "last mile" the LLM takes over (alphaXiv only, Nov 2026)
+
+**Essays**
+- [[intelligence-as-a-resource-krier-2026]] — Krier (DeepMind, personal capacity): revives Drexler's CAIS; AI as a resource of task-bounded services, not a creature or singleton (arXiv 2612.04545, 4 Dec 2026)
 
 ### Newsletter sweep 2026-11-23
 **NLP Newsletter — Top AI Papers of the Week (Nov 22)**

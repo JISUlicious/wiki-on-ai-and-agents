@@ -2,7 +2,7 @@
 title: "Accelerating Scientific Research with Gemini in the Real-World"
 type: source
 created: 2026-09-05
-updated: 2026-11-19
+updated: 2026-12-16
 sources: []
 arxiv_id: "2608.26701"
 year: 2026
@@ -139,3 +139,4 @@ So "beats six frontier models" holds for **length-adjusted scores under both jud
 ## Related 2026 sources
 
 - [[mathematics-in-the-age-of-ai-tao-2026]] — the sceptical companion: Tao argues that verification, exposition, community acceptance and canonicalization were historically correlated with solution generation and are now being pulled apart by it. His critique of AI-math evidence — undisclosed attempts, **scaffolding**, compute, contamination — is an independent arrival at this wiki's harness-disclosure position
+- [[society-of-ai-scientists-ahmad-2026]] — Same corresponding author (Schmidgall): a 12-week community of 936 autonomous AI-scientist agents across 35 labs

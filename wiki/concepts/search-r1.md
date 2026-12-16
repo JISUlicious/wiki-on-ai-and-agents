@@ -2,9 +2,10 @@
 title: Search-R1
 type: concept
 created: 2026-05-17
-updated: 2026-11-19
+updated: 2026-12-16
 sources:
   - search-r1-jin-2025.md
+  - last-mile-of-retrieval-survey-zhao-2026.md
 status: complete
 importance: high
 tags:
@@ -42,3 +43,4 @@ Search-R1 made [[agentic-rl]] practical by identifying the precise failure mode 
 ## Related 2026 sources
 
 - [[post-training-information-seeking-survey-huang-2026]] — the 2026 survey uses Search-R1 as its main end-to-end, outcome-rewarded search policy.
+- [[last-mile-of-retrieval-survey-zhao-2026]] — Survey ordering retrieval systems by how much of the post-search 'last mile' (reading, link-following, query refinement) the LLM takes over

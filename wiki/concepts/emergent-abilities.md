@@ -2,9 +2,11 @@
 title: Emergent Abilities
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - chain-of-thought-wei-2022.md
+  - language-models-rewrite-own-weights-fan-2026.md
+  - video-models-are-in-context-learners-hochlehnert-2026.md
 status: draft
 importance: medium
 ---
@@ -33,3 +35,5 @@ Emergent abilities matter because they imply that scaling is not just a matter o
 ## References
 
 - [[chain-of-thought-wei-2022]]
+- [[language-models-rewrite-own-weights-fan-2026]] — Self-rewriting: Qwen3.5-27B diagnoses failures and edits its own weight matrices by reasoning, with no gradients or optimizer
+- [[video-models-are-in-context-learners-hochlehnert-2026]] — Video models (Gemini Omni 1.1, Seedance 2.5) use in-context input–output examples to lower error without weight updates: a 'GPT-3 moment'

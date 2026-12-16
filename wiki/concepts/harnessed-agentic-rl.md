@@ -2,11 +2,13 @@
 title: Harnessed Agentic RL
 type: concept
 created: 2026-09-29
-updated: 2026-09-29
+updated: 2026-12-16
 sources:
   - agent-lightning-v1-harnessed-agentic-rl-he-2026.md
   - clawgym-ii-black-box-rl-agent-harness-song-2026.md
   - lego-rl-harness-native-reinforcement-learning-coding-agents-du-2026.md
+  - harness-evolution-hits-a-ceiling-tian-2026.md
+  - harnesses-compositional-generalizers-zhang-2026.md
 status: draft
 importance: medium
 ---
@@ -39,3 +41,5 @@ It is the mirror image of [[agentic-harness-engineering]]. That approach freezes
 
 - [[agent-lightning-v1-harnessed-agentic-rl-he-2026]] · [[clawgym-ii-black-box-rl-agent-harness-song-2026]]
 - [[lego-rl-harness-native-reinforcement-learning-coding-agents-du-2026]] · [[molt-pytorch-native-agentic-rl-framework-hu-2026]]
+- [[harness-evolution-hits-a-ceiling-tian-2026]] — Harness evolution plateaus on content failures (F4) that the proposer cannot see; failure analysis decides when weight training should begin
+- [[harnesses-compositional-generalizers-zhang-2026]] — Neurosymbolic RLM harnesses keep each LM call locally in-distribution and learn decompositions that transfer across length and domain

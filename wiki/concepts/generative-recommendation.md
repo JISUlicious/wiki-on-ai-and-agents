@@ -2,13 +2,14 @@
 title: Generative Recommendation
 type: concept
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-16
 sources:
   - genrec-llm-recommendation-ranker-netflix-li-2026.md
   - kuaishou-explorer-llm-rec-challenge-cao-2026.md
   - vela-user-behavior-as-supervision-xiao-2026.md
   - coral-llm-native-harness-production-recommender-azhar-2026.md
   - lifecycle-of-llm-as-a-judge-recommendation-explanations-kong-2026.md
+  - spotify-conversational-rec-self-improvement-palumbo-2026.md
 status: draft
 importance: medium
 tags:
@@ -51,3 +52,4 @@ GenRec explicitly contrasts itself with the SID approach. The Kuaishou report st
 ## Related
 
 - [[context-engineering]] · [[agentic-harness-engineering]] · [[llm-as-a-judge]] · [[knowledge-distillation]] · [[reward-modeling]] · [[meta]]
+- [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify: synthetic multi-turn dialog plans + LLM-judge self-improvement loops to bootstrap a conversational recommendation agent before launch

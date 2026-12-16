@@ -2,9 +2,10 @@
 title: Parameter Sharing
 type: concept
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2026-12-16
 sources:
   - looped-transformers-learning-algorithms-yang-2023.md
+  - learning-from-recurrence-looped-lm-chen-2026.md
 status: draft
 importance: medium
 tags:
@@ -22,3 +23,4 @@ Related: [[looped-transformer]], [[universal-transformer]], [[recurrent-depth-tr
 
 ## References
 - [[looped-transformers-learning-algorithms-yang-2023]]
+- [[learning-from-recurrence-looped-lm-chen-2026]] — Looped OLMo-2-1B retrofit: extra recurrence mostly reshuffles already-top tokens; depth-induced preferences can be distilled back

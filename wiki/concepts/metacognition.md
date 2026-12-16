@@ -2,11 +2,12 @@
 title: Metacognition
 type: concept
 created: 2026-08-19
-updated: 2026-08-19
+updated: 2026-12-16
 sources:
   - metacognition-in-llms-liu-2026.md
   - llms-know-when-they-know-cao-2026.md
   - reinforcement-learning-with-metacognitive-feedback-liu-2026.md
+  - difficulty-aware-rl-hybrid-intelligence-zhang-2026.md
 status: complete
 importance: high
 ---
@@ -69,3 +70,4 @@ The decisive experiment has not been run. Cao et al. have **no majority-vote arm
 ## References
 
 - [[metacognition-in-llms-liu-2026]] · [[llms-know-when-they-know-cao-2026]] · [[reinforcement-learning-with-metacognitive-feedback-liu-2026]]
+- [[difficulty-aware-rl-hybrid-intelligence-zhang-2026]] — Difficulty-aware GRPO for a local Qwen3-4B orchestrator: expert help is rewarded on problems the local model can't solve

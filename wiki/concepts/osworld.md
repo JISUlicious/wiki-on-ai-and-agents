@@ -2,10 +2,11 @@
 title: OSWorld
 type: concept
 created: 2026-05-21
-updated: 2026-11-10
+updated: 2026-12-16
 sources:
   - ui-tars-2-wang-2025.md
   - northcua-technical-report-zhang-2026.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
 status: draft
 importance: medium
 tags: []
@@ -23,6 +24,7 @@ Related: [[computer-use-agent]], [[gui-agent]], [[ui-tars-2]], [[magma]]
 ## References
 - [[ui-tars-2-wang-2025]]
 - [[magma-yang-2025]]
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
 
 ## Newer evidence (2026-11-10 sweep)
 

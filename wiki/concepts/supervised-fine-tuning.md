@@ -2,13 +2,15 @@
 title: Supervised Fine-Tuning (SFT)
 type: concept
 created: 2026-09-29
-updated: 2026-11-11
+updated: 2026-12-16
 sources:
   - embarrassingly-simple-self-distillation-zhang-2026.md
   - pivotrl-high-accuracy-agentic-post-training-yi-2026.md
   - instructgpt-ouyang-2022.md
   - deepseek-r1-2025.md
   - the-surprising-effectiveness-of-deleting-weights-lu-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
+  - mini-frontier-lab-zhu-2026.md
 status: draft
 importance: medium
 ---
@@ -37,6 +39,8 @@ importance: medium
 ## Related 2026 sources
 
 - [[salesforce-koa-enterprise-agentic-tool-use-salesforce-2026]] — Salesforce Koa: GRPO on environments built from agent configs; small gains, and its SFT checkpoint beats the RL release on 2 of 3
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch
 
 ## Newer evidence (2026-11-11)
 

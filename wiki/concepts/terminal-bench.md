@@ -2,13 +2,17 @@
 title: Terminal-Bench
 type: concept
 created: 2026-06-19
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - terminal-bench-benchmarking-agents-cli-merrill-2026.md
   - agentic-harness-engineering-lin-2026.md
   - self-harness-harnesses-that-improve-themselves-zhang-2026.md
   - meta-harness-lee-2026.md
   - natural-language-agent-harnesses-pan-2026.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
+  - seagym-self-evolving-agents-zheng-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
 status: complete
 importance: medium
 tags:
@@ -49,3 +53,7 @@ Because gains transfer (frozen evolved harnesses also help on [[swe-bench|SWE-be
 - [[xyeval-agents-say-yes-to-bad-advice-wu-2026]] — DeepMind: a plausible wrong user hint cuts agent scores up to 46.7%; warning prompts only partly help
 - [[skill2env-capability-oriented-environment-synthesis-allspark-2026]] — Skill2Env: 3K public skills hardened into executable tasks; Terminal-Bench 2.1 44.9→58.4 (no distillation control)
 - [[using-claude-code-spending-your-effort-shihipar-2026]] — Shihipar: on Terminal-Bench 3.0, more effort buys verification and edge-case testing, not better approaches
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
+- [[seagym-self-evolving-agents-zheng-2026]] — SEAGym: RL-style evaluation environment for harness-updating agents; AHE alone improves validation, ID and OOD (40.0 → 57.1 val)
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not

@@ -2,7 +2,7 @@
 title: System One Model
 type: concept
 created: 2026-09-21
-updated: 2026-11-10
+updated: 2026-12-16
 sources:
   - introducing-system-one-models-and-jev-typesafe-2026.md
   - bespoke-nimble-github-2026.md
@@ -21,6 +21,7 @@ sources:
   - system-one-models-are-not-better-rerankers-dinzinger-2026.md
   - towards-foundation-decision-models-drex-dhankhar-2026.md
   - northcua-technical-report-zhang-2026.md
+  - small-heads-strong-decisions-typed-decision-models-rastogi-2026.md
 status: complete
 importance: high
 ---
@@ -124,6 +125,7 @@ The open field has consolidated on **Qwen3.5 + LoRA fine-tunes**, which hold the
 ## Related 2026 sources
 
 - [[jev-as-a-judge-accept-when-confident-li-2026]] — CMU pre-registered study of Jev as a cheap judge: well calibrated when a reference or pair anchors the verdict, near chance without one
+- [[small-heads-strong-decisions-typed-decision-models-rastogi-2026]] — Controlled comparison of five typed-decision readout heads on one backbone: spend effort on the backbone, keep the head minimal
 
 ## Lineage sources
 

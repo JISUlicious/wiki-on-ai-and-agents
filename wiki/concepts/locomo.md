@@ -2,12 +2,14 @@
 title: LoCoMo Benchmark
 type: concept
 created: 2026-05-16
-updated: 2026-05-16
+updated: 2026-12-16
 sources:
   - mem0-chhikara-2025.md
   - mirix-wang-2025.md
   - memory-r1-yan-2025.md
   - mem-alpha-wang-2025.md
+  - memrsi-self-improving-memory-agents-liu-2026.md
+  - self-evolving-memory-failure-modes-fang-2026.md
 status: draft
 importance: medium
 tags:
@@ -33,3 +35,5 @@ LoCoMo became the **de facto primary benchmark** for LLM-agent memory in 2025, u
 - [[mirix-wang-2025]]
 - [[memory-r1-yan-2025]]
 - [[mem-alpha-wang-2025]]
+- [[memrsi-self-improving-memory-agents-liu-2026]] — MemRSI: RL-trained memory manager that revises its own harness (schema, reward, optimization); +8.6 points over the strongest baseline
+- [[self-evolving-memory-failure-modes-fang-2026]] — Why self-evolving memory loops plateau: per-question tests of whether evaluation finds failures, edits repair them and repairs persist

@@ -2,7 +2,7 @@
 title: "SkillOpt: Executive Strategy for Self-Evolving Agent Skills"
 type: source
 created: 2026-06-02
-updated: 2026-10-08
+updated: 2026-12-16
 sources:
   - skillopt-yang-2026.md
 arxiv_id: "2605.23904"
@@ -88,3 +88,7 @@ Empirically the results are near-universal. Across **six benchmarks, seven targe
 ## References
 
 _Original source: `sources/skillopt-yang-2026.md` · [arXiv:2605.23904](https://arxiv.org/abs/2605.23904)_
+
+## Related 2026 sources
+
+- [[harness-delta-attribution-ding-2026]] — HDA audit: SkillOpt edits only skill files, so has no test-time-scaling component, but also no significant gain; it still learned the LiveMath shortcut as a default rule

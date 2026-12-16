@@ -2,9 +2,11 @@
 title: Dense Retrieval
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - dpr-karpukhin-2020.md
+  - nemotron-3-5-embed-rerank-babakhin-2026.md
+  - last-mile-of-retrieval-survey-zhao-2026.md
 status: complete
 importance: high
 ---
@@ -48,3 +50,5 @@ Dense retrieval is *one* implementation of the **retrieve** step in the broader 
 
 - [[dpr-karpukhin-2020]]
 - [[memory-management]] — dense retrieval as one operation in a broader lifecycle
+- [[nemotron-3-5-embed-rerank-babakhin-2026]] — Nemotron 3.5 Embed/Rerank (NVIDIA): open 8B/1B multimodal, multilingual embedders and reranker on Ministral 3 with bidirectional attention
+- [[last-mile-of-retrieval-survey-zhao-2026]] — Survey ordering retrieval systems by how much of the post-search 'last mile' (reading, link-following, query refinement) the LLM takes over

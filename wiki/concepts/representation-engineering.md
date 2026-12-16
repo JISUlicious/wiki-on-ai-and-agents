@@ -2,9 +2,10 @@
 title: Representation Engineering (RepE)
 type: concept
 created: 2026-05-14
-updated: 2026-05-14
+updated: 2026-12-16
 sources:
   - representation-engineering-zou-2023.md
+  - language-models-rewrite-own-weights-fan-2026.md
 status: complete
 importance: high
 ---
@@ -51,3 +52,4 @@ For each, RepE shows both that the concept is **linearly readable** and that it 
 
 - [[representation-engineering-zou-2023]]
 - See [[steering]] for unified treatment alongside other methods.
+- [[language-models-rewrite-own-weights-fan-2026]] — Self-rewriting: Qwen3.5-27B diagnoses failures and edits its own weight matrices by reasoning, with no gradients or optimizer

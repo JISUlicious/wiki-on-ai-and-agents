@@ -2,9 +2,10 @@
 title: MemGPT
 type: concept
 created: 2026-05-16
-updated: 2026-05-16
+updated: 2026-12-16
 sources:
   - memgpt-packer-2023.md
+  - model-driven-context-management-devoto-2026.md
 status: complete
 importance: high
 tags:
@@ -36,3 +37,4 @@ Primarily **store** and **evict** in the [[memory-management]] vocabulary: MemGP
 ## References
 
 - [[memgpt-packer-2023]]
+- [[model-driven-context-management-devoto-2026]] — Model-driven compaction via a collapse() API: GPT-6.1 Sol OfficeQA 21% → 56% at 32K; some models show 'context anxiety' and compact too early

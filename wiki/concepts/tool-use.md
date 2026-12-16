@@ -2,10 +2,12 @@
 title: Tool Use
 type: concept
 created: 2026-05-13
-updated: 2026-10-07
+updated: 2026-12-16
 sources:
   - react-yao-2022.md
   - function-calling-llms-promptingguide.md
+  - last-mile-of-retrieval-survey-zhao-2026.md
+  - sage-interaction-omni-agentic-delegation-xu-2026.md
 status: draft
 importance: high
 ---
@@ -59,6 +61,8 @@ See [[function-calling]] for the canonical treatment — the model/application c
 - [[programmatic-tool-calling]] — expose tools as typed code stubs instead of JSON schemas — wins on capable models and under parallel fan-out, loses on the 14-model mean
 - [[is-bash-all-you-need-enterprise-agents-mak-2026]] — Microsoft: bash alone beats typed tools end-to-end (+5–25 pts, 19–72% fewer tokens); programmatic tool calling mixed
 - [[seeing-like-an-agent-shihipar-2026]] — Claude Code tool-design lessons: structured tools where the harness parses output, grep over RAG, fewer tools
+- [[last-mile-of-retrieval-survey-zhao-2026]] — Survey ordering retrieval systems by how much of the post-search 'last mile' (reading, link-following, query refinement) the LLM takes over
+- [[sage-interaction-omni-agentic-delegation-xu-2026]] — Sage-Interaction: full-duplex audio-video interaction model that emits listen/speak/delegate tokens and hands long tasks to a background agent
 
 ## Lineage sources
 

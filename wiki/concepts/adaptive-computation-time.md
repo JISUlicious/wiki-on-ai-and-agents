@@ -2,9 +2,10 @@
 title: Adaptive Computation Time (ACT)
 type: concept
 created: 2026-05-21
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - adaptive-computation-time-graves-2016.md
+  - model-carving-transformer-topology-zheng-2026.md
 status: complete
 importance: high
 tags:
@@ -44,3 +45,4 @@ tags:
 ## Related 2026 sources
 
 - [[thinking-with-looped-flows-suleymanzade-2026]] — Looped flows: train looped reasoners with flow-matching losses; ARC-AGI-1 58.8 pass@2 at 5–7M parameters
+- [[model-carving-transformer-topology-zheng-2026]] — Model Carving: learn sublayer gates and extra residual connections jointly with weights in one run, so the Transformer optimizes its own topology

@@ -2,12 +2,13 @@
 title: Edge Inference
 type: concept
 created: 2026-09-10
-updated: 2026-10-05
+updated: 2026-12-16
 sources:
   - llm-in-a-flash-alizadeh-2023.md
   - neuroprefetcher-delta-prefetching-dhar-2026.md
   - persistent-state-dataflow-accelerator-linear-attention-decode-gupta-2026.md
   - ssd-offloading-moe-weights-considered-harmful-kyung-2025.md
+  - difficulty-aware-rl-hybrid-intelligence-zhang-2026.md
 status: draft
 importance: medium
 ---
@@ -33,3 +34,4 @@ Running LLMs on a single consumer or embedded device — a laptop, a phone, a Je
 ## Related 2026 sources
 
 - [[ollama]] — Ollama: local model runner on llama.cpp/GGUF; native /v1/systemone decision models since v0.35.0
+- [[difficulty-aware-rl-hybrid-intelligence-zhang-2026]] — Difficulty-aware GRPO for a local Qwen3-4B orchestrator: expert help is rewarded on problems the local model can't solve

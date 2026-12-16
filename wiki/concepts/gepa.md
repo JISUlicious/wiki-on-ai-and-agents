@@ -2,10 +2,16 @@
 title: GEPA (Genetic-Pareto prompt optimizer)
 type: concept
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-12-16
 sources:
   - gepa-agrawal-2025.md
   - adk-optimize-docs-2026.md
+  - reapo-react-agents-prompt-optimization-dumitrescu-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
+  - flex-rsi-benchmark-zhang-2026.md
+  - spotify-conversational-rec-self-improvement-palumbo-2026.md
+  - winners-curse-self-improvement-loops-hu-2026.md
+  - self-evolving-memory-failure-modes-fang-2026.md
 status: complete
 importance: high
 ---
@@ -63,3 +69,9 @@ A **reflective, evolutionary prompt optimizer** for LLM systems and agents. It c
 
 - [[gepa-agrawal-2025]]
 - [[adk-optimize-docs-2026]]
+- [[reapo-react-agents-prompt-optimization-dumitrescu-2026]] — ReAPO: a single ReAct agent over an MCP toolset, refining one greedy prompt lineage, as a prompt optimizer vs. GEPA / MIPROv2
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: 24 vision/robotics tasks where agents improve both solution and own harness; self-improvement works in 85% of runs, Opus 5.5 leads (91.6)
+- [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify: synthetic multi-turn dialog plans + LLM-judge self-improvement loops to bootstrap a conversational recommendation agent before launch
+- [[winners-curse-self-improvement-loops-hu-2026]] — Winner's curse in keep-if-better loops: with 16 selection items, selection scores exceed held-out accuracy by 13–20 points
+- [[self-evolving-memory-failure-modes-fang-2026]] — Why self-evolving memory loops plateau: per-question tests of whether evaluation finds failures, edits repair them and repairs persist

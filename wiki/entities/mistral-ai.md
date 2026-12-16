@@ -2,9 +2,10 @@
 title: Mistral AI
 type: entity
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-12-16
 sources:
   - mistral-7b-jiang-2023.md
+  - nemotron-3-5-embed-rerank-babakhin-2026.md
 tags:
   - org
 status: draft
@@ -18,3 +19,4 @@ A French AI lab that releases open-weight models. Co-founder Arthur Mensch and G
 ## References
 
 - [[mistral-7b-jiang-2023]]
+- [[nemotron-3-5-embed-rerank-babakhin-2026]] — Nemotron 3.5 Embed/Rerank (NVIDIA): open 8B/1B multimodal, multilingual embedders and reranker on Ministral 3 with bidirectional attention

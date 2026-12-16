@@ -2,11 +2,15 @@
 title: Agentic RL
 type: concept
 created: 2026-05-17
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - deepseek-r1-2025.md
   - search-r1-jin-2025.md
   - s3-simple-scaling-of-swarms-jha-2026.md
+  - difficulty-aware-rl-hybrid-intelligence-zhang-2026.md
+  - lore-orchestrate-own-exploration-wu-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
+  - mini-frontier-lab-zhu-2026.md
 status: complete
 importance: high
 tags:
@@ -60,3 +64,7 @@ Surfaced via newsletter ingests; see [[index]].
 - [[logra-low-rank-gradient-sketches-rl-zhang-2026]] — full-weight RL with low-rank gradient sketches; −45.7% memory at 7B
 - [[s3-simple-scaling-of-swarms-jha-2026]] — team-level GRPO advantage (G = 8 team attempts per problem) trains task actions and messaging together; beats matched best-of-N, individual rewards create a public-goods dilemma
 - [[autorl-multi-agent-autonomous-rl-tang-2026]] — process-level agent supervision of RL, including a 14.7-day asynchronous coding-agent RL run
+- [[difficulty-aware-rl-hybrid-intelligence-zhang-2026]] — Difficulty-aware GRPO for a local Qwen3-4B orchestrator: expert help is rewarded on problems the local model can't solve
+- [[lore-orchestrate-own-exploration-wu-2026]] — LOrE: trained orchestrator delegating complementary directions to parallel executors counters exploration contraction (TCSBench 11.1 → 34.2 at 9B)
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch

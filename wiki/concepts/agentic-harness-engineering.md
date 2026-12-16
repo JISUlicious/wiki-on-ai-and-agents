@@ -2,7 +2,7 @@
 title: Agentic Harness Engineering
 type: concept
 created: 2026-06-09
-updated: 2026-11-17
+updated: 2026-12-16
 sources:
   - agentic-harness-engineering-lin-2026.md
   - code-as-agent-harness-ning-2026.md
@@ -23,6 +23,23 @@ sources:
   - work-agents-systems-capabilities-and-optimization-xu-2026.md
   - cost-efficient-agent-harnesses-park-2026.md
   - longcapharness-zhang-2026.md
+  - intelligence-as-a-resource-krier-2026.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
+  - coding-agents-over-edit-delta-residue-goel-2026.md
+  - seagym-self-evolving-agents-zheng-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
+  - flex-rsi-benchmark-zhang-2026.md
+  - memrsi-self-improving-memory-agents-liu-2026.md
+  - harness-evolution-hits-a-ceiling-tian-2026.md
+  - harness-delta-attribution-ding-2026.md
+  - science-of-autonomous-research-mars-jiang-2026.md
+  - demystifying-autoresearch-harness-mlevolver-tam-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
+  - computewise-gpu-waste-research-agents-pakhomov-2026.md
+  - waiting-for-godel-self-improving-editors-surina-2026.md
+  - harnesses-compositional-generalizers-zhang-2026.md
+  - shellbench-models-or-harness-koc-2026.md
 builds-on:
   - [[code-as-harness]]
   - [[self-improving-agent]]
@@ -74,6 +91,7 @@ AHE is the empirical, harness-level descendant of the [[godel-machine|Gödel-mac
 
 ## Related
 
+- See also [[harness-evolution]] (the automated propose–evaluate–keep loop over harnesses, and its attribution and ceiling results) and [[automated-ai-research]] (agents running AI R&D, the setting where many harness-evolution loops now run).
 - [[code-as-harness]] · [[self-improving-agent]] · [[skill-optimization]] · [[dynamic-workflows]] · [[darwin-godel-machine]] · [[agentic-context-engineering]] · [[agent-three-layer-model]]
 
 
@@ -136,6 +154,23 @@ Surfaced via newsletter ingests; see [[index]].
 - [[jevagentharness-decision-models-share-control-zhu-2026]] — JevAgentHarness: delegate multiple-choice harness decisions to a System One model behind fitted thresholds; −14.2% cost with no task lost
 - [[cost-efficient-agent-harnesses-park-2026]] — Agency (Berkeley): ptrace-based interposition under unmodified Claude Code/Codex; five cost techniques cut cost to 0.77× baseline at 0.97× accuracy
 - [[longcapharness-zhang-2026]] — LongCapHarness: a GPT-5.6-Sol harnessing agent builds reusable capability harnesses for small executors; ~$541 development vs. ~$3,696 to train NExtLong
+- [[intelligence-as-a-resource-krier-2026]] — Krier essay: revives Drexler's CAIS / agoric open systems; intelligence as a resource delivered as task-bounded services, not a singleton agent
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
+- [[coding-agents-over-edit-delta-residue-goel-2026]] — Delta Residue Attribution: most extra agent-patch lines are tests/docs; ~11% of agent code units are unneeded, and 89% of those change behaviour
+- [[seagym-self-evolving-agents-zheng-2026]] — SEAGym: RL-style evaluation environment for harness-updating agents; AHE alone improves validation, ID and OOD (40.0 → 57.1 val)
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: 24 vision/robotics tasks where agents improve both solution and own harness; self-improvement works in 85% of runs, Opus 5.5 leads (91.6)
+- [[memrsi-self-improving-memory-agents-liu-2026]] — MemRSI: RL-trained memory manager that revises its own harness (schema, reward, optimization); +8.6 points over the strongest baseline
+- [[harness-evolution-hits-a-ceiling-tian-2026]] — Harness evolution plateaus on content failures (F4) that the proposer cannot see; failure analysis decides when weight training should begin
+- [[harness-delta-attribution-ding-2026]] — Harness-Delta Attribution: overfitting explains 54% and test-time scaling 14% of harness-evolution search-set gains on average
+- [[science-of-autonomous-research-mars-jiang-2026]] — MARS framework (Meta): continual learning, idea diversity and multiagent speedup measured against matched-compute IID baselines; gains are non-monotonic in compute
+- [[demystifying-autoresearch-harness-mlevolver-tam-2026]] — Autoresearch harness ablation: per-attempt context folding beats recency truncation; skill-library deletion adds most (+4.1%)
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not
+- [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise: research agents spend only 52% of held GPU time on needed work; one run in four takes ≥2× the reference schedule
+- [[waiting-for-godel-self-improving-editors-surina-2026]] — Editor-advantage test (target fixed, editor swapped): self-modification raises task reward, but evolved editors are not reliably better editors
+- [[harnesses-compositional-generalizers-zhang-2026]] — Neurosymbolic RLM harnesses keep each LM call locally in-distribution and learn decompositions that transfer across length and domain
+- [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models
 
 ## Lineage sources
 
@@ -149,3 +184,9 @@ Surfaced via newsletter ingests; see [[index]].
 - A separate low-cost critic beats completion-time self-checking: +5.9 to +9.5 points on Terminal-Bench at 1.13–1.25× cost. ([[rethinking-verification-in-agent-harnesses-zhang-2026]])
 - Guarded decision reuse, and the "Substitution Paradox": a selector saves compute only if it removes more reasoning than it adds. ([[harnessmm-recursive-self-improvement-harness-token-efficiency-jiang-2026]])
 - Survey framing of a work agent as model + harness + workspace + verified outcome; adds harness tax and agentic ROI. ([[work-agents-systems-capabilities-and-optimization-xu-2026]])
+
+## Newer evidence (2026-12-16)
+
+- **How much evolved-harness gain is real?** Harness-Delta Attribution splits search-set gains into overfitting, test-time scaling and the remainder: across 21 settings with significant gains, overfitting explains 54% and test-time scaling 14% on average, and Meta-Harness's 100% ALFWorld search-set success is 98% overfitting. ([[harness-delta-attribution-ding-2026]])
+- **The loop stalls on what the proposer cannot see.** Harness evolution lifts held-out scores 0.16 → 0.30 (Qwen3.5-4B) and 0.32 → 0.44 (9B), carried by capability-granting parts (state ledger, lessons file, invented tools), but leaves content failures in place; enforcement parts are within noise. ([[harness-evolution-hits-a-ceiling-tian-2026]]) Moving the optimizer into the running agent is one alternative ([[exo-self-improving-systems-runtime-krentsel-2026]]).
+- **Harness tax.** For a fixed model, success rates are statistically similar in 36 of 72 harness comparisons while cost differs by up to 5.1× ([[harnesstax-coding-agent-harness-cost-pan-2026]]); a minimal shell-plus-memory harness beats first-party harnesses in all 11 settings by +5.1 pp at 45% lower cost ([[freehand-bitter-lesson-agent-harnesses-zeng-2026]]); across 19 models the model matters far more than the harness, and about equally only among top models ([[shellbench-models-or-harness-koc-2026]]).

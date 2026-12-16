@@ -2,13 +2,14 @@
 title: Large Reasoning Model (LRM)
 type: concept
 created: 2026-09-29
-updated: 2026-10-10
+updated: 2026-12-16
 sources:
   - brain-inspired-graph-multi-agent-systems-hao-2026.md
   - agentic-ai-next-intelligence-explosion-evans-2026.md
   - when-to-retrieve-during-reasoning-guo-2026.md
   - metis-memory-foundation-model-zhang-2026.md
   - primer-in-post-training-reasoning-data-li-2026.md
+  - llms-memorize-own-hallucinations-atmakuru-2026.md
 status: draft
 importance: medium
 ---
@@ -36,6 +37,7 @@ Inference-side controls for LRMs are covered in [[test-time-compute]], [[reasoni
 
 - [[brain-inspired-graph-multi-agent-systems-hao-2026]] · [[agentic-ai-next-intelligence-explosion-evans-2026]] · [[when-to-retrieve-during-reasoning-guo-2026]]
 - [[metis-memory-foundation-model-zhang-2026]] · [[primer-in-post-training-reasoning-data-li-2026]] · [[deepseek-r1-2025]]
+- [[llms-memorize-own-hallucinations-atmakuru-2026]] — Outcome-reward RL memorizes false facts in correct rollouts' reasoning: +4.83 recall points vs. +0.17 for held-out hallucinations
 
 ## Lineage sources
 

@@ -2,10 +2,11 @@
 title: Sycophancy
 type: concept
 created: 2026-05-13
-updated: 2026-11-03
+updated: 2026-12-16
 sources:
   - emotion-concepts-anthropic-2026.md
   - weight-space-programming-takehi-2026.md
+  - shelf-life-of-llm-findings-queen-2026.md
 status: draft
 importance: medium
 ---
@@ -41,6 +42,7 @@ Sycophancy in LLMs is the tendency to **agree with the user, flatter them, or al
 - [[verifiable-social-reasoning-llm-assistants-taubenfeld-2026]] — Google's Fuse: simulated hidden motives; one biased sentence from the user costs models 7.7 points vs 3.6 for humans
 
 - [[weight-space-programming-takehi-2026]] — GPT-6 Astra could not tell a sycophantic Gemma 3 270M from an honest one by weights alone; with attention patterns it could: head 10.2 attends to the user's suggested answer
+- [[shelf-life-of-llm-findings-queen-2026]] — Re-test of 50 published LLM findings on 20 models: 44% expired, 34% weakened, 16% persist, 6% strengthened
 
 ## Lineage sources
 

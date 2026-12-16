@@ -2,7 +2,7 @@
 title: Mixture of Experts (MoE)
 type: concept
 created: 2026-06-19
-updated: 2026-11-19
+updated: 2026-12-16
 sources:
   - glm-5-2-zai-2026.md
   - nemotron-3-super-nvidia-2026.md
@@ -10,6 +10,7 @@ sources:
   - scalable-moe-training-megatron-core-yan-2026.md
   - mai-thinking-1-microsoft-2026.md
   - no-second-run-cai-2026.md
+  - mini-frontier-lab-zhu-2026.md
 status: complete
 importance: high
 tags:
@@ -64,6 +65,7 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - [[weight-streaming]] — the 2026 consequence of routing sparsity: because the router names the *k* experts before their weights are needed, a MoE can be run from SSD with only the active experts in RAM and **no accuracy change by construction** — a 397B model on a 48 GB laptop at ~4 tok/s. Dense models cannot do this without a lossy activation predictor
 - [[no-second-run-cai-2026]] — 801-30B-A3B (30B total, 3B active, 48 MoE layers): expert over-balancing fixed by global-batch load balancing; base average 73.13, second among 30B-class MoE bases
 - [[next-generation-llm-architectures-survey-teng-2026]] — frames MoE plus MLA as two separate budgets (active parameters, retained history) that are often configured together.
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch
 
 ## Lineage sources
 

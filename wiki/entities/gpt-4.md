@@ -2,9 +2,10 @@
 title: GPT-4
 type: entity
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - gpt-4-openai-2023.md
+  - shelf-life-of-llm-findings-queen-2026.md
 family: gpt
 predecessor: "[[gpt-3]]"
 successors: []
@@ -67,3 +68,4 @@ This marked a sharp public departure from earlier GPT papers — see the [[gpt-4
 ## References
 
 - [[gpt-4-openai-2023]]
+- [[shelf-life-of-llm-findings-queen-2026]] — Re-test of 50 published LLM findings on 20 models: 44% expired, 34% weakened, 16% persist, 6% strengthened

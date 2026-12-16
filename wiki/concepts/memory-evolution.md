@@ -2,9 +2,11 @@
 title: Memory Evolution
 type: concept
 created: 2026-05-16
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - a-mem-xu-2025.md
+  - demystifying-autoresearch-harness-mlevolver-tam-2026.md
+  - self-evolving-memory-failure-modes-fang-2026.md
 status: draft
 importance: medium
 tags:
@@ -30,3 +32,5 @@ This breaks the **append-only** assumption that underlies most prior LLM-agent m
 ## Related 2026 sources
 
 - [[self-improvement-memory-continual-rsi-yu-2026]] — memory for the harness optimizer (edits, rationale, outcomes) rather than for the task policy
+- [[demystifying-autoresearch-harness-mlevolver-tam-2026]] — Autoresearch harness ablation: per-attempt context folding beats recency truncation; skill-library deletion adds most (+4.1%)
+- [[self-evolving-memory-failure-modes-fang-2026]] — Why self-evolving memory loops plateau: per-question tests of whether evaluation finds failures, edits repair them and repairs persist

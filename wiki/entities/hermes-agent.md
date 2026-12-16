@@ -2,7 +2,7 @@
 title: Hermes Agent
 type: entity
 created: 2026-05-14
-updated: 2026-12-02
+updated: 2026-12-16
 sources:
   - hermes-agent.md
   - comparison.md
@@ -10,6 +10,7 @@ sources:
   - hermes-automation-blueprints-doc.md
   - hermes-proactive-radar-codebase-study-2026-12-01.md
   - openduet-codebase-study-2026-12-01.md
+  - shellbench-models-or-harness-koc-2026.md
 family: agent-product
 parameters: "n/a (provider-agnostic, OpenAI-format chat completions)"
 release_date: 2026-02-25
@@ -75,6 +76,7 @@ Concretely:
 ## Related 2026 sources
 
 - [[ollama]] — Ollama: local model runner on llama.cpp/GGUF; native /v1/systemone decision models since v0.35.0
+- [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models
 
 ## Always-on agent context (December 2026)
 

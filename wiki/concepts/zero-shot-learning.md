@@ -2,9 +2,10 @@
 title: Zero-Shot Learning
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - gpt-2-radford-2019.md
+  - video-models-are-in-context-learners-hochlehnert-2026.md
 status: complete
 importance: high
 ---
@@ -32,3 +33,4 @@ The progression GPT-1 → GPT-2 → GPT-3 traces a clear arc: fine-tuning requir
 ## References
 
 - [[gpt-2-radford-2019]]
+- [[video-models-are-in-context-learners-hochlehnert-2026]] — Video models (Gemini Omni 1.1, Seedance 2.5) use in-context input–output examples to lower error without weight updates: a 'GPT-3 moment'

@@ -2,10 +2,11 @@
 title: Microsoft Research
 type: entity
 created: 2026-05-17
-updated: 2026-10-23
+updated: 2026-12-16
 sources:
   - swe-bench-live-zhang-2025.md
   - magma-yang-2025.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
 status: draft
 importance: medium
 tags:
@@ -28,6 +29,7 @@ Recent agent-era contributions include [[swe-bench-live]] — a continuously upd
 - [[swe-bench-live-zhang-2025]]
 - [[magma-yang-2025]]
 - [[microsoft]]
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
 
 ## Lineage sources
 

@@ -2,10 +2,11 @@
 title: Compositional Generalization
 type: concept
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-16
 sources:
   - reasoning-generalization-survey-le-2026.md
   - loop-think-generalize-2026.md
+  - harnesses-compositional-generalizers-zhang-2026.md
 status: draft
 importance: medium
 ---
@@ -24,3 +25,4 @@ The ability to combine known pieces (facts, skills, reasoning steps) in combinat
 
 - [[reasoning-generalization-survey-le-2026]]
 - [[loop-think-generalize-2026]]
+- [[harnesses-compositional-generalizers-zhang-2026]] — Neurosymbolic RLM harnesses keep each LM call locally in-distribution and learn decompositions that transfer across length and domain

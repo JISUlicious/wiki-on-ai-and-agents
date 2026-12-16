@@ -2,9 +2,11 @@
 title: SWE-bench
 type: concept
 created: 2026-05-21
-updated: 2026-11-02
+updated: 2026-12-16
 sources:
   - swe-bench-jimenez-2023.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - coding-agents-over-edit-delta-residue-goel-2026.md
 status: draft
 importance: high
 tags:
@@ -48,3 +50,5 @@ Related: [[swe-bench-verified]], [[swe-bench-live]], [[swe-gym]], [[llm-agent]],
 - [[swe-refactor-bench-hong-2026]] — the long-horizon counterpart: whole-repository stack migrations, where **28 of 520 runs (5.4%) pass all three stages** and 13 of 20 tasks receive no accepted solution — against frontier resolution rates in the 70s on this benchmark
 - [[frognano-training-a-4b-coding-agent-via-online-task-synthesis-kim-2026]] — 61.5% on Verified from a 4B model trained only with RL on synthetic tasks — but Verified is also its validation set
 - [[lego-rl-harness-native-reinforcement-learning-coding-agents-du-2026]] — harness-native RL results under three real harnesses
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[coding-agents-over-edit-delta-residue-goel-2026]] — Delta Residue Attribution: most extra agent-patch lines are tests/docs; ~11% of agent code units are unneeded, and 89% of those change behaviour

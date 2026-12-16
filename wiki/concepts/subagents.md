@@ -2,11 +2,16 @@
 title: Subagents
 type: concept
 created: 2026-10-06
-updated: 2026-10-08
+updated: 2026-12-16
 sources:
   - claude-code-changelog-2026-10-06.md
   - effective-context-engineering-anthropic-2025.md
   - building-effective-agents-anthropic-2024.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - are-they-really-multi-agent-langgraph-mastouri-2026.md
+  - lore-orchestrate-own-exploration-wu-2026.md
+  - parallel-agent-teams-test-time-compute-wang-2026.md
+  - sage-interaction-omni-agentic-delegation-xu-2026.md
 status: draft
 importance: medium
 ---
@@ -49,6 +54,11 @@ Dates are npm publish dates, from [[claude-code-changelog-2026]]:
 - [[claude-code-changelog-2026]]
 - [[effective-context-engineering-anthropic-2025]]
 - [[building-effective-agents-anthropic-2024]]
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[are-they-really-multi-agent-langgraph-mastouri-2026]] — Empirical study of 443 deployed LangGraph systems: architecture vs. README claims vs. containerisation; separates agents from workflows by who picks the next step
+- [[lore-orchestrate-own-exploration-wu-2026]] — LOrE: trained orchestrator delegating complementary directions to parallel executors counters exploration contraction (TCSBench 11.1 → 34.2 at 9B)
+- [[parallel-agent-teams-test-time-compute-wang-2026]] — Many small flat agent teams in parallel beat best-of-N agents (+27% at 100 agents) and one big team (8–30%)
+- [[sage-interaction-omni-agentic-delegation-xu-2026]] — Sage-Interaction: full-duplex audio-video interaction model that emits listen/speak/delegate tokens and hands long tasks to a background agent
 
 ## Lineage sources
 

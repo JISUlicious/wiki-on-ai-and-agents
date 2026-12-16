@@ -2,10 +2,11 @@
 title: Scaling Laws
 type: concept
 created: 2026-05-13
-updated: 2026-11-03
+updated: 2026-12-16
 sources:
   - gpt-3-brown-2020.md
   - platonic-representation-hypothesis-jepas-balestriero-2026.md
+  - model-carving-transformer-topology-zheng-2026.md
 status: complete
 importance: high
 ---
@@ -76,6 +77,7 @@ Surfaced via newsletter ingests; see [[index]].
 - [[breaking-the-token-ceiling-byte-model-distillation-marathe-2026]] — Meta: token→byte logit distillation; ~1B byte students overtake token students at high compute (extrapolated)
 - [[platonic-representation-hypothesis-jepas-balestriero-2026]] — a scaling law for **cross-modal alignment** rather than loss: Flickr R@1 against the fraction of good views and samples seen; predicted 85 unseen runs within seed noise, but overestimates good-view runs at 4× its fitted range
 - [[self-play-pretraining-zero-data-cowsik-2026]] — Self-play pretraining: a generator writes programs, a byte learner predicts them; zero-shot power laws on natural data
+- [[model-carving-transformer-topology-zheng-2026]] — Model Carving: learn sublayer gates and extra residual connections jointly with weights in one run, so the Transformer optimizes its own topology
 
 ## Lineage sources
 

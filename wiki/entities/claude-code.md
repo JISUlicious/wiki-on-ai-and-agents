@@ -2,7 +2,7 @@
 title: Claude Code
 type: entity
 created: 2026-05-14
-updated: 2026-11-18
+updated: 2026-12-16
 sources:
   - claude-code.md
   - comparison.md
@@ -14,6 +14,11 @@ sources:
   - neuron-explorer-lyramakesmusic-2026.md
   - terminal-mac-govijr-github.md
   - claude-code-public-surface-study-2026-11-18.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
+  - singularity-bench-agents-build-agents-zhou-2026.md
+  - computewise-gpu-waste-research-agents-pakhomov-2026.md
+  - mini-frontier-lab-zhu-2026.md
 family: agent-product
 parameters: "n/a (powered by Claude)"
 release_date: 2025-02-24
@@ -129,6 +134,11 @@ Anthropic's September 2026 [[anthropic-threat-intelligence-report-september-2026
 - [[claude-dev]] — claude.dev, Anthropic's developer blog; hub of the posts ingested from it
 - [[claude-opus-5-5]] — Claude Opus 5.5 (Sep 2026): cheaper tokens and cache reads, default effort medium
 - [[claude-sonnet-5-5]] — Claude Sonnet 5.5 (2026-09-28): 1M context, same prices as Sonnet 5, stricter thinking semantics
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
+- [[singularity-bench-agents-build-agents-zhou-2026]] — Singularity-Bench: six open-ended agent-building tasks; Opus 5.5 + Claude Code reaches index 1.25 vs. human references; red-team of grader attacks
+- [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise: research agents spend only 52% of held GPU time on needed work; one run in four takes ≥2× the reference schedule
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch
 
 ## Lineage sources
 

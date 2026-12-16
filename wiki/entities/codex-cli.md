@@ -2,10 +2,13 @@
 title: Codex CLI
 type: entity
 created: 2026-11-01
-updated: 2026-11-18
+updated: 2026-12-16
 sources:
   - codex-cli-o3-o4-mini-openai-2025.md
   - codex-cli-codebase-study-2026-11-18.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
 release_date: 2025-04-16
 status: draft
 importance: medium
@@ -29,3 +32,9 @@ From a read-only study of `openai/codex` at `4389a526d5`; details and file paths
 - **Tools**: 22 core tools plus 5–6 multi-agent tools, plus hosted web search and image generation, plus about 15 extension tools, almost all gated by flags. Code mode lets the model run JS in V8 that calls tools. There is an [[mcp]] client and [[tool-search]]. [[subagents]] use the `default`/`explorer`/`worker` roles, with 6 threads and depth 1 by default.
 - **Hooks**: 14 Claude-Code-compatible events (`SessionStart`, `UserPromptSubmit`, `Pre/PostModelRequest`, `PreToolUse`, `PermissionRequest`, `PostToolUse`, `Pre/PostCompact`, `SubagentStart/Stop`, `Stop`, `Interrupt`, `SessionEnd`), with `command` and `mcp_tool` handlers. There are also about 20 compile-time Rust extension traits, and plugins in `.codex-plugin` or `.claude-plugin` format. See [[hooks-in-modern-agents]].
 - **Guardrails**: approval policy `untrusted`/`on-request`/`granular`/`never`, with an optional LLM "Guardian" auto-reviewer. Sandbox modes are `read-only`/`workspace-write`/`danger-full-access`, enforced by Seatbelt on macOS, bubblewrap plus seccomp on Linux, and restricted tokens plus WFP on Windows. A managed network proxy substitutes secrets, and Starlark `execpolicy` holds the command rules. See [[guardrailing]].
+
+## Related 2026 sources
+
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi

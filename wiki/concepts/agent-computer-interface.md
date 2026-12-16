@@ -2,9 +2,12 @@
 title: Agent-Computer Interface (ACI)
 type: concept
 created: 2026-06-19
-updated: 2026-10-06
+updated: 2026-12-16
 sources:
   - swe-agent-yang-2024.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
+  - timetravelcontainer-live-forking-sandbox-guo-2026.md
 status: draft
 importance: medium
 tags:
@@ -22,6 +25,9 @@ The Agent-Computer Interface (ACI) is the abstraction of a purpose-built tool an
 ## Related 2026 sources
 
 - [[seeing-like-an-agent-shihipar-2026]] — Claude Code tool-design lessons: structured tools where the harness parses output, grep over RAG, fewer tools
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
+- [[timetravelcontainer-live-forking-sandbox-guo-2026]] — TimeTravelContainer: gVisor-based rootless runtime that live-forks a running agent sandbox with copy-on-write for tree search and rollback
 
 ## Lineage sources
 

@@ -2,9 +2,11 @@
 title: Gödel Machine
 type: concept
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2026-12-16
 sources:
   - godel-machine-schmidhuber-2003.md
+  - flex-rsi-benchmark-zhang-2026.md
+  - waiting-for-godel-self-improving-editors-surina-2026.md
 status: complete
 importance: high
 tags:
@@ -44,3 +46,5 @@ A **Gödel machine** is a self-referential problem solver that rewrites its own 
 
 - [[godel-machine-schmidhuber-2003]] — Schmidhuber's foundational paper.
 - [[darwin-godel-machine-zhang-2025]] — the 2025 empirical descendant.
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: 24 vision/robotics tasks where agents improve both solution and own harness; self-improvement works in 85% of runs, Opus 5.5 leads (91.6)
+- [[waiting-for-godel-self-improving-editors-surina-2026]] — Editor-advantage test (target fixed, editor swapped): self-modification raises task reward, but evolved editors are not reliably better editors

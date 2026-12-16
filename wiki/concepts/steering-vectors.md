@@ -2,11 +2,12 @@
 title: Steering Vectors
 type: concept
 created: 2026-05-14
-updated: 2026-10-27
+updated: 2026-12-16
 sources:
   - turner-activation-engineering-2023.md
   - contrastive-activation-addition-rimsky-2023.md
   - neuron-explorer-lyramakesmusic-2026.md
+  - language-models-rewrite-own-weights-fan-2026.md
 status: draft
 importance: medium
 ---
@@ -38,3 +39,4 @@ Where the vector comes from varies by method:
 
 > [!note] Substrate
 > Steering vectors are directions in the [[residual-stream]]; adding them works because that stream is a purely **additive** channel under pre-norm architectures. See [[residual-stream]] for why norm placement matters.
+- [[language-models-rewrite-own-weights-fan-2026]] — Self-rewriting: Qwen3.5-27B diagnoses failures and edits its own weight matrices by reasoning, with no gradients or optimizer

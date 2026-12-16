@@ -2,9 +2,10 @@
 title: CodeAct
 type: concept
 created: 2026-06-19
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - codeact-wang-2024.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
 status: draft
 importance: medium
 tags:
@@ -22,3 +23,4 @@ CodeAct is an agent action paradigm that uses executable Python code as the agen
 ## Related 2026 sources
 
 - [[is-bash-all-you-need-enterprise-agents-mak-2026]] — Microsoft: bash alone beats typed tools end-to-end (+5–25 pts, 19–72% fewer tokens); programmatic tool calling mixed
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)

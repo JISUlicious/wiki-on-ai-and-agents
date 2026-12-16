@@ -2,11 +2,12 @@
 title: Function Calling
 type: concept
 created: 2026-05-16
-updated: 2026-10-07
+updated: 2026-12-16
 sources:
   - function-calling-llms-promptingguide.md
   - openai-function-calling-2025.md
   - vllm-tool-calling-2025.md
+  - sage-interaction-omni-agentic-delegation-xu-2026.md
 status: complete
 importance: high
 tags:
@@ -134,6 +135,7 @@ Function calling lives at **L3**: it is the JSON-payload protocol by which the m
 - [[is-bash-all-you-need-enterprise-agents-mak-2026]] — Microsoft: bash alone beats typed tools end-to-end (+5–25 pts, 19–72% fewer tokens); programmatic tool calling mixed
 - [[salesforce-koa-enterprise-agentic-tool-use-salesforce-2026]] — Salesforce Koa: GRPO on environments built from agent configs; small gains, and its SFT checkpoint beats the RL release on 2 of 3
 - [[seeing-like-an-agent-shihipar-2026]] — Claude Code tool-design lessons: structured tools where the harness parses output, grep over RAG, fewer tools
+- [[sage-interaction-omni-agentic-delegation-xu-2026]] — Sage-Interaction: full-duplex audio-video interaction model that emits listen/speak/delegate tokens and hands long tasks to a background agent
 
 ## Lineage sources
 

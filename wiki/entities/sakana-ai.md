@@ -2,10 +2,11 @@
 title: Sakana AI
 type: entity
 created: 2026-05-17
-updated: 2026-10-29
+updated: 2026-12-16
 sources:
   - darwin-godel-machine-zhang-2025.md
   - sakana-fugu-sakana-ai-2026.md
+  - autosim-programmatic-discovery-physical-dynamics-wilson-2026.md
 status: complete
 importance: medium
 tags:
@@ -39,3 +40,4 @@ Fugu and the Darwin [[godel-machine|Gödel Machine]] share the lab's signature b
 - [[self-improvement-via-fast-tree-search-fu-2026]] — SIFT (MIT/Sakana): pairwise judge + Bradley–Terry tree search for DGM-style self-improvement at a tenth of the cost
 - [[agentic-scientist-orchestrating-coding-agents-lange-2026]] — The Agentic Scientist (AI Scientist v3): rubric-gated orchestration of coding agents; co-scientist for [[diffusing-blame-yamada-2026]]
 - [[continuous-memory-machines-regan-2026]] — Continuous Memory Machines, building on Sakana's Continuous Thought Machine
+- [[autosim-programmatic-discovery-physical-dynamics-wilson-2026]] — AutoSim (Sakana): coding agents search for complete executable simulation programs that reproduce physical measurements

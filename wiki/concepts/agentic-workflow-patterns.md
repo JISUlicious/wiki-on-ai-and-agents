@@ -2,11 +2,12 @@
 title: Agentic Workflow Patterns (workflows vs agents)
 type: concept
 created: 2026-10-06
-updated: 2026-11-24
+updated: 2026-12-16
 sources:
   - building-effective-agents-anthropic-2024.md
   - effective-context-engineering-anthropic-2025.md
   - building-effective-ai-agents-guide-anthropic-2025.md
+  - are-they-really-multi-agent-langgraph-mastouri-2026.md
 status: complete
 importance: high
 ---
@@ -73,3 +74,4 @@ Workflows vs agents echoes the classical split between agents whose control is f
 ## Related 2026 sources
 
 - [[building-effective-ai-agents-guide-anthropic-2025]] — 2025 enterprise guide: single vs multi-agent (centralized / decentralized), workflows between agents, Skills before multi-agent
+- [[are-they-really-multi-agent-langgraph-mastouri-2026]] — Empirical study of 443 deployed LangGraph systems: architecture vs. README claims vs. containerisation; separates agents from workflows by who picks the next step

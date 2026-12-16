@@ -2,7 +2,7 @@
 title: SWE-bench Verified
 type: concept
 created: 2026-09-30
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - swe-bench-jimenez-2023.md
   - swe-bench-live-zhang-2025.md
@@ -21,6 +21,8 @@ sources:
   - evomal-self-poisoning-self-evolving-coding-agents-wu-2026.md
   - agentic-harness-engineering-lin-2026.md
   - swe-refactor-bench-hong-2026.md
+  - coding-agents-over-edit-delta-residue-goel-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
 status: draft
 importance: medium
 ---
@@ -77,3 +79,5 @@ Trend claims: [[demystifying-evals-for-ai-agents-anthropic-2026|Anthropic]] says
 ## Related 2026 sources
 
 - [[xyeval-agents-say-yes-to-bad-advice-wu-2026]] — DeepMind: a plausible wrong user hint cuts agent scores up to 46.7%; warning prompts only partly help
+- [[coding-agents-over-edit-delta-residue-goel-2026]] — Delta Residue Attribution: most extra agent-patch lines are tests/docs; ~11% of agent code units are unneeded, and 89% of those change behaviour
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not

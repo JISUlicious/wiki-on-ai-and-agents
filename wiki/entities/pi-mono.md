@@ -2,11 +2,15 @@
 title: pi (pi-mono coding agent)
 type: entity
 created: 2026-05-14
-updated: 2026-11-18
+updated: 2026-12-16
 sources:
   - pi-mono.md
   - comparison.md
   - pi-codebase-study-2026-11-18.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
+  - shellbench-models-or-harness-koc-2026.md
 family: agent-product
 parameters: "n/a (provider-agnostic)"
 release_date: 2025-10-22
@@ -91,3 +95,7 @@ Everything refused is expected to be implemented as a **TypeScript Extension** o
 ## Related 2026 sources
 
 - [[sol-pi-scaling-auto-research-loops-efficient-agent-harness-liu-2026]] — SoL-Pi (NVIDIA): auto-research for token efficiency; −49% tokens at 94% of the Pi harness's score
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi
+- [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models

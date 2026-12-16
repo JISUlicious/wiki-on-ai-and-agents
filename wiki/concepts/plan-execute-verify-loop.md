@@ -2,10 +2,11 @@
 title: Plan-Execute-Verify Loop (PEV)
 type: concept
 created: 2026-09-29
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - code-as-agent-harness-ning-2026.md
   - agentcoder-huang-2023.md
+  - computewise-gpu-waste-research-agents-pakhomov-2026.md
 status: draft
 importance: medium
 ---
@@ -34,3 +35,4 @@ The **Plan-Execute-Verify (PEV) loop** is the control abstraction that the [[cod
 ## Related 2026 sources
 
 - [[gavel-graph-world-models-llm-task-planning-wang-2026]] — GAVEL: a hand-specified scene-graph world model verifies and repairs LLM plans; Qwen3-8B 41.2%→91.8% on BEHAVIOR-1K
+- [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise: research agents spend only 52% of held GPU time on needed work; one run in four takes ≥2× the reference schedule

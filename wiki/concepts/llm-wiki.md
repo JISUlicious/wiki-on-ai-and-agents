@@ -2,10 +2,11 @@
 title: LLM Wiki
 type: concept
 created: 2026-11-01
-updated: 2026-12-03
+updated: 2026-12-16
 sources:
   - llm-wiki-karpathy-2026.md
   - anthropic-knowledge-wiki-quickstart-2026.md
+  - last-mile-of-retrieval-survey-zhao-2026.md
 status: complete
 importance: high
 builds-on:
@@ -52,3 +53,4 @@ The detailed comparison is in [[knowledge-wiki-quickstart-vs-llm-wiki]].
 - [[llm-wiki-karpathy-2026]]
 - [[knowledge-wiki-quickstart-anthropic-2026]]
 - [[knowledge-wiki-quickstart-vs-llm-wiki]]
+- [[last-mile-of-retrieval-survey-zhao-2026]] — Survey ordering retrieval systems by how much of the post-search 'last mile' (reading, link-following, query refinement) the LLM takes over

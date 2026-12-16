@@ -2,7 +2,7 @@
 title: Agent Benchmark
 type: concept
 created: 2026-05-21
-updated: 2026-11-17
+updated: 2026-12-16
 sources:
   - gaia-mialon-2023.md
   - swe-bench-jimenez-2023.md
@@ -12,6 +12,13 @@ sources:
   - measuring-ai-agents-as-teammates-collaborative-intelligence-wu-2026.md
   - lifeval-personalized-agentic-consumer-tasks-yang-2026.md
   - claw-eval-ye-2026.md
+  - seagym-self-evolving-agents-zheng-2026.md
+  - flex-rsi-benchmark-zhang-2026.md
+  - singularity-bench-agents-build-agents-zhou-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
+  - computewise-gpu-waste-research-agents-pakhomov-2026.md
+  - mini-frontier-lab-zhu-2026.md
+  - shellbench-models-or-harness-koc-2026.md
 status: draft
 importance: medium
 ---
@@ -73,8 +80,21 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - [[naturebench-coding-agents-nature-family-papers-wang-2026]] — NatureBench: Nature-family discovery tasks for coding agents
 - [[paper-assistant-tool-jayaram-2026]] — Google Paper Assistant Tool: agentic scientific review/verification at scale
 - [[claw-eval-ye-2026]] — Claw-Eval: 300 tasks, 2,159 rubric items, three evidence channels; output-only judging misses 44% of safety violations
+- [[seagym-self-evolving-agents-zheng-2026]] — SEAGym: RL-style evaluation environment for harness-updating agents; AHE alone improves validation, ID and OOD (40.0 → 57.1 val)
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: 24 vision/robotics tasks where agents improve both solution and own harness; self-improvement works in 85% of runs, Opus 5.5 leads (91.6)
+- [[singularity-bench-agents-build-agents-zhou-2026]] — Singularity-Bench: six open-ended agent-building tasks; Opus 5.5 + Claude Code reaches index 1.25 vs. human references; red-team of grader attacks
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not
+- [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise: research agents spend only 52% of held GPU time on needed work; one run in four takes ≥2× the reference schedule
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch
+- [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models
 
 ## Newer evidence (2026-11-10 sweep)
 
 - Collaborative Intelligence Benchmark: 240 teamwork tasks, scoring each model only on tasks it can solve alone; best 82.2. ([[measuring-ai-agents-as-teammates-collaborative-intelligence-wu-2026]])
 - LifeVal: 169 personalized consumer tasks weighted by a 3,837-person willingness-to-pay survey. ([[lifeval-personalized-agentic-consumer-tasks-yang-2026]])
+
+## Newer evidence (2026-12-16)
+
+- **Automated AI R&D benchmarks.** Mini-Frontier-Lab gives agents 8-GPU nodes for 3–14 h on 29 LLM R&D tasks; the best Frontier rate is 3.4% ([[mini-frontier-lab-zhu-2026]]). CoEvoBench lets a researcher co-evolve weights and harness in 24 h on four GPUs; harness edits add 12–14 points on coding while every trained checkpoint is worse than base on the selection set ([[coevobench-recursive-co-evolution-xiao-2026]]).
+- **Scoring the process, not just the answer.** ComputeWise measures wall-clock time to a correct answer on simulated GPUs: only 52% of held GPU time goes to needed work, and one run in four takes at least twice the reference schedule. ([[computewise-gpu-waste-research-agents-pakhomov-2026]])
+- **Evaluating self-evolving agents.** SEAGym scores harness-updating agents on validation, in-distribution and out-of-distribution splits; only AHE improves all three. ([[seagym-self-evolving-agents-zheng-2026]])

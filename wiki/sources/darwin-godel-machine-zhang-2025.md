@@ -2,7 +2,7 @@
 title: "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents"
 type: source
 created: 2026-05-17
-updated: 2026-05-17
+updated: 2026-12-16
 sources:
   - darwin-godel-machine-zhang-2025.md
 arxiv_id: "2505.22954"
@@ -105,3 +105,8 @@ The DGM is the first paper to make the Gödel-machine vision concretely empirica
 _Original source: `sources/darwin-godel-machine-zhang-2025.md`_
 arXiv: <https://arxiv.org/abs/2505.22954>
 Code: <https://github.com/jennyzzt/dgm>
+
+## Related 2026 sources
+
+- [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] — Poisoned-benchmark attack on DGM (Qwen3.5-397B) worked only after one internal prompt change; DGM's original self-improvement prompt hindered it
+- [[waiting-for-godel-self-improving-editors-surina-2026]] — Editor-advantage test on DGM-style self-modification: task reward rises, but evolved editors are not reliably better at improving

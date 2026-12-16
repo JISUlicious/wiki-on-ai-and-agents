@@ -2,12 +2,13 @@
 title: Training Memory Anatomy
 type: concept
 created: 2026-07-29
-updated: 2026-10-27
+updated: 2026-12-16
 sources:
   - zero-memory-optimization-rajbhandari-2019.md
   - reducing-activation-recomputation-korthikanti-2022.md
   - 8-bit-optimizers-dettmers-2021.md
   - mixed-precision-training-micikevicius-2017.md
+  - pocketrl-rlvr-single-gpu-chung-2026.md
 status: complete
 importance: high
 ---
@@ -107,6 +108,7 @@ The LoRA row is worth dwelling on: parameter-efficient finetuning is powerful le
 Surfaced via newsletter ingests; see [[index]].
 
 - [[soap-muon-and-beyond-khona-2026]] — Muon eliminates the second moment (1 state vs AdamW's 2) while SOAP *adds* 2·in²+2·out² — state-elimination vs state-inflation against the 12-of-16-bytes baseline
+- [[pocketrl-rlvr-single-gpu-chung-2026]] — PocketRL: RLVR on a 7B model on one RTX 5090 via activation-fitted gradient compression and slimmer weight copies
 
 ## Lineage sources
 

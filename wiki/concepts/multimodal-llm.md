@@ -2,10 +2,12 @@
 title: Multimodal LLM
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - gpt-4-openai-2023.md
   - vit-dosovitskiy-2020.md
+  - nemotron-3-5-embed-rerank-babakhin-2026.md
+  - sage-interaction-omni-agentic-delegation-xu-2026.md
 status: draft
 importance: high
 ---
@@ -42,3 +44,5 @@ This is the basic recipe behind LLaVA, MiniGPT-4, BLIP-2, and many open-source v
 ## Related 2026 sources
 
 - [[physics-of-multimodal-pretraining-han-2026]] — knowledge flows language→vision and understanding→generation, but generation→understanding is negligible; an asymmetric L70/U25/G5 mix beats a balanced one on all three axes
+- [[nemotron-3-5-embed-rerank-babakhin-2026]] — Nemotron 3.5 Embed/Rerank (NVIDIA): open 8B/1B multimodal, multilingual embedders and reranker on Ministral 3 with bidirectional attention
+- [[sage-interaction-omni-agentic-delegation-xu-2026]] — Sage-Interaction: full-duplex audio-video interaction model that emits listen/speak/delegate tokens and hands long tasks to a background agent

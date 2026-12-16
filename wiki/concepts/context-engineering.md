@@ -2,11 +2,15 @@
 title: Context Engineering
 type: concept
 created: 2026-10-06
-updated: 2026-11-24
+updated: 2026-12-16
 sources:
   - effective-context-engineering-anthropic-2025.md
   - pre-train-prompt-predict-liu-2021.md
   - lost-in-the-middle-liu-2023.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
+  - last-mile-of-retrieval-survey-zhao-2026.md
+  - model-driven-context-management-devoto-2026.md
 status: complete
 importance: high
 ---
@@ -86,3 +90,7 @@ For how retrieval and tool use merge here, see [[context-and-tools-influence-evi
 ## Related 2026 sources
 
 - [[building-effective-ai-agents-guide-anthropic-2025]] — orchestrator context management: context editing, file-based memory tools, tool responses capped near 25K tokens
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi
+- [[last-mile-of-retrieval-survey-zhao-2026]] — Survey ordering retrieval systems by how much of the post-search 'last mile' (reading, link-following, query refinement) the LLM takes over
+- [[model-driven-context-management-devoto-2026]] — Model-driven compaction via a collapse() API: GPT-6.1 Sol OfficeQA 21% → 56% at 32K; some models show 'context anxiety' and compact too early

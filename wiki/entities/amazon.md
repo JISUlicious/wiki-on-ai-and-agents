@@ -2,10 +2,13 @@
 title: Amazon
 type: entity
 created: 2026-09-29
-updated: 2026-09-29
+updated: 2026-12-16
 sources:
   - sage-skill-library-wang-2025.md
   - gated-sparse-attention-shen-2026.md
+  - lore-orchestrate-own-exploration-wu-2026.md
+  - harness-delta-attribution-ding-2026.md
+  - who-verifies-the-verifier-co-evolving-graders-zhang-2026.md
 status: draft
 importance: low
 tags:
@@ -31,3 +34,6 @@ Technology company whose cloud division, AWS, is the part that appears in this w
 ## References
 
 - [[sage-skill-library-wang-2025]] · [[gated-sparse-attention-shen-2026]]
+- [[lore-orchestrate-own-exploration-wu-2026]] — LOrE: trained orchestrator delegating complementary directions to parallel executors counters exploration contraction (TCSBench 11.1 → 34.2 at 9B)
+- [[harness-delta-attribution-ding-2026]] — Harness-Delta Attribution: overfitting explains 54% and test-time scaling 14% of harness-evolution search-set gains on average
+- [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — Co-evolved inspectable verifiers from typed drawback detectors; a vacuous always-pass verifier trains skills just as well, so task score cannot certify a verifier

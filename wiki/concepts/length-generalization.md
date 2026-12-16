@@ -2,9 +2,10 @@
 title: Length Generalization
 type: concept
 created: 2026-05-21
-updated: 2026-11-19
+updated: 2026-12-16
 sources:
   - looped-transformers-length-generalization-fan-2024.md
+  - harnesses-compositional-generalizers-zhang-2026.md
 status: draft
 importance: medium
 tags:
@@ -26,3 +27,4 @@ Related: [[looped-transformer]], [[recurrent-depth-transformer]], [[rasp-l]]
 ## Related 2026 sources
 
 - [[reasoning-generalization-survey-le-2026]] — RL-trained accuracy collapses at a few times the training depth; recurrent state drift limits depth extrapolation.
+- [[harnesses-compositional-generalizers-zhang-2026]] — Neurosymbolic RLM harnesses keep each LM call locally in-distribution and learn decompositions that transfer across length and domain

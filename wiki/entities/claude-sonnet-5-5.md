@@ -2,10 +2,12 @@
 title: Claude Sonnet 5.5
 type: entity
 created: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-16
 sources:
   - building-with-claude-sonnet-5-5-osmani-2026.md
   - anthropic-knowledge-wiki-quickstart-2026.md
+  - shelf-life-of-llm-findings-queen-2026.md
+  - computewise-gpu-waste-research-agents-pakhomov-2026.md
 family: claude
 predecessor: [[claude]]
 successors: []
@@ -65,3 +67,5 @@ Successor to Claude Sonnet 5 (no page yet), with the same tokenizer and prices. 
 
 - [[knowledge-wiki-quickstart-anthropic-2026]] — Sonnet 5.5 is the lead agent that writes the build workflow and the raw-documents baseline (92.8); a Haiku 5.5 analyst reading the wiki scores 91.9 at about 1/15 the cost per answer
 - [[frontier-design-benchmark-contra-labs-2026]] — #6 on the Frontier Design Benchmark (Elo 1667, 69% win rate)
+- [[shelf-life-of-llm-findings-queen-2026]] — Re-test of 50 published LLM findings on 20 models: 44% expired, 34% weakened, 16% persist, 6% strengthened
+- [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise: research agents spend only 52% of held GPU time on needed work; one run in four takes ≥2× the reference schedule

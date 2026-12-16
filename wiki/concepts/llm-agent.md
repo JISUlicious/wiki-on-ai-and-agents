@@ -2,9 +2,13 @@
 title: LLM Agent
 type: concept
 created: 2026-05-13
-updated: 2026-10-07
+updated: 2026-12-16
 sources:
   - react-yao-2022.md
+  - autosim-programmatic-discovery-physical-dynamics-wilson-2026.md
+  - are-they-really-multi-agent-langgraph-mastouri-2026.md
+  - timetravelcontainer-live-forking-sandbox-guo-2026.md
+  - formalgen-agentic-formalization-physical-mechanisms-marom-2026.md
 status: complete
 importance: high
 ---
@@ -82,6 +86,10 @@ Surfaced via newsletter ingests; see [[index]].
 - [[how-ai-agents-reshape-knowledge-work-yang-2026]] — economics of agents vs assistants (Perplexity data)
 - [[hitchhikers-guide-to-agentic-ai-roitman-2026]] — survey/guide: foundations → systems of agentic AI
 - [[proactive-thought-partners-writing-zhang-2026]] — what an agent that speaks up unasked should look like, from a one-week study with 16 writers: 58% of 1,100 suggestions were ignored, and participants valued support that arrives unasked, small tags that fade away, and questions over instructions
+- [[autosim-programmatic-discovery-physical-dynamics-wilson-2026]] — AutoSim (Sakana): coding agents search for complete executable simulation programs that reproduce physical measurements
+- [[are-they-really-multi-agent-langgraph-mastouri-2026]] — Empirical study of 443 deployed LangGraph systems: architecture vs. README claims vs. containerisation; separates agents from workflows by who picks the next step
+- [[timetravelcontainer-live-forking-sandbox-guo-2026]] — TimeTravelContainer: gVisor-based rootless runtime that live-forks a running agent sandbox with copy-on-write for tree search and rollback
+- [[formalgen-agentic-formalization-physical-mechanisms-marom-2026]] — FormalGen (MIT): multi-agent pipeline formalizes physical mechanisms as category-theoretic models checked in Lean for materials design
 
 ## Lineage sources
 

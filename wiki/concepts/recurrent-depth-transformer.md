@@ -2,10 +2,11 @@
 title: Recurrent-Depth Transformer
 type: concept
 created: 2026-05-20
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - loop-think-generalize-2026.md
   - parcae-scaling-laws-looped-2026.md
+  - learning-from-recurrence-looped-lm-chen-2026.md
 status: complete
 importance: high
 tags:
@@ -42,3 +43,4 @@ RDT is the modern terminology for what [[looped-transformer]] research called "l
 
 - [[thinking-with-looped-flows-suleymanzade-2026]] — Looped flows: train looped reasoners with flow-matching losses; ARC-AGI-1 58.8 pass@2 at 5–7M parameters
 - [[recurrent-looped-transformer-zhang-2026]] — Recurrent Looped Transformer: decoder state carried across all tokens; a design report with no experiments (alphaXiv-only)
+- [[learning-from-recurrence-looped-lm-chen-2026]] — Looped OLMo-2-1B retrofit: extra recurrence mostly reshuffles already-top tokens; depth-induced preferences can be distilled back

@@ -2,11 +2,12 @@
 title: Latent Reasoning
 type: concept
 created: 2026-05-20
-updated: 2026-10-29
+updated: 2026-12-16
 sources:
   - latent-thoughts-looped-transformers-saunshi-2025.md
   - cot-or-loop-xu-2025.md
   - loop-think-generalize-2026.md
+  - learning-from-recurrence-looped-lm-chen-2026.md
 status: complete
 importance: high
 tags:
@@ -53,3 +54,4 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - [[thinking-with-looped-flows-suleymanzade-2026]] — Looped flows: train looped reasoners with flow-matching losses; ARC-AGI-1 58.8 pass@2 at 5–7M parameters
 - [[recurrent-looped-transformer-zhang-2026]] — Recurrent Looped Transformer: decoder state carried across all tokens; a design report with no experiments (alphaXiv-only)
 - [[hybrid-reasoning-agents-zou-2026]] — HybridAgent: latent ↔ text switching in one generation so latent reasoners can call tools; 35.5–54.7% fewer tokens
+- [[learning-from-recurrence-looped-lm-chen-2026]] — Looped OLMo-2-1B retrofit: extra recurrence mostly reshuffles already-top tokens; depth-induced preferences can be distilled back

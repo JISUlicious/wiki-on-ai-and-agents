@@ -2,12 +2,15 @@
 title: PostTrainBench
 type: concept
 created: 2026-11-10
-updated: 2026-11-17
+updated: 2026-12-16
 sources:
   - posttrainbench-rank-2026.md
   - what-is-missing-from-ai-post-training-ai-lim-2026.md
   - training-llm-agents-to-automate-post-training-rsi-dojo-gao-2026.md
   - ai4ai-bench-algorithmic-design-chi-2026.md
+  - singularity-bench-agents-build-agents-zhou-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
+  - mini-frontier-lab-zhu-2026.md
 status: draft
 importance: medium
 ---
@@ -32,3 +35,6 @@ A benchmark for "AI post-training AI": an agent such as [[claude-code]] is given
 ## Related
 
 [[recursive-self-improvement]] · [[agent-benchmark]] · [[benchmark]]
+- [[singularity-bench-agents-build-agents-zhou-2026]] — Singularity-Bench: six open-ended agent-building tasks; Opus 5.5 + Claude Code reaches index 1.25 vs. human references; red-team of grader attacks
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch

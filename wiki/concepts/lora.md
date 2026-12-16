@@ -2,10 +2,12 @@
 title: LoRA (Low-Rank Adaptation)
 type: concept
 created: 2026-06-19
-updated: 2026-11-19
+updated: 2026-12-16
 sources:
   - understanding-lora-as-knowledge-memory-back-2026.md
   - the-surprising-effectiveness-of-deleting-weights-lu-2026.md
+  - pocketrl-rlvr-single-gpu-chung-2026.md
+  - harness-evolution-hits-a-ceiling-tian-2026.md
 status: draft
 importance: medium
 tags:
@@ -36,3 +38,5 @@ LoRA (Low-Rank Adaptation) is a parameter-efficient fine-tuning method that free
 ## Related 2026 sources
 
 - [[pac-bayes-guarantees-llm-judges-lamb-2026]] — standard LoRA adaptors give vacuous generalisation certificates; LoRA-GT, a TinyLoRA variant with one global quantisation scale, gives the tightest.
+- [[pocketrl-rlvr-single-gpu-chung-2026]] — PocketRL: RLVR on a 7B model on one RTX 5090 via activation-fitted gradient compression and slimmer weight copies
+- [[harness-evolution-hits-a-ceiling-tian-2026]] — Harness evolution plateaus on content failures (F4) that the proposer cannot see; failure analysis decides when weight training should begin

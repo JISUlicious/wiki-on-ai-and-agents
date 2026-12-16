@@ -2,10 +2,11 @@
 title: Weight-Space Programming
 type: concept
 created: 2026-11-03
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - weight-space-programming-takehi-2026.md
   - gpt-6-astra-edits-qwen-weights-runtimewire-2026.md
+  - language-models-rewrite-own-weights-fan-2026.md
 status: draft
 importance: medium
 builds-on:
@@ -65,3 +66,4 @@ The Qwen edit itself is close to directional ablation. What is new is who found 
 
 - **Follow-up (Nov 2026):** [[weight-space-programming-doesnt-need-transformers-ok-2026]] — given the choice, Claude Opus 5.5, GPT-6.1 Sol and GPT-6 Astra all write sparse fact tables rather than Transformers (ARC up to 54.4% from 10 labeled examples); it also writes weights into SSMs and RNNs.
 - [[interpretable-weight-space-programming-mehta-2026]] — same idea from a second group (Microsoft Research); adds interpretability audits, a 200-word rebuild test, and brain-encoding models
+- [[language-models-rewrite-own-weights-fan-2026]] — Self-rewriting: Qwen3.5-27B diagnoses failures and edits its own weight matrices by reasoning, with no gradients or optimizer

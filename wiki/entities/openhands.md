@@ -2,10 +2,11 @@
 title: OpenHands
 type: entity
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-16
 sources:
   - openhands-codebase-study-2026-11-18.md
   - openhands-wang-2024.md
+  - timetravelcontainer-live-forking-sandbox-guo-2026.md
 status: complete
 importance: medium
 tags:
@@ -54,3 +55,4 @@ From [[openhands-codebase-study-2026]] (repo commits `37957771ba` and `f1eedd791
 
 - [[openhands-codebase-study-2026]]
 - [[openhands-wang-2024]]
+- [[timetravelcontainer-live-forking-sandbox-guo-2026]] — TimeTravelContainer: gVisor-based rootless runtime that live-forks a running agent sandbox with copy-on-write for tree search and rollback

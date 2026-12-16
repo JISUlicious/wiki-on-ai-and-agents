@@ -2,11 +2,16 @@
 title: MLE-Bench
 type: concept
 created: 2026-08-17
-updated: 2026-11-17
+updated: 2026-12-16
 sources:
   - frontis-ma1-ai4ai-recursive-self-improvement-yang-2026.md
   - rehearse-confidence-cliff-autoresearch-ji-2026.md
   - reprobridge-wang-2026.md
+  - flex-rsi-benchmark-zhang-2026.md
+  - singularity-bench-agents-build-agents-zhou-2026.md
+  - demystifying-autoresearch-harness-mlevolver-tam-2026.md
+  - computewise-gpu-waste-research-agents-pakhomov-2026.md
+  - mini-frontier-lab-zhu-2026.md
 status: draft
 importance: medium
 ---
@@ -41,3 +46,8 @@ Two properties make it the standard testbed for [[self-improving-agent|self-impr
 ## Related 2026 sources
 
 - [[reprobridge-wang-2026]] — ReproBridge-Bench: paper reproduction by coding agents with five human reference runs per task; the cross-model spread narrows from 21.6 to 3.9 pp with refined artifacts
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: 24 vision/robotics tasks where agents improve both solution and own harness; self-improvement works in 85% of runs, Opus 5.5 leads (91.6)
+- [[singularity-bench-agents-build-agents-zhou-2026]] — Singularity-Bench: six open-ended agent-building tasks; Opus 5.5 + Claude Code reaches index 1.25 vs. human references; red-team of grader attacks
+- [[demystifying-autoresearch-harness-mlevolver-tam-2026]] — Autoresearch harness ablation: per-attempt context folding beats recency truncation; skill-library deletion adds most (+4.1%)
+- [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise: research agents spend only 52% of held GPU time on needed work; one run in four takes ≥2× the reference schedule
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch

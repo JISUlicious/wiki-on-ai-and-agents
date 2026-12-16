@@ -2,11 +2,13 @@
 title: Model Context Protocol (MCP)
 type: concept
 created: 2026-05-16
-updated: 2026-11-04
+updated: 2026-12-16
 sources:
   - model-context-protocol-anthropic-2024.md
   - neuron-explorer-lyramakesmusic-2026.md
   - terminal-mac-govijr-github.md
+  - reapo-react-agents-prompt-optimization-dumitrescu-2026.md
+  - are-they-really-multi-agent-langgraph-mastouri-2026.md
 status: complete
 importance: high
 tags:
@@ -111,6 +113,8 @@ Surfaced via newsletter ingests; see [[index]].
 - [[lessons-from-building-claude-code-prompt-caching-is-everything-shihipar-2026]] — How Claude Code is built around prefix caching: static-first layout, no mid-session swaps, cache-safe compaction
 - [[terminal-mac-govijr-github]] — [[terminal-mac]]: a computer-use MCP server (screenshot, click, drag, scroll, type, key, status) whose actions run inside a separate macOS VM
 - [[neuron-explorer-lyramakesmusic-2026]] — an interpretability UI exposed as an MCP server to the Claude CLI (read neurons, steer/ablate the live model, drive the map)
+- [[reapo-react-agents-prompt-optimization-dumitrescu-2026]] — ReAPO: a single ReAct agent over an MCP toolset, refining one greedy prompt lineage, as a prompt optimizer vs. GEPA / MIPROv2
+- [[are-they-really-multi-agent-langgraph-mastouri-2026]] — Empirical study of 443 deployed LangGraph systems: architecture vs. README claims vs. containerisation; separates agents from workflows by who picks the next step
 
 ## Lineage sources
 

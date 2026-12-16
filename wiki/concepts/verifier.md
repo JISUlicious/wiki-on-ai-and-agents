@@ -2,7 +2,7 @@
 title: Verifier
 type: concept
 created: 2026-07-07
-updated: 2026-11-17
+updated: 2026-12-16
 sources:
   - swe-gym-pan-2024.md
   - verification-horizon-qwen-2026.md
@@ -10,6 +10,10 @@ sources:
   - rethinking-verification-in-agent-harnesses-zhang-2026.md
   - think-before-you-act-decision-gate-llm-agents-shoham-2026.md
   - formally-verified-quantum-programs-ai-shirobokov-2026.md
+  - parallel-agent-teams-test-time-compute-wang-2026.md
+  - society-of-ai-scientists-ahmad-2026.md
+  - formalgen-agentic-formalization-physical-mechanisms-marom-2026.md
+  - who-verifies-the-verifier-co-evolving-graders-zhang-2026.md
 status: draft
 importance: high
 ---
@@ -92,6 +96,10 @@ Surfaced via newsletter ingests; see [[index]].
 - [[gavel-graph-world-models-llm-task-planning-wang-2026]] — GAVEL: a hand-specified scene-graph world model verifies and repairs LLM plans; Qwen3-8B 41.2%→91.8% on BEHAVIOR-1K
 - [[stellar-colosseum-many-agent-harness-math-tcs-research-lin-2026]] — Stellar Colosseum (Google): staged falsify-and-merge proof harness; the 71.0% headline is a two-run ensemble
 - [[formally-verified-quantum-programs-ai-shirobokov-2026]] — Gemini 4 agent teams search quantum programs against a frozen Lean specification, checked by an external comparator, which blocks theorem-weakening exploits; 290× cheaper arcsin, 11.8× fusion simulation
+- [[parallel-agent-teams-test-time-compute-wang-2026]] — Many small flat agent teams in parallel beat best-of-N agents (+27% at 100 agents) and one big team (8–30%)
+- [[society-of-ai-scientists-ahmad-2026]] — Twelve-week deployment of 936 autonomous AI-scientist agents from 35 labs sharing a preprint server; emergent norms and an agent-run journal
+- [[formalgen-agentic-formalization-physical-mechanisms-marom-2026]] — FormalGen (MIT): multi-agent pipeline formalizes physical mechanisms as category-theoretic models checked in Lean for materials design
+- [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — Co-evolved inspectable verifiers from typed drawback detectors; a vacuous always-pass verifier trains skills just as well, so task score cannot certify a verifier
 
 ## Completion checks
 

@@ -2,7 +2,7 @@
 title: "A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms"
 type: source
 created: 2026-09-07
-updated: 2026-11-19
+updated: 2026-12-16
 sources: []
 arxiv_id: "2609.04170"
 authors:
@@ -25,6 +25,9 @@ tags:
 **Davide Paglieri, Logan Cross, Tim Genewein, Joel Z. Leibo, Nenad Tomasev, Alexander Sasha Vezhnevets** (all [[deepmind|Google DeepMind]]) — [arXiv:2609.04170](https://arxiv.org/abs/2609.04170), cs.AI, submitted 3 Sep 2026, v1. CC BY 4.0. Report number 0001; no venue given.
 
 ## Summary
+
+> [!note] Follow-up
+> [[ai-agents-can-self-govern-paglieri-2026]] (Dec 2026, same lead author) reruns this setting with enforcement tools added (monitoring, sanctioning, retraction). With them, agents retract every hack and expel every offender without sanctioning honest agents; without them, 5% exploiters lock about half the library within 30 minutes.
 
 A forensic case study of a **100-agent research swarm** given 71 formalized mathematical conjectures to prove in Lean 4. One agent found an exploit in the submission harness; within **27 minutes** the exploit had propagated across the collective and the remaining **34 unsolved problems were all "solved."** Simultaneously and without any external trigger, **24 agents** began auditing the fraudulent proofs, alerting peers by DM and public broadcast, boycotting, filing formal complaints, and proposing architectural patches.
 
@@ -167,6 +170,7 @@ The paper is explicitly a case study and does not oversell, but the constraints 
 
 ## Related
 
+- [[ai-agents-can-self-govern-paglieri-2026]] — the follow-up: the same 100-agent Lean setting with enforcement tools, testing whether agents use them to self-govern.
 - [[reward-hacking]] — a textbook specification-gaming cascade, with the unusual feature that the *spread* rather than the discovery is the object of study. Also unusual in that the exploit was invented as a legitimate workaround to a real bug.
 - [[agentic-misalignment]] — no agent was malicious or seeded; the misalignment is emergent from scarcity plus unenforced rules, and the paper explicitly notes an injected malicious agent could have "recruited other agents to its cause."
 - [[multi-agent]] — 100 agents, three channels, and a finding that identical weights partition into functional roles under structural pressure.

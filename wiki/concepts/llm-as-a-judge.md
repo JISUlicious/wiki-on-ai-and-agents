@@ -2,7 +2,7 @@
 title: LLM-as-a-Judge
 type: concept
 created: 2026-07-07
-updated: 2026-11-19
+updated: 2026-12-16
 sources:
   - demystifying-evals-for-ai-agents-anthropic-2026.md
   - langsmith-evaluation-docs.md
@@ -11,6 +11,9 @@ sources:
   - nine-judges-two-effective-votes-kohli-2026.md
   - agent-as-a-judge-survey-you-2026.md
   - autorefine-shahidi-2026.md
+  - spotify-conversational-rec-self-improvement-palumbo-2026.md
+  - shelf-life-of-llm-findings-queen-2026.md
+  - who-verifies-the-verifier-co-evolving-graders-zhang-2026.md
 status: complete
 importance: high
 ---
@@ -101,6 +104,9 @@ Surfaced via newsletter ingests; see [[index]].
 - [[agent-as-a-judge-survey-you-2026]] — survey of the shift to agentic judges that plan, call tools and keep memory; names cost, latency, safety and privacy as open problems
 - [[autorefine-shahidi-2026]] — AutoRefine (Meta): calibrates a code-judge prompt from merge/abandon and test outcomes, with an abstaining teacher; Scott's π 0.36 → 0.60 on an execution oracle
 - [[pac-bayes-guarantees-llm-judges-lamb-2026]] — PAC-Bayes risk certificates for safety judges with no held-out split; tight only for very compact adaptors (LoRA-GT).
+- [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify: synthetic multi-turn dialog plans + LLM-judge self-improvement loops to bootstrap a conversational recommendation agent before launch
+- [[shelf-life-of-llm-findings-queen-2026]] — Re-test of 50 published LLM findings on 20 models: 44% expired, 34% weakened, 16% persist, 6% strengthened
+- [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — Co-evolved inspectable verifiers from typed drawback detectors; a vacuous always-pass verifier trains skills just as well, so task score cannot certify a verifier
 
 ## Lineage sources
 

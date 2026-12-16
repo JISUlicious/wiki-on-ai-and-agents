@@ -2,9 +2,10 @@
 title: RL Memory Policy
 type: concept
 created: 2026-05-16
-updated: 2026-05-16
+updated: 2026-12-16
 sources:
   - memory-r1-yan-2025.md
+  - memrsi-self-improving-memory-agents-liu-2026.md
 status: draft
 importance: medium
 tags:
@@ -24,3 +25,4 @@ An RL memory policy treats memory lifecycle operations — `ADD`, `UPDATE`, `DEL
 ## References
 
 - [[memory-r1-yan-2025]] — Memory-R1: Reinforcement Learning for Memory Management in LLM Agents (Yan 2025).
+- [[memrsi-self-improving-memory-agents-liu-2026]] — MemRSI: RL-trained memory manager that revises its own harness (schema, reward, optimization); +8.6 points over the strongest baseline

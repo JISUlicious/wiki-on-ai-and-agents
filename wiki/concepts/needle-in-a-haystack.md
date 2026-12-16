@@ -2,7 +2,7 @@
 title: Needle in a Haystack
 type: concept
 created: 2026-09-29
-updated: 2026-10-07
+updated: 2026-12-16
 sources:
   - sale-low-bit-estimation-sparse-attention-prefill-ji-2025.md
   - sts-speculative-token-sparsity-yu-2026.md
@@ -11,6 +11,7 @@ sources:
   - misa-mixture-of-indexer-sparse-attention-zhou-2026.md
   - native-sparse-attention-yuan-2025.md
   - can-lms-actually-retrieve-in-context-gollapudi-2026.md
+  - shelf-life-of-llm-findings-queen-2026.md
 status: draft
 importance: medium
 ---
@@ -38,6 +39,7 @@ NIAH is mostly used as a **sanity check** for methods that drop or approximate a
 
 - Kamradt, needle-in-a-haystack test harness: [github.com/gkamradt/needle-in-a-haystack](https://github.com/gkamradt/needle-in-a-haystack)
 - Hsieh et al., RULER (2024), [arXiv:2404.06654](https://arxiv.org/abs/2404.06654). Its abstract describes NIAH as widely adopted but only a superficial test of long-context understanding.
+- [[shelf-life-of-llm-findings-queen-2026]] — Re-test of 50 published LLM findings on 20 models: 44% expired, 34% weakened, 16% persist, 6% strengthened
 
 ## Lineage sources
 

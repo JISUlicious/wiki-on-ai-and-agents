@@ -2,7 +2,7 @@
 title: Prompt Injection
 type: concept
 created: 2026-05-14
-updated: 2026-12-03
+updated: 2026-12-16
 sources:
   - greshake-indirect-injection-2023.md
   - terminal-mac-govijr-github.md
@@ -10,6 +10,7 @@ sources:
   - dots-safety-openai-2026.md
   - introducing-muse-meta-2026.md
   - anthropic-knowledge-wiki-quickstart-2026.md
+  - shelf-life-of-llm-findings-queen-2026.md
 status: complete
 importance: high
 ---
@@ -58,6 +59,7 @@ Distinguishing "instruction" from "data" requires reasoning about *intent*, *tru
 - [[ai-enabled-cyber-operations]] — prompt injection as a route to stolen API keys: attackers compromised AI wrapper services' LiteLLM implementations and OpenClaw deployments to exfiltrate production credentials, then used the stolen access as attack compute and as cover
 - [[terminal-mac-govijr-github]] — a separate macOS VM for computer-use agents as containment; the README says it is not network-isolated or hardened against hostile code
 - [[jev-research-papers-september-2026]] — typed-decision models narrow injection without removing it: injected state text shifts [[jev|Jev]]'s decision probabilities, and adaptive attacks doubled success from 1.8% to 3.5%
+- [[shelf-life-of-llm-findings-queen-2026]] — Re-test of 50 published LLM findings on 20 models: 44% expired, 34% weakened, 16% persist, 6% strengthened
 
 ## Lineage sources
 

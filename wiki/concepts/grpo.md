@@ -2,12 +2,16 @@
 title: GRPO (Group Relative Policy Optimization)
 type: concept
 created: 2026-05-16
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - deepseekmath-shao-2024.pdf
   - memory-r1-yan-2025.md
   - why-is-ai-generated-language-so-hard-to-understand-clark-2026.md
   - the-surprising-effectiveness-of-deleting-weights-lu-2026.md
+  - seagym-self-evolving-agents-zheng-2026.md
+  - pocketrl-rlvr-single-gpu-chung-2026.md
+  - difficulty-aware-rl-hybrid-intelligence-zhang-2026.md
+  - llms-memorize-own-hallucinations-atmakuru-2026.md
 status: draft
 importance: medium
 ---
@@ -49,6 +53,10 @@ The original paper gives two reasons for dropping the critic. A value model is u
 
 - [[score-centering-stabilizes-off-policy-rl-marek-2026]] — Sampler–trainer mismatch compounds into drift; subtracting the expected score cancels it where truncated IS fails
 - [[salesforce-koa-enterprise-agentic-tool-use-salesforce-2026]] — Salesforce Koa: GRPO on environments built from agent configs; small gains, and its SFT checkpoint beats the RL release on 2 of 3
+- [[seagym-self-evolving-agents-zheng-2026]] — SEAGym: RL-style evaluation environment for harness-updating agents; AHE alone improves validation, ID and OOD (40.0 → 57.1 val)
+- [[pocketrl-rlvr-single-gpu-chung-2026]] — PocketRL: RLVR on a 7B model on one RTX 5090 via activation-fitted gradient compression and slimmer weight copies
+- [[difficulty-aware-rl-hybrid-intelligence-zhang-2026]] — Difficulty-aware GRPO for a local Qwen3-4B orchestrator: expert help is rewarded on problems the local model can't solve
+- [[llms-memorize-own-hallucinations-atmakuru-2026]] — Outcome-reward RL memorizes false facts in correct rollouts' reasoning: +4.83 recall points vs. +0.17 for held-out hallucinations
 
 ## Lineage sources
 

@@ -2,9 +2,11 @@
 title: Programmatic Tool Calling
 type: concept
 created: 2026-08-17
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - the-bitter-lesson-of-tool-calling-patel-2026.md
+  - last-mile-of-retrieval-survey-zhao-2026.md
+  - harnesses-compositional-generalizers-zhang-2026.md
 status: complete
 importance: high
 ---
@@ -55,3 +57,5 @@ The sharpest structural result is a scaling wall: Claude Sonnet 5's JSON enumera
 
 - [[is-bash-all-you-need-enterprise-agents-mak-2026]] — Microsoft: bash alone beats typed tools end-to-end (+5–25 pts, 19–72% fewer tokens); programmatic tool calling mixed
 - [[seeing-like-an-agent-shihipar-2026]] — Claude Code tool-design lessons: structured tools where the harness parses output, grep over RAG, fewer tools
+- [[last-mile-of-retrieval-survey-zhao-2026]] — Survey ordering retrieval systems by how much of the post-search 'last mile' (reading, link-following, query refinement) the LLM takes over
+- [[harnesses-compositional-generalizers-zhang-2026]] — Neurosymbolic RLM harnesses keep each LM call locally in-distribution and learn decompositions that transfer across length and domain

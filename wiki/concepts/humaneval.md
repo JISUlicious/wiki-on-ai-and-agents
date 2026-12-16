@@ -2,9 +2,10 @@
 title: HumanEval
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - gpt-4-openai-2023.md
+  - who-verifies-the-verifier-co-evolving-graders-zhang-2026.md
 status: draft
 importance: medium
 ---
@@ -18,3 +19,4 @@ HumanEval was introduced alongside Codex (the code-specialized GPT-3 that powere
 ## References
 
 - [[gpt-4-openai-2023]]
+- [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — Co-evolved inspectable verifiers from typed drawback detectors; a vacuous always-pass verifier trains skills just as well, so task score cannot certify a verifier

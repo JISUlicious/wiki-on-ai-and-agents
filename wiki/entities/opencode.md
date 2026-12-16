@@ -2,11 +2,12 @@
 title: opencode
 type: entity
 created: 2026-05-14
-updated: 2026-11-18
+updated: 2026-12-16
 sources:
   - opencode.md
   - comparison.md
   - opencode-codebase-study-2026-11-18.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
 family: agent-product
 parameters: "n/a (provider-agnostic)"
 release_date: 2024-09-01
@@ -70,6 +71,7 @@ As of commit `79bd2c6f11` (2026-11-18, version 2.3.0, "OpenCode V2"), from [[ope
 ## Related 2026 sources
 
 - [[illicit-distillation]] — named in Anthropic's 2026 report: DeepSeek allegedly tagged OpenCode users by request strings and relayed them to Claude Opus, and Xiaomi replayed OpenCode sessions through Claude for training data
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
 
 ## Lineage sources
 

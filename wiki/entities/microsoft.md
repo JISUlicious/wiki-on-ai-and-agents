@@ -2,9 +2,11 @@
 title: Microsoft
 type: entity
 created: 2026-05-21
-updated: 2026-10-10
+updated: 2026-12-16
 sources:
   - skillopt-yang-2026.md
+  - coding-agents-over-edit-delta-residue-goel-2026.md
+  - learning-from-recurrence-looped-lm-chen-2026.md
 status: draft
 importance: medium
 tags:
@@ -25,6 +27,8 @@ Related: [[microsoft-research]], [[swe-bench-live]], [[magma]], [[openai]]
 - [[swe-bench-live-zhang-2025]]
 - [[magma-yang-2025]]
 - [[skillopt-yang-2026]]
+- [[coding-agents-over-edit-delta-residue-goel-2026]] — Delta Residue Attribution: most extra agent-patch lines are tests/docs; ~11% of agent code units are unneeded, and 89% of those change behaviour
+- [[learning-from-recurrence-looped-lm-chen-2026]] — Looped OLMo-2-1B retrofit: extra recurrence mostly reshuffles already-top tokens; depth-induced preferences can be distilled back
 
 ## Lineage sources
 

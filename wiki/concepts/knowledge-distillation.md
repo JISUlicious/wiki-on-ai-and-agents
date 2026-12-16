@@ -2,9 +2,10 @@
 title: Knowledge Distillation
 type: concept
 created: 2026-06-19
-updated: 2026-10-10
+updated: 2026-12-16
 sources:
   - deepseek-r1-2025.md
+  - nemotron-3-5-embed-rerank-babakhin-2026.md
 status: draft
 importance: medium
 tags:
@@ -33,6 +34,7 @@ Surfaced via newsletter ingests; see [[index]].
 - [[co-evolving-harnesses-and-models-on-policy-correction-yu-2026]] — a measured failure of trajectory distillation: the student copies a planning strategy it cannot execute
 - [[harness-zero-harness-distillation-agent-as-harness-ye-2026]] — Harness-Zero: distill an optimized harness into weights; a 9B model goes 23.3→44.3 without the harness
 - [[breaking-the-token-ceiling-byte-model-distillation-marathe-2026]] — Meta: token→byte logit distillation; ~1B byte students overtake token students at high compute (extrapolated)
+- [[nemotron-3-5-embed-rerank-babakhin-2026]] — Nemotron 3.5 Embed/Rerank (NVIDIA): open 8B/1B multimodal, multilingual embedders and reranker on Ministral 3 with bidirectional attention
 
 ## Lineage sources
 

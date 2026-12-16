@@ -2,9 +2,11 @@
 title: Code Generation
 type: concept
 created: 2026-06-19
-updated: 2026-06-19
+updated: 2026-12-16
 sources:
   - agentcoder-huang-2023.md
+  - coding-agents-over-edit-delta-residue-goel-2026.md
+  - autosim-programmatic-discovery-physical-dynamics-wilson-2026.md
 status: draft
 importance: high
 tags:
@@ -18,3 +20,5 @@ Code generation is the task of producing source code from natural-language speci
 ## References
 
 - [[agentcoder-huang-2023]]
+- [[coding-agents-over-edit-delta-residue-goel-2026]] — Delta Residue Attribution: most extra agent-patch lines are tests/docs; ~11% of agent code units are unneeded, and 89% of those change behaviour
+- [[autosim-programmatic-discovery-physical-dynamics-wilson-2026]] — AutoSim (Sakana): coding agents search for complete executable simulation programs that reproduce physical measurements

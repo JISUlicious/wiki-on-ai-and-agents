@@ -2,9 +2,10 @@
 title: TypeSafe AI
 type: entity
 created: 2026-09-21
-updated: 2026-10-11
+updated: 2026-12-16
 sources:
   - introducing-system-one-models-and-jev-typesafe-2026.md
+  - small-heads-strong-decisions-typed-decision-models-rastogi-2026.md
 status: draft
 importance: medium
 tags:
@@ -38,6 +39,7 @@ Signups paused on 2026-09-22; no new model or paper; a second product, **Jev Rou
 ## Related 2026 sources
 
 - [[jev-as-a-judge-accept-when-confident-li-2026]] — CMU pre-registered study of Jev as a cheap judge: well calibrated when a reference or pair anchors the verdict, near chance without one
+- [[small-heads-strong-decisions-typed-decision-models-rastogi-2026]] — Controlled comparison of five typed-decision readout heads on one backbone: spend effort on the backbone, keep the head minimal
 
 ## Lineage sources
 

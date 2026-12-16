@@ -2,9 +2,10 @@
 title: Indirect Prompt Injection
 type: concept
 created: 2026-05-14
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - greshake-indirect-injection-2023.md
+  - trusting-trust-revisited-poisoned-benchmarks-roesner-2026.md
 builds-on: "[[prompt-injection]]"
 status: complete
 importance: high
@@ -63,3 +64,4 @@ As of the 2024 OWASP LLM Top 10, prompt injection (direct + indirect) is the top
 ## Related 2026 sources
 
 - [[safe-personal-rsi-personal-agent-updates-pei-2026]] — 29-case email/calendar/health/marketplace injection suite used to vet an agent's self-updates
+- [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] — Poisoned self-evaluation benchmarks contaminate self-modifying coding agents (Hyperagents, SICA, DGM); contamination often persists through clean evolution

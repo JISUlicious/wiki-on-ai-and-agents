@@ -2,7 +2,7 @@
 title: "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning"
 type: source
 created: 2026-10-08
-updated: 2026-11-03
+updated: 2026-12-16
 sources:
   - gepa-agrawal-2025.md
 arxiv_id: "2507.19457"
@@ -129,3 +129,7 @@ On AIME-2025, GEPA reaches 59.33 against MIPROv2's 51.33 and a baseline of 49.33
 ## Concepts & entities
 
 [[gepa]] · [[prompt-optimization]] · [[dspy]] · [[grpo]] · [[reflexion]] · [[agentic-context-engineering]] · [[skill-optimization]] · [[self-improving-agent]] · [[aime]] · [[google-adk]] · [[uc-berkeley]] · [[stanford-university]]
+
+## Related 2026 sources
+
+- [[winners-curse-self-improvement-loops-hu-2026]] — Winner's-curse analysis of keep-if-better acceptance (the GEPA/DSPy-style step): small selection sets overstate gains by 13–20 points

@@ -2,9 +2,10 @@
 title: ReAct (Reasoning + Acting)
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - react-yao-2022.md
+  - reapo-react-agents-prompt-optimization-dumitrescu-2026.md
 status: complete
 importance: high
 ---
@@ -69,3 +70,4 @@ This generality is why ReAct underpins virtually every modern **[[llm-agent|LLM 
 ## References
 
 - [[react-yao-2022]]
+- [[reapo-react-agents-prompt-optimization-dumitrescu-2026]] — ReAPO: a single ReAct agent over an MCP toolset, refining one greedy prompt lineage, as a prompt optimizer vs. GEPA / MIPROv2

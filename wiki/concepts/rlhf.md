@@ -2,9 +2,10 @@
 title: RLHF (Reinforcement Learning from Human Feedback)
 type: concept
 created: 2026-05-13
-updated: 2026-10-07
+updated: 2026-12-16
 sources:
   - gpt-4-openai-2023.md
+  - mini-frontier-lab-zhu-2026.md
 status: complete
 importance: high
 ---
@@ -41,6 +42,7 @@ Every major deployed LLM uses some form of RLHF or close cousin: [[gpt-4|GPT-4]]
 ## References
 
 - [[gpt-4-openai-2023]]
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch
 
 ## Lineage sources
 

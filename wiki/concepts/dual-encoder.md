@@ -2,9 +2,10 @@
 title: Dual-Encoder
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - dpr-karpukhin-2020.md
+  - nemotron-3-5-embed-rerank-babakhin-2026.md
 status: draft
 importance: medium
 ---
@@ -28,3 +29,4 @@ The dual-encoder pattern long predates DPR (Siamese networks, Bromley et al. 199
 ## References
 
 - [[dpr-karpukhin-2020]]
+- [[nemotron-3-5-embed-rerank-babakhin-2026]] — Nemotron 3.5 Embed/Rerank (NVIDIA): open 8B/1B multimodal, multilingual embedders and reranker on Ministral 3 with bidirectional attention

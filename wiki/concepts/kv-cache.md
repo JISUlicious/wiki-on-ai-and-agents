@@ -2,10 +2,11 @@
 title: KV-Cache
 type: concept
 created: 2026-05-16
-updated: 2026-12-07
+updated: 2026-12-16
 sources:
   - em-llm-fountas-2024.md
   - mflashkv-minimax-2026.md
+  - model-driven-context-management-devoto-2026.md
 status: draft
 importance: medium
 tags:
@@ -57,6 +58,7 @@ The cache is a memory consumer independent of parameter count, scaling with cont
 - [[memory-attention-kang-2026]] — Memory Attention: values = keys + a per-layer token-ID embedding, no value projection; tables offloadable to CPU
 - [[what-a-task-costs-on-opus-5-5-osmani-2026]] — Worked cost model for an agentic Claude Code task on Opus 5.5; what the "40% cheaper" claim actually means
 - [[lessons-from-building-claude-code-prompt-caching-is-everything-shihipar-2026]] — How Claude Code is built around prefix caching: static-first layout, no mid-session swaps, cache-safe compaction
+- [[model-driven-context-management-devoto-2026]] — Model-driven compaction via a collapse() API: GPT-6.1 Sol OfficeQA 21% → 56% at 32K; some models show 'context anxiety' and compact too early
 
 ## Lineage sources
 

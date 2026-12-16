@@ -2,11 +2,12 @@
 title: Knowledge Graph
 type: concept
 created: 2026-05-16
-updated: 2026-12-08
+updated: 2026-12-16
 sources:
   - kg-rag-data-agent-survey-2026.md
   - hipporag2-jimenez-gutierrez-2025.md
   - mem0-chhikara-2025.md
+  - formalgen-agentic-formalization-physical-mechanisms-marom-2026.md
 status: draft
 importance: medium
 tags:
@@ -38,3 +39,4 @@ A structured representation of knowledge as `(entity, relation, entity)` triples
 - [[cmc-multi-layer-knowledge-graph-amirmoshiri-2026]] — CMC process development: a lexical evidence layer plus an ontology-aligned domain graph, with a router agent
 - [[aria-causal-aware-materials-discovery-cao-2026]] — ARIA: a Process→Structure→Property KG with a cascade graded by evidence completeness
 - [[ontology]] — the schema layer a knowledge graph instantiates
+- [[formalgen-agentic-formalization-physical-mechanisms-marom-2026]] — FormalGen (MIT): multi-agent pipeline formalizes physical mechanisms as category-theoretic models checked in Lean for materials design

@@ -2,9 +2,10 @@
 title: JevBench
 type: concept
 created: 2026-09-28
-updated: 2026-10-10
+updated: 2026-12-16
 sources:
   - system-one-ecosystem-sweep-2026-09-28.md
+  - small-heads-strong-decisions-typed-decision-models-rastogi-2026.md
 status: complete
 importance: medium
 ---
@@ -46,6 +47,7 @@ Two further caveats. Half the hard tier is public and can be trained on — seve
 ## References
 
 - [[system-one-ecosystem-sweep-2026-09-28]] · [JevBench repository](https://github.com/fstandhartinger/jevbench)
+- [[small-heads-strong-decisions-typed-decision-models-rastogi-2026]] — Controlled comparison of five typed-decision readout heads on one backbone: spend effort on the backbone, keep the head minimal
 
 ## Lineage sources
 

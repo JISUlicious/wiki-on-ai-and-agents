@@ -2,9 +2,10 @@
 title: Luke Zettlemoyer
 type: entity
 created: 2026-05-14
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - schick-toolformer-2023.md
+  - mini-frontier-lab-zhu-2026.md
 status: draft
 importance: medium
 tags:
@@ -22,3 +23,4 @@ NLP researcher; faculty at the [[university-of-washington|University of Washingt
 ## Related 2026 sources
 
 - [[breaking-the-token-ceiling-byte-model-distillation-marathe-2026]] — Meta: token→byte logit distillation; ~1B byte students overtake token students at high compute (extrapolated)
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch

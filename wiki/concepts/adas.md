@@ -2,9 +2,11 @@
 title: ADAS (Automated Design of Agentic Systems)
 type: concept
 created: 2026-05-21
-updated: 2026-10-07
+updated: 2026-12-16
 sources:
   - harness-engineering-self-improvement-weng-2026.md
+  - flex-rsi-benchmark-zhang-2026.md
+  - harness-evolution-hits-a-ceiling-tian-2026.md
 status: draft
 importance: medium
 tags: []
@@ -30,6 +32,8 @@ ADAS (Hu, Lu, Clune 2024) frames agent construction itself as an open-ended sear
 
 - [[darwin-godel-machine]]
 - [[self-improving-agent]]
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: 24 vision/robotics tasks where agents improve both solution and own harness; self-improvement works in 85% of runs, Opus 5.5 leads (91.6)
+- [[harness-evolution-hits-a-ceiling-tian-2026]] — Harness evolution plateaus on content failures (F4) that the proposer cannot see; failure analysis decides when weight training should begin
 
 ## Lineage sources
 

@@ -2,7 +2,7 @@
 title: "Interpretable weight-space programming builds transparent transformers and brain encoding models"
 type: source
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - interpretable-weight-space-programming-mehta-2026.md
 arxiv_id: "2611.18114"
@@ -67,3 +67,7 @@ The paper introduces **interpretable weight-space programming (iWSP)**: a coding
 - Code: github.com/csinva/weight-space-programming-autoresearch
 - [[weight-space-programming-takehi-2026]] — origin of weight-space programming (cited as ref. 51).
 - [[weight-space-programming-doesnt-need-transformers-ok-2026]] — parallel follow-up on architectures.
+
+## Related 2026 sources
+
+- [[language-models-rewrite-own-weights-fan-2026]] — Self-rewriting: Qwen3.5-27B edits its own weight matrices by reasoning, with no gradients

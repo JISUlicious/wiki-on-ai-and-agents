@@ -2,10 +2,11 @@
 title: Tri Dao
 type: entity
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-16
 sources:
   - mamba-selective-state-spaces-gu-2023.md
   - mamba-2-transformers-are-ssms-dao-2024.md
+  - mini-frontier-lab-zhu-2026.md
 tags:
   - person
 status: draft
@@ -24,3 +25,4 @@ Author of **[[flash-attention|FlashAttention]]** ([[flash-attention-dao-2022]]) 
 ## References
 
 - [[mamba-selective-state-spaces-gu-2023]] · [[mamba-2-transformers-are-ssms-dao-2024]] · [[flash-attention-dao-2022]]
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch

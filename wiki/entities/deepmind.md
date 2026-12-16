@@ -2,9 +2,12 @@
 title: DeepMind (Google DeepMind)
 type: entity
 created: 2026-05-13
-updated: 2026-10-30
+updated: 2026-12-16
 sources:
   - retro-borgeaud-2021.md
+  - intelligence-as-a-resource-krier-2026.md
+  - ai-agents-can-self-govern-paglieri-2026.md
+  - video-models-are-in-context-learners-hochlehnert-2026.md
 status: draft
 importance: high
 tags:
@@ -24,6 +27,9 @@ In this wiki, DeepMind is the origin of [[retro-borgeaud-2021|RETRO]] (2021) and
 ## References
 
 - [[retro-borgeaud-2021]]
+- [[intelligence-as-a-resource-krier-2026]] — Krier essay: revives Drexler's CAIS / agoric open systems; intelligence as a resource delivered as task-bounded services, not a singleton agent
+- [[ai-agents-can-self-govern-paglieri-2026]] — Follow-up swarm study: with monitoring, sanctioning and retraction tools, 100 agents retract every hack and expel every offender
+- [[video-models-are-in-context-learners-hochlehnert-2026]] — Video models (Gemini Omni 1.1, Seedance 2.5) use in-context input–output examples to lower error without weight updates: a 'GPT-3 moment'
 
 ## Lineage sources
 

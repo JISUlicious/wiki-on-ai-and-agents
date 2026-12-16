@@ -2,9 +2,10 @@
 title: Red-Teaming (LLMs)
 type: concept
 created: 2026-05-14
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - ganguli-red-teaming-2022.md
+  - singularity-bench-agents-build-agents-zhou-2026.md
 status: complete
 importance: high
 ---
@@ -50,3 +51,4 @@ External evaluation organizations (METR, AISI, NIST AISIC) have emerged to provi
 
 - [[anthropic-threat-intelligence-report-september-2026]] — the post-deployment counterpart: Anthropic's threat-intelligence team documents real misuse across seven harm areas, and its Frontier Red Team built new evaluations for tactical intelligence targeting and conventional weapons development in response
 - [[divide-consult-conquer-capability-laundering-russinovich-2026]] — Microsoft: an unaligned orchestrator composes harmful capability from individually permitted frontier-model answers
+- [[singularity-bench-agents-build-agents-zhou-2026]] — Singularity-Bench: six open-ended agent-building tasks; Opus 5.5 + Claude Code reaches index 1.25 vs. human references; red-team of grader attacks

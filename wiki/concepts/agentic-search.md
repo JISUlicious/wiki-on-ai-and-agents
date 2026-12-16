@@ -2,9 +2,11 @@
 title: Agentic Search
 type: concept
 created: 2026-05-17
-updated: 2026-11-19
+updated: 2026-12-16
 sources:
   - grep-all-you-need-sen-2026.md
+  - nemotron-3-5-embed-rerank-babakhin-2026.md
+  - last-mile-of-retrieval-survey-zhao-2026.md
 status: complete
 importance: high
 tags:
@@ -56,3 +58,5 @@ Historical evidence linking retrieval and tools is in [[context-and-tools-influe
 
 For code, [[claude-code]] and [[cursor]] give different evidence; see [[cherny-agentic-search-statements]] and [[cursor-docs-search-history]].
 - [[post-training-information-seeking-survey-huang-2026]] — sorts post-training for search agents into six decisions (whether to retrieve, query, explore, evaluate evidence, integrate, stop) and checks what the evidence for each shows.
+- [[nemotron-3-5-embed-rerank-babakhin-2026]] — Nemotron 3.5 Embed/Rerank (NVIDIA): open 8B/1B multimodal, multilingual embedders and reranker on Ministral 3 with bidirectional attention
+- [[last-mile-of-retrieval-survey-zhao-2026]] — Survey ordering retrieval systems by how much of the post-search 'last mile' (reading, link-following, query refinement) the LLM takes over

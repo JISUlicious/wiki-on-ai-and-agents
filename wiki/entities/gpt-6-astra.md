@@ -2,11 +2,17 @@
 title: GPT-6 Astra
 type: entity
 created: 2026-11-03
-updated: 2026-12-02
+updated: 2026-12-16
 sources:
   - weight-space-programming-takehi-2026.md
   - priced-guidance-future-research-ideas-wen-2026.md
   - introducing-dots-openai-2026.md
+  - flex-rsi-benchmark-zhang-2026.md
+  - formalgen-agentic-formalization-physical-mechanisms-marom-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
+  - computewise-gpu-waste-research-agents-pakhomov-2026.md
+  - mini-frontier-lab-zhu-2026.md
+  - shellbench-models-or-harness-koc-2026.md
 family: gpt
 status: draft
 importance: medium
@@ -50,3 +56,9 @@ On the [[frontier-design-benchmark]] (November 2026), GPT-6 Astra ranks #8 and G
 - Writer LLM in [[weight-space-programming-doesnt-need-transformers-ok-2026]]: like the other writers, chose sparse fact tables over Transformers.
 - [[frontier-design-benchmark-contra-labs-2026]] — #8 on the Frontier Design Benchmark (Elo 1638, 66%); GPT-6.1 Sol ranks #5 (1668)
 - [[do-llm-agents-need-to-be-told-how-to-self-improve-sundaram-2026]] — self-improves +10% on PuzzleScript games; its artifacts lift an Opus-5 player 25.4% → 47.5%
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: 24 vision/robotics tasks where agents improve both solution and own harness; self-improvement works in 85% of runs, Opus 5.5 leads (91.6)
+- [[formalgen-agentic-formalization-physical-mechanisms-marom-2026]] — FormalGen (MIT): multi-agent pipeline formalizes physical mechanisms as category-theoretic models checked in Lean for materials design
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not
+- [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise: research agents spend only 52% of held GPU time on needed work; one run in four takes ≥2× the reference schedule
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch
+- [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models

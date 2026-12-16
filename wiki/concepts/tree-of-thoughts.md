@@ -2,9 +2,10 @@
 title: Tree of Thoughts (ToT)
 type: concept
 created: 2026-05-14
-updated: 2026-05-14
+updated: 2026-12-16
 sources:
   - yao-tot-2023.md
+  - timetravelcontainer-live-forking-sandbox-guo-2026.md
 builds-on: "[[chain-of-thought-prompting]]"
 status: complete
 importance: high
@@ -45,3 +46,4 @@ ToT trades **K^depth × evaluator-calls** more inference for the gains. Expensiv
 ## References
 
 - [[tree-of-thoughts-yao-2023]]
+- [[timetravelcontainer-live-forking-sandbox-guo-2026]] — TimeTravelContainer: gVisor-based rootless runtime that live-forks a running agent sandbox with copy-on-write for tree search and rollback

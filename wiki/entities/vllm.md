@@ -2,10 +2,11 @@
 title: vLLM
 type: entity
 created: 2026-05-16
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - vllm-tool-calling-2025.md
   - neuron-explorer-lyramakesmusic-2026.md
+  - mini-frontier-lab-zhu-2026.md
 status: complete
 importance: high
 tags:
@@ -73,3 +74,4 @@ vLLM is the reference serving engine in most published [[quantization]] evaluati
 ## Related 2026 sources
 
 - [[qda-llm-quantization-design-agents-li-2026]] — the KL evaluator hooks vLLM's prompt log-probabilities inside the engine
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch

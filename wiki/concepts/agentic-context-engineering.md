@@ -2,9 +2,11 @@
 title: Agentic Context Engineering
 type: concept
 created: 2026-05-17
-updated: 2026-10-08
+updated: 2026-12-16
 sources:
   - agentic-context-engineering-zhang-2025.md
+  - seagym-self-evolving-agents-zheng-2026.md
+  - model-driven-context-management-devoto-2026.md
 status: complete
 importance: high
 tags:
@@ -53,6 +55,8 @@ ACE is the first framework to give a rigorous, ablation-backed account of *why* 
 ## Related 2026 sources
 
 - [[new-rules-of-context-engineering-claude-5-shihipar-2026]] — Shihipar: Anthropic cut 80%+ of Claude Code's system prompt for Claude 5 models with no measured loss
+- [[seagym-self-evolving-agents-zheng-2026]] — SEAGym: RL-style evaluation environment for harness-updating agents; AHE alone improves validation, ID and OOD (40.0 → 57.1 val)
+- [[model-driven-context-management-devoto-2026]] — Model-driven compaction via a collapse() API: GPT-6.1 Sol OfficeQA 21% → 56% at 32K; some models show 'context anxiety' and compact too early
 
 ## Lineage sources
 

@@ -4,7 +4,7 @@
     "contact@alphaxiv.org",
     "nlpnews@substack.com"
   ],
-  "last_processed_date": "2026-11-23",
+  "last_processed_date": "2026-12-16",
   "backfill_window": "2026-03-03 to 2026-06-03",
   "notes": [
     "alphaXiv digests expose arXiv IDs directly (reliable).",
@@ -115,7 +115,19 @@
     "1a1daff31fe898bb",
     "1a1ecd476da22bc8",
     "1a203a2168baad3d",
-    "1a1fef735c7b53d8"
+    "1a1fef735c7b53d8",
+    "1a27066ab50739b6",
+    "1a26ba1555d44609",
+    "1a2608d3146da0e9",
+    "1a25b35baa01fc08",
+    "1a24c762893e01b5",
+    "1a246fad76c9c41c",
+    "1a23a5d8928fe861",
+    "1a22815560f49368",
+    "1a22309778f6b7cd",
+    "1a218e6e5c8ba114",
+    "1a2110acc19d0510",
+    "1a20dfb040440c11"
   ],
   "runs": [
     {
@@ -398,6 +410,32 @@
       "new_concept_pages": [],
       "dups_skipped": [],
       "notes": "Top AI Papers Nov 22: 10 papers via Substack redirects to dair.ai pages, all new; heavy RSI/harness-evolution theme. AI Agents Weekly Nov 21: paywalled; GPT-6.2 Astra/Sol noted on gpt-6-astra; 4 research headlines unresolved on arXiv. No new alphaXiv mail."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "newsletter sweep (manual, user-requested; 23 days since cursor)",
+      "threads_read": 12,
+      "candidate_ids_verified": 47,
+      "on_domain_ingested": 49,
+      "new_source_pages": 48,
+      "new_entity_pages": [],
+      "new_concept_pages": [
+        "automated-ai-research",
+        "harness-evolution"
+      ],
+      "dups_skipped": [
+        "2505.22954",
+        "2603.08640",
+        "2603.19461",
+        "2603.28052",
+        "2609.11873",
+        "2611.08438",
+        "2611.10719",
+        "2611.14149",
+        "next-generation-llm-architectures-survey-teng-2026",
+        "reasoning-generalization-survey-le-2026"
+      ],
+      "notes": "Covers Nov 24–Dec 13 (user listed only the last week's 4; the cursor gap added 8 more). Top AI Papers Nov 29/Dec 6/Dec 13 + Top 10 RSI Papers (Nov 26) via Substack→dair.ai redirects. alphaXiv Nov 25/Dec 3/Dec 10 incl. 2 alphaXiv-only papers. 2611.18067 Agent-as-a-Judge is a revised version of 2601.05111 → folded into the existing page, no new page. AI Agents Weekly Nov 28/Dec 5/Dec 12: product news; 6 research headlines resolved to arXiv, rest on watchlist. Nov 24 'Extraction Models as Verifiers' was sponsored (Nace/Drex), no papers. Dominant themes: RSI/harness evolution, automated AI research, harness cost."
     }
   ],
   "pending_threads": [
@@ -874,7 +912,8 @@
       "issue": "2026-11-21",
       "thread": "1a1fef735c7b53d8",
       "keyword": "936 AI agents publish 936 studies",
-      "status": "unresolved"
+      "status": "resolved",
+      "page": "society-of-ai-scientists-ahmad-2026"
     },
     {
       "issue": "2026-11-21",
@@ -886,7 +925,8 @@
       "issue": "2026-11-21",
       "thread": "1a1fef735c7b53d8",
       "keyword": "Harnesses help LMs generalize longer",
-      "status": "unresolved"
+      "status": "resolved",
+      "arxiv_id": "2611.28298"
     },
     {
       "issue": "2026-11-21",
@@ -923,6 +963,210 @@
       "issue": "2026-11-21",
       "thread": "1a1fef735c7b53d8",
       "keyword": "Cognition launches Devin Bots",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-12",
+      "thread": "1a26ba1555d44609",
+      "keyword": "OpenAI launches GPT-6.3 Astra",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-12",
+      "thread": "1a26ba1555d44609",
+      "keyword": "Meta ships Muse Ember 1.1",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-12",
+      "thread": "1a26ba1555d44609",
+      "keyword": "Claude Duet leaves research preview",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-12",
+      "thread": "1a26ba1555d44609",
+      "keyword": "Anthropic documents multi-agent governance failures",
+      "status": "research"
+    },
+    {
+      "issue": "2026-12-12",
+      "thread": "1a26ba1555d44609",
+      "keyword": "Mini-Frontier-Lab tests automated AI research",
+      "status": "resolved",
+      "arxiv_id": "2612.17333"
+    },
+    {
+      "issue": "2026-12-12",
+      "thread": "1a26ba1555d44609",
+      "keyword": "Fireworks launches Forge-cyber-1 for patching",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-12",
+      "thread": "1a26ba1555d44609",
+      "keyword": "Google ships Gemini Transcribe 1 speech models",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-12",
+      "thread": "1a26ba1555d44609",
+      "keyword": "Google launches Nano Banana 3 with editable layers",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-12",
+      "thread": "1a26ba1555d44609",
+      "keyword": "Devin Red Teaming attacks live apps",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-12",
+      "thread": "1a26ba1555d44609",
+      "keyword": "Agent swarms learn to self-govern",
+      "status": "resolved",
+      "arxiv_id": "2612.07908"
+    },
+    {
+      "issue": "2026-12-05",
+      "thread": "1a246fad76c9c41c",
+      "keyword": "Amazon releases open-weight Ergo",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-05",
+      "thread": "1a246fad76c9c41c",
+      "keyword": "MiniMax unveils 2.74T-parameter M4",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-05",
+      "thread": "1a246fad76c9c41c",
+      "keyword": "Qwen4-35B-A3B goes open under Apache 2.0",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-05",
+      "thread": "1a246fad76c9c41c",
+      "keyword": "Freehand beats first-party coding harnesses",
+      "status": "resolved",
+      "arxiv_id": "2612.02442"
+    },
+    {
+      "issue": "2026-12-05",
+      "thread": "1a246fad76c9c41c",
+      "keyword": "Management science doubles agent swarm accuracy",
+      "status": "research"
+    },
+    {
+      "issue": "2026-12-05",
+      "thread": "1a246fad76c9c41c",
+      "keyword": "StepFun ships Step 5 for agents",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-05",
+      "thread": "1a246fad76c9c41c",
+      "keyword": "Claude projects run threads in parallel",
+      "status": "product"
+    },
+    {
+      "issue": "2026-12-05",
+      "thread": "1a246fad76c9c41c",
+      "keyword": "HarnessTax measures the cost of harnesses",
+      "status": "resolved",
+      "arxiv_id": "2612.05657"
+    },
+    {
+      "issue": "2026-12-05",
+      "thread": "1a246fad76c9c41c",
+      "keyword": "RSI Bench shows no self-improvement yet",
+      "status": "research"
+    },
+    {
+      "issue": "2026-12-05",
+      "thread": "1a246fad76c9c41c",
+      "keyword": "PreTrainBench tests agents on pre-training",
+      "status": "research"
+    },
+    {
+      "issue": "2026-12-03",
+      "thread": "1a23a5d8928fe861",
+      "keyword": "Seminar: Can Yann LeCun's JEPA Learn a Map of the World? (Ren & LeCun)",
+      "status": "research"
+    },
+    {
+      "issue": "2026-11-28",
+      "thread": "1a22309778f6b7cd",
+      "keyword": "Z.ai releases GLM-5.4 loop transformer",
+      "status": "product"
+    },
+    {
+      "issue": "2026-11-28",
+      "thread": "1a22309778f6b7cd",
+      "keyword": "RCI tests when agent teams win",
+      "status": "resolved",
+      "arxiv_id": "2611.32606"
+    },
+    {
+      "issue": "2026-11-28",
+      "thread": "1a22309778f6b7cd",
+      "keyword": "OpenAI and Cisco open-source Shirudo",
+      "status": "product"
+    },
+    {
+      "issue": "2026-11-28",
+      "thread": "1a22309778f6b7cd",
+      "keyword": "Cognition ships SWE-2.1",
+      "status": "product"
+    },
+    {
+      "issue": "2026-11-28",
+      "thread": "1a22309778f6b7cd",
+      "keyword": "Ramp Labs introduces speculative encoding",
+      "status": "research"
+    },
+    {
+      "issue": "2026-11-28",
+      "thread": "1a22309778f6b7cd",
+      "keyword": "Claude agents migrate Messages API to Rust",
+      "status": "product"
+    },
+    {
+      "issue": "2026-11-28",
+      "thread": "1a22309778f6b7cd",
+      "keyword": "Anthropic launches Claude Ship",
+      "status": "product"
+    },
+    {
+      "issue": "2026-11-28",
+      "thread": "1a22309778f6b7cd",
+      "keyword": "Anthropic tests sandbox escape with Siren",
+      "status": "research"
+    },
+    {
+      "issue": "2026-11-28",
+      "thread": "1a22309778f6b7cd",
+      "keyword": "ShellBench tests agents on everyday work",
+      "status": "resolved",
+      "arxiv_id": "2611.32946"
+    },
+    {
+      "issue": "2026-11-28",
+      "thread": "1a22309778f6b7cd",
+      "keyword": "OpenAI pipeline finds 948 kernel exploits",
+      "status": "research"
+    },
+    {
+      "issue": "2026-11-26",
+      "thread": "1a218e6e5c8ba114",
+      "keyword": "FrontierRSI benchmark (Abundant AI), no paper yet",
+      "status": "research"
+    },
+    {
+      "issue": "2026-11-24",
+      "thread": "1a20dfb040440c11",
+      "keyword": "Nace Drex for Extraction / Drex Box / Drex Max decision models (ExtractBench)",
       "status": "product"
     }
   ]

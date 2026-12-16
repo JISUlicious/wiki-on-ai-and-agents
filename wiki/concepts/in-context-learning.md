@@ -2,9 +2,10 @@
 title: In-Context Learning
 type: concept
 created: 2026-05-13
-updated: 2026-10-07
+updated: 2026-12-16
 sources:
   - gpt-3-brown-2020.md
+  - video-models-are-in-context-learners-hochlehnert-2026.md
 status: complete
 importance: high
 ---
@@ -57,6 +58,7 @@ The number of demonstrations gives a small taxonomy:
 ## Related 2026 sources
 
 - [[self-play-pretraining-zero-data-cowsik-2026]] — Self-play pretraining: a generator writes programs, a byte learner predicts them; zero-shot power laws on natural data
+- [[video-models-are-in-context-learners-hochlehnert-2026]] — Video models (Gemini Omni 1.1, Seedance 2.5) use in-context input–output examples to lower error without weight updates: a 'GPT-3 moment'
 
 ## Lineage sources
 

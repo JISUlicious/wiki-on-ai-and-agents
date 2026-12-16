@@ -2,9 +2,10 @@
 title: Tsinghua University
 type: entity
 created: 2026-05-29
-updated: 2026-05-29
+updated: 2026-12-16
 sources:
   - expel-zhao-2023.md
+  - seagym-self-evolving-agents-zheng-2026.md
 status: draft
 importance: medium
 tags:
@@ -23,3 +24,4 @@ Leading Chinese research university (Beijing) with a prominent presence in LLM a
 ## References
 
 - [[expel-zhao-2023]]
+- [[seagym-self-evolving-agents-zheng-2026]] — SEAGym: RL-style evaluation environment for harness-updating agents; AHE alone improves validation, ID and OOD (40.0 → 57.1 val)

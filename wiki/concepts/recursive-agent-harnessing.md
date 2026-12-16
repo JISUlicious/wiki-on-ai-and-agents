@@ -2,9 +2,10 @@
 title: Recursive Agent Harnessing
 type: concept
 created: 2026-10-21
-updated: 2026-10-29
+updated: 2026-12-16
 sources:
   - harness2-recursive-agent-harnessing-xu-2026.md
+  - waiting-for-godel-self-improving-editors-surina-2026.md
 status: draft
 importance: medium
 builds-on:
@@ -64,3 +65,4 @@ The step can be widened (parallel: k candidates per scope, k compositions) or de
 ## References
 
 - [[harness2-recursive-agent-harnessing-xu-2026]]
+- [[waiting-for-godel-self-improving-editors-surina-2026]] — Editor-advantage test (target fixed, editor swapped): self-modification raises task reward, but evolved editors are not reliably better editors

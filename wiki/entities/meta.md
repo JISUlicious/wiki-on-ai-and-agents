@@ -2,10 +2,12 @@
 title: Meta
 type: entity
 created: 2026-05-17
-updated: 2026-12-02
+updated: 2026-12-16
 sources:
   - gaia-mialon-2023.md
   - introducing-muse-meta-2026.md
+  - science-of-autonomous-research-mars-jiang-2026.md
+  - mini-frontier-lab-zhu-2026.md
 status: draft
 importance: medium
 tags:
@@ -28,6 +30,8 @@ Meta is the steward of the LLaMA open-weights model family — a major driver of
 - [[fair]]
 - [[gaia-mialon-2023]]
 - [[llama]]
+- [[science-of-autonomous-research-mars-jiang-2026]] — MARS framework (Meta): continual learning, idea diversity and multiagent speedup measured against matched-compute IID baselines; gains are non-monotonic in compute
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch
 
 ## Muse (2026)
 

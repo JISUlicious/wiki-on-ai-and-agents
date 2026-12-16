@@ -2,10 +2,11 @@
 title: Layer Skipping
 type: concept
 created: 2026-09-29
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - pop-prefill-only-pruning-he-2026.md
   - fast-forward-predictive-ffn-sparsity-prefill-gautam-2026.md
+  - model-carving-transformer-topology-zheng-2026.md
 status: draft
 importance: low
 ---
@@ -31,3 +32,4 @@ importance: low
 ## Related 2026 sources
 
 - [[deepseek-v4.1-flash-kv-cache-compression-deepseek-2026]] — DeepSeek-V4.1-Flash: encoder–decoder prefill split, cross-layer sparse KV reuse, FP4 KV; indexer cut to 32 heads, top-k 512
+- [[model-carving-transformer-topology-zheng-2026]] — Model Carving: learn sublayer gates and extra residual connections jointly with weights in one run, so the Transformer optimizes its own topology

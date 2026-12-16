@@ -2,9 +2,10 @@
 title: Carnegie Mellon University
 type: entity
 created: 2026-05-17
-updated: 2026-10-27
+updated: 2026-12-16
 sources:
   - swe-gym-pan-2024.md
+  - lore-orchestrate-own-exploration-wu-2026.md
 status: draft
 importance: medium
 tags:
@@ -25,6 +26,7 @@ CMU faculty (e.g., [[graham-neubig]]) contribute to the modern agent ecosystem t
 
 - [[swe-gym-pan-2024]]
 - [[graham-neubig]]
+- [[lore-orchestrate-own-exploration-wu-2026]] — LOrE: trained orchestrator delegating complementary directions to parallel executors counters exploration contraction (TCSBench 11.1 → 34.2 at 9B)
 
 ## Lineage sources
 

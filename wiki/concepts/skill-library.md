@@ -2,9 +2,12 @@
 title: Skill Library
 type: concept
 created: 2026-05-16
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - voyager-wang-2023.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
+  - demystifying-autoresearch-harness-mlevolver-tam-2026.md
+  - who-verifies-the-verifier-co-evolving-graders-zhang-2026.md
 status: draft
 importance: medium
 tags:
@@ -36,3 +39,6 @@ The skill library is the [[procedural-memory|procedural-memory]] ancestor of the
 - [[continualskillbench-guan-2026]] — never-overwriting has its own cost: selection and maintenance burden scaling with a fragmented library. GPT-4o accumulated 384 skills at quality 5.68 vs GPT-5.3-Codex's 205 at 7.94
 - [[catastrophic-remembering]] — the general form of that cost, measured across six papers
 - [[lessons-from-building-claude-code-how-we-use-skills-shihipar-2026]] — Anthropic's internal skill practice: categories, gotchas sections, trigger-style descriptions, on-demand hooks
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi
+- [[demystifying-autoresearch-harness-mlevolver-tam-2026]] — Autoresearch harness ablation: per-attempt context folding beats recency truncation; skill-library deletion adds most (+4.1%)
+- [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — Co-evolved inspectable verifiers from typed drawback detectors; a vacuous always-pass verifier trains skills just as well, so task score cannot certify a verifier

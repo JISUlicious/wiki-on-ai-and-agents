@@ -2,7 +2,7 @@
 title: Claude Opus 5.5
 type: entity
 created: 2026-10-02
-updated: 2026-12-02
+updated: 2026-12-16
 sources:
   - getting-the-most-out-of-opus-5-5-osmani-2026.md
   - what-a-task-costs-on-opus-5-5-osmani-2026.md
@@ -10,6 +10,10 @@ sources:
   - why-is-ai-generated-language-so-hard-to-understand-clark-2026.md
   - measuring-ai-agents-as-teammates-collaborative-intelligence-wu-2026.md
   - claude-duet-anthropic-2026.md
+  - flex-rsi-benchmark-zhang-2026.md
+  - singularity-bench-agents-build-agents-zhou-2026.md
+  - computewise-gpu-waste-research-agents-pakhomov-2026.md
+  - mini-frontier-lab-zhu-2026.md
 family: claude
 predecessor: [[claude]]
 successors: []
@@ -73,3 +77,7 @@ Successor to Claude Opus 5 (no page yet), which every comparison in the posts us
 - [[introducing-claude-duet-anthropic-2026]] — Opus 5.5 powers [[claude-duet|Claude Duet]], Anthropic's always-on agent (2026-10-21)
 - Writer LLM in [[weight-space-programming-doesnt-need-transformers-ok-2026]]: hand-wrote sparse fact-table models without gradients.
 - [[frontier-design-benchmark-contra-labs-2026]] — #4 on the Frontier Design Benchmark (Elo 1691, 73% win rate), behind Claude Fable 5.2 and the human baseline
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: 24 vision/robotics tasks where agents improve both solution and own harness; self-improvement works in 85% of runs, Opus 5.5 leads (91.6)
+- [[singularity-bench-agents-build-agents-zhou-2026]] — Singularity-Bench: six open-ended agent-building tasks; Opus 5.5 + Claude Code reaches index 1.25 vs. human references; red-team of grader attacks
+- [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise: research agents spend only 52% of held GPU time on needed work; one run in four takes ≥2× the reference schedule
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch

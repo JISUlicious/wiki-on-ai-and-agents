@@ -2,13 +2,14 @@
 title: Omar Khattab
 type: entity
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-16
 sources:
   - weight-space-programming-takehi-2026.md
   - gepa-agrawal-2025.md
   - meta-harness-lee-2026.md
   - harness-as-a-language-minimalist-agent-framework-li-2026.md
   - vector-policy-optimization-bahlous-boldi-2026.md
+  - harnesses-compositional-generalizers-zhang-2026.md
 affiliations:
   - org: [[stanford-university]]
     role: PhD (DSPy and ColBERT originated there)
@@ -39,3 +40,4 @@ The exact start date and title of his MIT appointment are not recorded in the wi
 ## References
 
 - [[weight-space-programming-takehi-2026]] · [[gepa-agrawal-2025]] · [[meta-harness-lee-2026]] · [[harness-as-a-language-minimalist-agent-framework-li-2026]] · [[vector-policy-optimization-bahlous-boldi-2026]]
+- [[harnesses-compositional-generalizers-zhang-2026]] — Neurosymbolic RLM harnesses keep each LM call locally in-distribution and learn decompositions that transfer across length and domain

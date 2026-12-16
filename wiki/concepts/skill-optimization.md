@@ -2,13 +2,16 @@
 title: Skill Optimization
 type: concept
 created: 2026-06-02
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - skillopt-yang-2026.md
   - skillmoo-gong-2026.md
   - skillreducer-gao-2026.md
   - skill1-shi-2026.md
   - sage-skill-library-wang-2025.md
+  - harness-delta-attribution-ding-2026.md
+  - demystifying-autoresearch-harness-mlevolver-tam-2026.md
+  - who-verifies-the-verifier-co-evolving-graders-zhang-2026.md
 status: complete
 importance: high
 tags:
@@ -80,6 +83,9 @@ These connect to the RL-trained memory-operation policies ([[memory-r1]], [[mem-
 ## Related 2026 sources
 
 - [[automating-eval-design-and-hillclimbing-martin-2026]] — Lance Martin on eval design and overfit-safe hill-climbing with the claude-api skill
+- [[harness-delta-attribution-ding-2026]] — Harness-Delta Attribution: overfitting explains 54% and test-time scaling 14% of harness-evolution search-set gains on average
+- [[demystifying-autoresearch-harness-mlevolver-tam-2026]] — Autoresearch harness ablation: per-attempt context folding beats recency truncation; skill-library deletion adds most (+4.1%)
+- [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — Co-evolved inspectable verifiers from typed drawback detectors; a vacuous always-pass verifier trains skills just as well, so task score cannot certify a verifier
 
 ## Lineage sources
 

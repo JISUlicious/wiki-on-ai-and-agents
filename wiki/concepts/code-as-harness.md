@@ -2,7 +2,7 @@
 title: Code as Harness
 type: concept
 created: 2026-05-25
-updated: 2026-09-30
+updated: 2026-12-16
 sources:
   - code-as-agent-harness-ning-2026.md
   - codeact-wang-2024.md
@@ -16,6 +16,9 @@ sources:
   - claude-code-dynamic-workflows-harness-2026.md
   - scaling-laws-agent-harnesses-effective-feedback-compute-zhang-2026.md
   - harness-1-state-externalizing-search-agents-jiang-2026.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
+  - harness-delta-attribution-ding-2026.md
+  - harnesses-compositional-generalizers-zhang-2026.md
 status: complete
 importance: high
 tags:
@@ -104,3 +107,6 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - [[spatialclaw-cho-2026]] — SpatialClaw: code-as-action spatial reasoning over a persistent kernel (NVIDIA)
 - [[is-bash-all-you-need-enterprise-agents-mak-2026]] — Microsoft: bash alone beats typed tools end-to-end (+5–25 pts, 19–72% fewer tokens); programmatic tool calling mixed
 - [[harness-zero-harness-distillation-agent-as-harness-ye-2026]] — Harness-Zero: distill an optimized harness into weights; a 9B model goes 23.3→44.3 without the harness
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
+- [[harness-delta-attribution-ding-2026]] — Harness-Delta Attribution: overfitting explains 54% and test-time scaling 14% of harness-evolution search-set gains on average
+- [[harnesses-compositional-generalizers-zhang-2026]] — Neurosymbolic RLM harnesses keep each LM call locally in-distribution and learn decompositions that transfer across length and domain

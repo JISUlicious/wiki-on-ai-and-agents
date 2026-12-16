@@ -2,9 +2,10 @@
 title: Gemini CLI
 type: entity
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-16
 sources:
   - gemini-cli-readme-2026-11-02.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
 status: draft
 importance: medium
 tags:
@@ -30,3 +31,4 @@ Its docs list [[mcp|MCP]] servers, Agent Skills, hooks, sandboxing and checkpoin
 
 - [Gemini CLI repository](https://github.com/google-gemini/gemini-cli)
 - [[goal-command-lineage-repos-2026]]
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)

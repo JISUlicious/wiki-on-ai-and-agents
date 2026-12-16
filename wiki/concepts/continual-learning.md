@@ -2,7 +2,7 @@
 title: Continual Learning
 type: concept
 created: 2026-08-17
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - continualskillbench-guan-2026.md
   - why-does-claude-md-keep-growing-chakrabarti-2026.md
@@ -10,6 +10,9 @@ sources:
   - skill-plus-plus-lifelong-agents-routing-aware-skill-refinement-zhang-2026.md
   - training-foundation-models-with-a-single-algorithm-song-2026.md
   - the-surprising-effectiveness-of-deleting-weights-lu-2026.md
+  - seagym-self-evolving-agents-zheng-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
+  - science-of-autonomous-research-mars-jiang-2026.md
 status: draft
 importance: medium
 ---
@@ -49,6 +52,9 @@ Neither the parametric nor the non-parametric route currently consolidates. Grad
 - [[continual-learning-mechanisms-compose-long-horizon-memorization-zhang-2026]] — mechanisms compose: 28× better retention over 100 sequential tasks, with replay and merged LoRA more than additive — at the cost of general capability
 - [[reharness-recurrent-harness-agentic-continual-learning-xiao-2026]] — ReHarness: backward revision of retrieved reflections in a strict online stream; beats raw-context and ACE/Mem0/GEPA baselines on CL-Bench, MemoryBench, MemoryArena
 - [[are-self-evolving-agents-continual-learners-chen-2026]] — GDM/Mila: ReasoningBank, GEPA, Meta-Harness on four drifting streams; plasticity vs stability r = −0.72 (n = 12); shared-prompt edits interfere and overwrite, similarity retrieval collides
+- [[seagym-self-evolving-agents-zheng-2026]] — SEAGym: RL-style evaluation environment for harness-updating agents; AHE alone improves validation, ID and OOD (40.0 → 57.1 val)
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi
+- [[science-of-autonomous-research-mars-jiang-2026]] — MARS framework (Meta): continual learning, idea diversity and multiagent speedup measured against matched-compute IID baselines; gains are non-monotonic in compute
 
 ## Newer evidence (2026-11-10 sweep)
 

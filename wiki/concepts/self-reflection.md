@@ -2,9 +2,10 @@
 title: Self-Reflection (in LLMs)
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-16
 sources:
   - reflexion-shinn-2023.md
+  - reapo-react-agents-prompt-optimization-dumitrescu-2026.md
 status: draft
 importance: medium
 ---
@@ -41,3 +42,4 @@ Self-reflection is bounded by the model's own competence. If the model can't tel
 ## Related 2026 sources
 
 - [[metacognition]] — the monitoring/control distinction that separates what works here from what doesn't
+- [[reapo-react-agents-prompt-optimization-dumitrescu-2026]] — ReAPO: a single ReAct agent over an MCP toolset, refining one greedy prompt lineage, as a prompt optimizer vs. GEPA / MIPROv2

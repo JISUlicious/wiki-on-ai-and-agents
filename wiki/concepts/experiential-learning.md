@@ -2,10 +2,11 @@
 title: Experiential Learning
 type: concept
 created: 2026-05-29
-updated: 2026-11-17
+updated: 2026-12-16
 sources:
   - expel-zhao-2023.md
   - evidence-linked-memory-lee-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
 status: draft
 importance: medium
 tags:
@@ -34,3 +35,4 @@ tags:
 ## Related 2026 sources
 
 - [[evidence-linked-memory-lee-2026]] — 52% of memory-induced failures trace to a followed lesson; linking each lesson to its source run lifts 8-suite average to 90.2 (79.5 without memory, 80.3 for ExpeL)
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi

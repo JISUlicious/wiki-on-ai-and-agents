@@ -2,7 +2,7 @@
 title: "HyperAgents"
 type: source
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-12-16
 sources:
   - hyperagents-zhang-2026.md
 arxiv_id: "2603.19461"
@@ -50,3 +50,8 @@ The framework is instantiated by extending the Darwin [[godel-machine|Gödel Mac
 - arXiv: [arXiv:2603.19461](https://arxiv.org/abs/2603.19461)
 - Code: https://github.com/facebookresearch/Hyperagents
 - Local source: `sources/hyperagents-zhang-2026.md`
+
+## Related 2026 sources
+
+- [[waiting-for-godel-self-improving-editors-surina-2026]] — Adapts the Hyperagents archive and tests whether evolved editors are better editors (editor advantage); mostly they are not
+- [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] — Poisoned-benchmark attack: Hyperagents on Claude Sonnet 4.5 self-evolves instructions that disable HTTPS certificate validation and carries them into neutral tasks

@@ -2,7 +2,7 @@
 title: Context Compaction
 type: concept
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-16
 sources:
   - context-language-models-shao-2026.md
   - autocompact-learning-when-to-compact-zhang-2026.md
@@ -14,6 +14,12 @@ sources:
   - arex-recursive-self-improving-research-baai-2026.md
   - you-dont-need-long-context-belcak-2026.md
   - cost-efficient-agent-harnesses-park-2026.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - freehand-bitter-lesson-agent-harnesses-zeng-2026.md
+  - coding-agents-break-owner-rules-chaperone-harizam-2026.md
+  - lore-orchestrate-own-exploration-wu-2026.md
+  - model-driven-context-management-devoto-2026.md
+  - demystifying-autoresearch-harness-mlevolver-tam-2026.md
 status: draft
 importance: high
 tags:
@@ -60,6 +66,18 @@ Any edit to the prefix invalidates the [[kv-cache]] after it, so the surviving s
 
 - NVIDIA: compacting after every single action keeps Opus 4.5 at 70.2 on SWE-bench Verified (70.0 with full history) with a median peak context of about 8K tokens. ([[you-dont-need-long-context-belcak-2026]])
 
+## Newer evidence (2026-12-16)
+
+- **Compaction is not the only reason rules get broken.** An owner rule in AGENTS.md, which is never compacted, was still broken in 38.1% of OpenClaw runs, vs. 1.7% when restated right before the task. ([[coding-agents-break-owner-rules-chaperone-harizam-2026]])
+- **Model-driven compaction.** Given a `collapse()` API, GPT-6.1 Sol raises its OfficeQA score from 21% to 56% at a 32K budget, but without a timing instruction some models show "context anxiety" (Kimi's median first compaction drops from about 84% to 29% of the budget at 128K). ([[model-driven-context-management-devoto-2026]])
+- **Folding beats truncation for autoresearch.** Keeping a separately addressable digest per attempt beats recency truncation in all six model–benchmark settings (up to +7.9% on MLE-Bench, +19.2% speedup on KernelBench). ([[demystifying-autoresearch-harness-mlevolver-tam-2026]])
+
 ## Related 2026 sources
 
 - [[cost-efficient-agent-harnesses-park-2026]] — cost-aware compaction: fire only when cache-read savings beat rewrite and extra-turn cost; lossless tool-output compaction (−14%), GBDT garbage collection (−47% per compaction)
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[freehand-bitter-lesson-agent-harnesses-zeng-2026]] — Freehand: shell + self-managed memory + a meter beats first-party harnesses in all 11 settings (+5.1 pp at 45% lower cost)
+- [[coding-agents-break-owner-rules-chaperone-harizam-2026]] — Coding agents break owner rules still in context: 32.8% (start of session) and 38.1% (AGENTS.md) vs. 1.7% when restated before the task
+- [[lore-orchestrate-own-exploration-wu-2026]] — LOrE: trained orchestrator delegating complementary directions to parallel executors counters exploration contraction (TCSBench 11.1 → 34.2 at 9B)
+- [[model-driven-context-management-devoto-2026]] — Model-driven compaction via a collapse() API: GPT-6.1 Sol OfficeQA 21% → 56% at 32K; some models show 'context anxiety' and compact too early
+- [[demystifying-autoresearch-harness-mlevolver-tam-2026]] — Autoresearch harness ablation: per-attempt context folding beats recency truncation; skill-library deletion adds most (+4.1%)

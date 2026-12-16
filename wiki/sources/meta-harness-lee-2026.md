@@ -2,7 +2,7 @@
 title: "Meta-Harness: End-to-End Optimization of Model Harnesses"
 type: source
 created: 2026-06-03
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - meta-harness-lee-2026.md
 arxiv_id: "2603.28052"
@@ -58,6 +58,9 @@ Empirically the discovered harnesses are strong across three regimes: on online 
 ## Related 2026 sources
 
 - [[rrsi-regularized-recursive-self-improvement-agent-harnesses-xia-2026]] — RRSI (Google): regularized harness evolution; smallest in-sample gain, best out-of-distribution (43.6 vs 39.7 baseline)
+- [[harness-delta-attribution-ding-2026]] — HDA audit: on ALFWorld Meta-Harness drives all five Qwen executors to 100% search-set success, 98% of it attributed to overfitting; on LiveMath it found an answer-option shortcut
+- [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify applies an automated self-improvement loop to a production conversational recommender before launch
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo argues the external propose-evaluate loop (Meta-Harness, GEPA, AlphaEvolve) needs benchmarks and stays fixed at deployment; moves harness edits into the running agent
 
 ## Lineage sources
 

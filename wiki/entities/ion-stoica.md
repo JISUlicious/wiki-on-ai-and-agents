@@ -2,10 +2,12 @@
 title: Ion Stoica
 type: entity
 created: 2026-05-16
-updated: 2026-10-08
+updated: 2026-12-16
 sources:
   - memgpt-packer-2023.md
   - sleep-time-compute-lin-2025.md
+  - harnesstax-coding-agent-harness-cost-pan-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
 status: draft
 importance: medium
 tags:
@@ -28,6 +30,8 @@ UC Berkeley professor and director of the Sky Computing Lab. Long-running figure
 ## References
 - [[memgpt-packer-2023]]
 - [[sleep-time-compute-lin-2025]]
+- [[harnesstax-coding-agent-harness-cost-pan-2026]] — HarnessTax: 8 models × Claude Code / Codex CLI / Pi; harness barely moves success but changes cost up to 5.1×, mostly from re-sent context
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi
 
 ## Lineage sources
 

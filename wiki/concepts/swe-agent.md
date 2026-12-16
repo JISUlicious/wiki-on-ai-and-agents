@@ -2,9 +2,10 @@
 title: SWE-agent
 type: concept
 created: 2026-06-19
-updated: 2026-06-19
+updated: 2026-12-16
 sources:
   - swe-agent-yang-2024.md
+  - timetravelcontainer-live-forking-sandbox-guo-2026.md
 status: draft
 importance: medium
 tags:
@@ -18,3 +19,4 @@ SWE-agent is a software-engineering agent that introduced the [[agent-computer-i
 ## References
 
 - [[swe-agent-yang-2024]]
+- [[timetravelcontainer-live-forking-sandbox-guo-2026]] — TimeTravelContainer: gVisor-based rootless runtime that live-forks a running agent sandbox with copy-on-write for tree search and rollback

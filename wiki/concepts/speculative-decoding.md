@@ -2,9 +2,10 @@
 title: "Speculative Decoding"
 type: concept
 created: 2026-06-03
-updated: 2026-09-10
+updated: 2026-12-16
 sources:
   - speculative-speculative-decoding-kumar-2026.md
+  - mini-frontier-lab-zhu-2026.md
 status: complete
 importance: medium
 tags:
@@ -58,3 +59,4 @@ Surfaced via newsletter ingests; see [[index]].
 
 - [[speculate-while-you-reason-ji-2026]] — self-speculation of the agent's own next tool call beats external drafters *and* is cheaper by reusing the prefix KV cache
 - [[speculative-prefill]] — **not the same thing** — a draft scoring *input* tokens so the target prefills a subset; accelerates prefill, not decode. A draft with an MTP head can serve both, but they are two levers
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch

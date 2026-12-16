@@ -2,7 +2,7 @@
 title: Memory Management
 type: concept
 created: 2026-05-16
-updated: 2026-10-29
+updated: 2026-12-16
 sources:
   - reflexion-shinn-2023.md
   - generative-agents-park-2023.md
@@ -18,6 +18,7 @@ sources:
   - mirix-wang-2025.md
   - memory-r1-yan-2025.md
   - mem-alpha-wang-2025.md
+  - self-evolving-memory-failure-modes-fang-2026.md
 status: complete
 importance: high
 tags:
@@ -152,6 +153,7 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - [[influence-operations]] — persistent memory files in adversarial use: influence operators kept doctrine, banned words and approved-source lists in files reused across hundreds of sessions, so contributors never had to coordinate
 - [[ai-enabled-cyber-operations]] — an exploit-research skill that loads a `MEMORY.md` index before work and appends confirmed dead ends — "institutional memory for exploit R&D"
 - [[residual-vector-reconstruction-long-context-recall-ryu-2026]] — a parametric-style agent memory with verified entry-level deletion: removing 8 of 64 facts leaves the other 56 outputs unchanged
+- [[self-evolving-memory-failure-modes-fang-2026]] — Why self-evolving memory loops plateau: per-question tests of whether evaluation finds failures, edits repair them and repairs persist
 
 ## Lineage sources
 

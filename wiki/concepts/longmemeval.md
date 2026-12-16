@@ -2,9 +2,11 @@
 title: LongMemEval
 type: concept
 created: 2026-05-17
-updated: 2026-05-17
+updated: 2026-12-16
 sources:
   - grep-all-you-need-sen-2026.md
+  - memrsi-self-improving-memory-agents-liu-2026.md
+  - self-evolving-memory-failure-modes-fang-2026.md
 status: draft
 importance: medium
 tags:
@@ -37,3 +39,5 @@ The benchmark formalizes what every memory-system paper since 2023 has informall
 
 - ICLR 2025 paper (not yet ingested in this wiki).
 - Cited by [[grep-all-you-need-sen-2026]] as the primary benchmark.
+- [[memrsi-self-improving-memory-agents-liu-2026]] — MemRSI: RL-trained memory manager that revises its own harness (schema, reward, optimization); +8.6 points over the strongest baseline
+- [[self-evolving-memory-failure-modes-fang-2026]] — Why self-evolving memory loops plateau: per-question tests of whether evaluation finds failures, edits repair them and repairs persist

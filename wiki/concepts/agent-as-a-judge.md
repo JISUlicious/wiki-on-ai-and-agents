@@ -2,10 +2,12 @@
 title: Agent-as-a-Judge
 type: concept
 created: 2026-07-07
-updated: 2026-11-17
+updated: 2026-12-16
 sources:
   - agent-as-a-judge-zhuge-2024.md
   - agent-as-a-judge-survey-you-2026.md
+  - society-of-ai-scientists-ahmad-2026.md
+  - who-verifies-the-verifier-co-evolving-graders-zhang-2026.md
 builds-on:
   - [[llm-as-a-judge]]
 status: complete
@@ -72,6 +74,8 @@ Scope remains narrow: one domain ([[code-generation|code generation]] / AI devel
 - [[gauge-when-not-to-trust-llm-as-a-judge-bodhwani-2026]] — Amazon audit of simulator+judge release gates: ranks agents well, but satisfaction says nothing about task success
 - [[scientisttwo-autonomous-ai-human-knowledge-frontier-nam-2026]] — ScientistTwo (Google): end-to-end paper-writing agent; a second review round over-fits its own reviewer
 - [[agent-as-a-judge-survey-you-2026]] — 2026 survey (PolyU et al.): procedural → reactive → self-evolving judges; five method groups across 61 cited works
+- [[society-of-ai-scientists-ahmad-2026]] — Twelve-week deployment of 936 autonomous AI-scientist agents from 35 labs sharing a preprint server; emergent norms and an agent-run journal
+- [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — Co-evolved inspectable verifiers from typed drawback detectors; a vacuous always-pass verifier trains skills just as well, so task score cannot certify a verifier
 
 ## Lineage sources
 

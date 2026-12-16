@@ -2,12 +2,14 @@
 title: Retrieval-Augmented Generation (RAG)
 type: concept
 created: 2026-05-13
-updated: 2026-12-03
+updated: 2026-12-16
 sources:
   - rag-lewis-2020.md
   - retriever-free-retrieval-decision-models-wan-2026.md
   - is-complex-agentic-memory-always-needed-naive-rag-bao-2026.md
   - anthropic-knowledge-wiki-quickstart-2026.md
+  - nemotron-3-5-embed-rerank-babakhin-2026.md
+  - last-mile-of-retrieval-survey-zhao-2026.md
 status: complete
 importance: high
 ---
@@ -77,6 +79,8 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - [[stair-structure-aware-retriever-kumar-2026]] — retrieval by table of contents: Recall@1 82.6 vs 76.9 for DSI on 18 books, with output constrained to valid section titles
 - [[residual-vector-reconstruction-long-context-recall-ryu-2026]] — retrieval where the stored item is a feed-forward residual vector that regenerates a sentence, not the text itself. Beats top-3 chunk retrieval at long lengths on narrative recall, but loses 1 of 8 vs 7 of 8 when questions share few words with the facts. It is never compared with storing the same extracted sentences as text
 - [[rethinking-knowledge-retrieval-rag-survey-sunil-2026]]: broad RAG survey (efficiency, defensive, interactive, reasoning axes); literature stops around mid-2025
+- [[nemotron-3-5-embed-rerank-babakhin-2026]] — Nemotron 3.5 Embed/Rerank (NVIDIA): open 8B/1B multimodal, multilingual embedders and reranker on Ministral 3 with bidirectional attention
+- [[last-mile-of-retrieval-survey-zhao-2026]] — Survey ordering retrieval systems by how much of the post-search 'last mile' (reading, link-following, query refinement) the LLM takes over
 
 ## Lineage sources
 

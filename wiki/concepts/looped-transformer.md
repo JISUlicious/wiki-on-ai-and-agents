@@ -2,7 +2,7 @@
 title: Looped Transformer
 type: concept
 created: 2026-05-20
-updated: 2026-11-19
+updated: 2026-12-16
 sources:
   - universal-transformer-dehghani-2018.md
   - looped-transformers-programmable-computers-giannou-2023.md
@@ -14,6 +14,9 @@ sources:
   - cot-or-loop-xu-2025.md
   - loop-think-generalize-2026.md
   - parcae-scaling-laws-looped-2026.md
+  - learning-from-recurrence-looped-lm-chen-2026.md
+  - mini-frontier-lab-zhu-2026.md
+  - model-carving-transformer-topology-zheng-2026.md
 status: complete
 importance: high
 tags:
@@ -64,3 +67,6 @@ Surfaced via newsletter ingests; see [[index]].
 - [[recurrent-looped-transformer-zhang-2026]] — Recurrent Looped Transformer: decoder state carried across all tokens; a design report with no experiments (alphaXiv-only)
 - [[next-generation-llm-architectures-survey-teng-2026]] — treats looped and recurrent depth as one form of computation allocation (Sec. 13).
 - [[reasoning-generalization-survey-le-2026]] — surveys recurrent depth for out-of-distribution reasoning and flags state drift over extra iterations as the main limit.
+- [[learning-from-recurrence-looped-lm-chen-2026]] — Looped OLMo-2-1B retrofit: extra recurrence mostly reshuffles already-top tokens; depth-induced preferences can be distilled back
+- [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch
+- [[model-carving-transformer-topology-zheng-2026]] — Model Carving: learn sublayer gates and extra residual connections jointly with weights in one run, so the Transformer optimizes its own topology

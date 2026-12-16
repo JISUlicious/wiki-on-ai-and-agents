@@ -2,9 +2,11 @@
 title: Reasoning Effort (the `effort` parameter)
 type: concept
 created: 2026-06-03
-updated: 2026-10-10
+updated: 2026-12-16
 sources:
   - claude-effort-and-ultracode-docs-2026.md
+  - singularity-bench-agents-build-agents-zhou-2026.md
+  - shellbench-models-or-harness-koc-2026.md
 status: complete
 importance: high
 tags:
@@ -60,6 +62,8 @@ Effort decouples *capability dialing* from *prompt engineering*: instead of padd
 - [[using-claude-code-spending-your-effort-shihipar-2026]] — Shihipar: on Terminal-Bench 3.0, more effort buys verification and edge-case testing, not better approaches
 - [[claude-opus-5-5]] — Claude Opus 5.5 (Sep 2026): cheaper tokens and cache reads, default effort medium
 - [[claude-sonnet-5-5]] — Claude Sonnet 5.5 (2026-09-28): 1M context, same prices as Sonnet 5, stricter thinking semantics
+- [[singularity-bench-agents-build-agents-zhou-2026]] — Singularity-Bench: six open-ended agent-building tasks; Opus 5.5 + Claude Code reaches index 1.25 vs. human references; red-team of grader attacks
+- [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models
 
 ## Lineage sources
 

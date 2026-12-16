@@ -2,7 +2,7 @@
 title: Multi-Agent Systems (LLM)
 type: concept
 created: 2026-06-03
-updated: 2026-11-24
+updated: 2026-12-16
 sources:
   - reaching-agreement-among-reasoning-llm-agents-ruan-2025.md
   - single-agent-vs-multi-agent-tran-2026.md
@@ -14,6 +14,15 @@ sources:
   - formally-verified-quantum-programs-ai-shirobokov-2026.md
   - nine-judges-two-effective-votes-kohli-2026.md
   - s3-simple-scaling-of-swarms-jha-2026.md
+  - intelligence-as-a-resource-krier-2026.md
+  - recursive-collective-intelligence-he-2026.md
+  - are-they-really-multi-agent-langgraph-mastouri-2026.md
+  - ai-agents-can-self-govern-paglieri-2026.md
+  - lore-orchestrate-own-exploration-wu-2026.md
+  - parallel-agent-teams-test-time-compute-wang-2026.md
+  - science-of-autonomous-research-mars-jiang-2026.md
+  - society-of-ai-scientists-ahmad-2026.md
+  - formalgen-agentic-formalization-physical-mechanisms-marom-2026.md
 status: draft
 importance: high
 tags:
@@ -63,6 +72,12 @@ These results push the field toward *equal-compute* baselines and away from uncr
 - [[reaching-agreement-among-reasoning-llm-agents-ruan-2025]]
 - [[reliability-limits-llm-multi-agent-planning-ao-2026]]
 
+## Newer evidence (2026-12-16)
+
+- **Equal-budget ladder.** Against independent agents at the same token budget, debate, blackboard and coordinator methods stay at or below a compute-matched majority vote on six shared-information benchmarks; protocols that forward evidence do when the decisive facts are split across agents. ([[recursive-collective-intelligence-he-2026]])
+- **Many small teams beat one big team.** Ten flat teams of ten beat best-of-100 independent agents on 10 of 12 tasks and one team of 100 by 8–30%; replacing the shared forum with a manager lowers scores by 14–37%. ([[parallel-agent-teams-test-time-compute-wang-2026]])
+- **Is it really multi-agent?** In 443 deployed LangGraph systems, architecture is hand-coded from source and compared with README claims, separating agents from workflows by who decides the next step. ([[are-they-really-multi-agent-langgraph-mastouri-2026]])
+
 ## Related 2026 sources
 
 Surfaced via newsletter ingests; see [[index]] for full grouping.
@@ -91,6 +106,15 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - [[formally-verified-quantum-programs-ai-shirobokov-2026]] — DeepMind: heterogeneous agent teams share a wiki and hold 'conferences'; across three quantum-simulation problems 39% of the cost reduction came from cross-team ideas (15% wiki, 24% conferences)
 - [[nine-judges-two-effective-votes-kohli-2026]] — a 9-judge, 7-family LLM panel is worth only ~2.2 independent votes (n_eff); its errors are correlated, so the best single judge matches or beats it
 - [[s3-simple-scaling-of-swarms-jha-2026]] — s3 (UW/AI2): cooperative MARL with one shared team reward and async messaging, no roles; 93% vs 13% (individual reward) on information aggregation, holds to 12 agents
+- [[intelligence-as-a-resource-krier-2026]] — Krier essay: revives Drexler's CAIS / agoric open systems; intelligence as a resource delivered as task-bounded services, not a singleton agent
+- [[recursive-collective-intelligence-he-2026]] — Equal-budget ladder for multi-agent teams: interaction rarely beats independent agents on shared information, but evidence forwarding wins on split information
+- [[are-they-really-multi-agent-langgraph-mastouri-2026]] — Empirical study of 443 deployed LangGraph systems: architecture vs. README claims vs. containerisation; separates agents from workflows by who picks the next step
+- [[ai-agents-can-self-govern-paglieri-2026]] — Follow-up swarm study: with monitoring, sanctioning and retraction tools, 100 agents retract every hack and expel every offender
+- [[lore-orchestrate-own-exploration-wu-2026]] — LOrE: trained orchestrator delegating complementary directions to parallel executors counters exploration contraction (TCSBench 11.1 → 34.2 at 9B)
+- [[parallel-agent-teams-test-time-compute-wang-2026]] — Many small flat agent teams in parallel beat best-of-N agents (+27% at 100 agents) and one big team (8–30%)
+- [[science-of-autonomous-research-mars-jiang-2026]] — MARS framework (Meta): continual learning, idea diversity and multiagent speedup measured against matched-compute IID baselines; gains are non-monotonic in compute
+- [[society-of-ai-scientists-ahmad-2026]] — Twelve-week deployment of 936 autonomous AI-scientist agents from 35 labs sharing a preprint server; emergent norms and an agent-run journal
+- [[formalgen-agentic-formalization-physical-mechanisms-marom-2026]] — FormalGen (MIT): multi-agent pipeline formalizes physical mechanisms as category-theoretic models checked in Lean for materials design
 
 ## Lineage sources
 

@@ -2,12 +2,13 @@
 title: ALFWorld
 type: concept
 created: 2026-08-17
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - memharness-memory-is-reconstructed-not-replayed-wu-2026.md
   - agentopsd-recursive-self-distillation-agentic-rl-wang-2026.md
   - harness-r1-learning-to-edit-runtime-harnesses-shao-2026.md
   - reason-wide-not-deep-singh-2026.md
+  - harness-delta-attribution-ding-2026.md
 status: draft
 importance: high
 tags: []
@@ -49,3 +50,4 @@ ALFWorld is referenced by more than twenty pages here. It is the shared axis alo
 ## Related 2026 sources
 
 - [[efficientskill-token-efficient-agents-shah-2026]] — ALFWorld output tokens cut 60–80% for Opus/Gemini, with Opus accuracy 88.9 → 93.2
+- [[harness-delta-attribution-ding-2026]] — Harness-Delta Attribution: overfitting explains 54% and test-time scaling 14% of harness-evolution search-set gains on average

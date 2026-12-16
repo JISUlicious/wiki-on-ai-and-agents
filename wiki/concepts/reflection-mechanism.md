@@ -2,9 +2,10 @@
 title: Reflection Mechanism
 type: concept
 created: 2026-05-16
-updated: 2026-05-16
+updated: 2026-12-16
 sources:
   - generative-agents-park-2023.md
+  - reapo-react-agents-prompt-optimization-dumitrescu-2026.md
 status: draft
 importance: medium
 tags:
@@ -26,3 +27,4 @@ This is the [[memory-management]] *consolidate* operation in its canonical LLM f
 ## References
 
 - [[generative-agents-park-2023]]
+- [[reapo-react-agents-prompt-optimization-dumitrescu-2026]] — ReAPO: a single ReAct agent over an MCP toolset, refining one greedy prompt lineage, as a prompt optimizer vs. GEPA / MIPROv2

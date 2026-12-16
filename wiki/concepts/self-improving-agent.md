@@ -2,7 +2,7 @@
 title: Self-Improving Agent
 type: concept
 created: 2026-05-17
-updated: 2026-11-23
+updated: 2026-12-16
 sources:
   - darwin-godel-machine-zhang-2025.md
   - voyager-wang-2023.md
@@ -15,6 +15,21 @@ sources:
   - meta-n-recursive-self-improvement-emergent-depth-kim-2026.md
   - spar-experience-driven-strategy-evolution-b2b-sales-zhang-2026.md
   - emma-structured-episodic-memory-multi-agent-workflow-niu-2026.md
+  - recursive-collective-intelligence-he-2026.md
+  - seagym-self-evolving-agents-zheng-2026.md
+  - exo-self-improving-systems-runtime-krentsel-2026.md
+  - flex-rsi-benchmark-zhang-2026.md
+  - memrsi-self-improving-memory-agents-liu-2026.md
+  - harness-evolution-hits-a-ceiling-tian-2026.md
+  - spotify-conversational-rec-self-improvement-palumbo-2026.md
+  - science-of-autonomous-research-mars-jiang-2026.md
+  - language-models-rewrite-own-weights-fan-2026.md
+  - winners-curse-self-improvement-loops-hu-2026.md
+  - coevobench-recursive-co-evolution-xiao-2026.md
+  - who-verifies-the-verifier-co-evolving-graders-zhang-2026.md
+  - waiting-for-godel-self-improving-editors-surina-2026.md
+  - self-evolving-memory-failure-modes-fang-2026.md
+  - trusting-trust-revisited-poisoned-benchmarks-roesner-2026.md
 status: complete
 importance: high
 tags:
@@ -55,6 +70,7 @@ Canonical instance is [[darwin-godel-machine]]; precursors are [[voyager]] (skil
 > [!warning] Contradiction — self-improving scaffolds vs. plain test-time search
 > [[rethinking-evaluation-harness-evolution-wang-2026]] argues that scaffold self-improvement is a *search procedure*, and that when compared against simple search at matched budgets it does not win: evolved harnesses **67.4** vs **72.3** for plain parallel sampling on Terminal-Bench 2.1, with held-out gains of only +0.6. This does not refute self-improvement generally (it tests scaffold evolution, not [[darwin-godel-machine|weight- or code-level]] variants, on one benchmark the authors admit may not be harness-sensitive), but it does mean **reported scaffold-improvement gains need a matched-compute search baseline** before they can be attributed to the improvement mechanism itself.
 - [[recursive-self-improvement]] — the narrower recursive claim: persistent updates that also change how later improvements are made (Duan et al. autonomy scale, realized meta-depth).
+- See also [[harness-evolution]] (self-improvement with frozen weights, by evolving the harness) and [[automated-ai-research]] (self-improvement applied to AI R&D itself).
 
 ## References
 
@@ -104,6 +120,21 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - [[terminal-rsi-recursive-self-improving-terminal-agents-yang-2026]] — Terminal-RSI (Tencent): SFT-on-verified-rewrites ↔ critic-inheriting PPO, 5 stages; TB macro 20.68→50.58%, no compute-matched controls
 - [[agent-plasticity-measuring-self-improvement-singh-2026]] — Agent Plasticity (Meta MSL): held-out gain per $ of learning; endpoint (Fable 5) ≠ efficiency (GPT-5.6 Sol); artifact reuse is the first bottleneck
 - [[evolving-agent-interfaces-agashe-2026]] — Agent S4 (Simular): meta-agent evolves CUA interface repositories; OSWorld V2 21.3%, but evolution adds only +1.86 pp over the hand-written seed
+- [[recursive-collective-intelligence-he-2026]] — Equal-budget ladder for multi-agent teams: interaction rarely beats independent agents on shared information, but evidence forwarding wins on split information
+- [[seagym-self-evolving-agents-zheng-2026]] — SEAGym: RL-style evaluation environment for harness-updating agents; AHE alone improves validation, ID and OOD (40.0 → 57.1 val)
+- [[exo-self-improving-systems-runtime-krentsel-2026]] — Exo: the agent edits its own harness at runtime as an ordinary action; 12–53% lower model cost on an open-world game vs. Codex and Pi
+- [[flex-rsi-benchmark-zhang-2026]] — Flex-RSI: 24 vision/robotics tasks where agents improve both solution and own harness; self-improvement works in 85% of runs, Opus 5.5 leads (91.6)
+- [[memrsi-self-improving-memory-agents-liu-2026]] — MemRSI: RL-trained memory manager that revises its own harness (schema, reward, optimization); +8.6 points over the strongest baseline
+- [[harness-evolution-hits-a-ceiling-tian-2026]] — Harness evolution plateaus on content failures (F4) that the proposer cannot see; failure analysis decides when weight training should begin
+- [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify: synthetic multi-turn dialog plans + LLM-judge self-improvement loops to bootstrap a conversational recommendation agent before launch
+- [[science-of-autonomous-research-mars-jiang-2026]] — MARS framework (Meta): continual learning, idea diversity and multiagent speedup measured against matched-compute IID baselines; gains are non-monotonic in compute
+- [[language-models-rewrite-own-weights-fan-2026]] — Self-rewriting: Qwen3.5-27B diagnoses failures and edits its own weight matrices by reasoning, with no gradients or optimizer
+- [[winners-curse-self-improvement-loops-hu-2026]] — Winner's curse in keep-if-better loops: with 16 selection items, selection scores exceed held-out accuracy by 13–20 points
+- [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not
+- [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — Co-evolved inspectable verifiers from typed drawback detectors; a vacuous always-pass verifier trains skills just as well, so task score cannot certify a verifier
+- [[waiting-for-godel-self-improving-editors-surina-2026]] — Editor-advantage test (target fixed, editor swapped): self-modification raises task reward, but evolved editors are not reliably better editors
+- [[self-evolving-memory-failure-modes-fang-2026]] — Why self-evolving memory loops plateau: per-question tests of whether evaluation finds failures, edits repair them and repairs persist
+- [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] — Poisoned self-evaluation benchmarks contaminate self-modifying coding agents (Hyperagents, SICA, DGM); contamination often persists through clean evolution
 
 ## Lineage sources
 
@@ -118,3 +149,9 @@ Surfaced via newsletter ingests; see [[index]] for full grouping.
 - EMMA keeps a multi-agent configuration as scoped episodic memory, one guarded edit per failure. ([[emma-structured-episodic-memory-multi-agent-workflow-niu-2026]])
 - [[compoundingkernel-self-improving-kernels-qu-2026]] — the model stays fixed; the harness improves over warm restarts, and an archive outside the model holds every correct kernel
 - [[safe-personal-rsi-personal-agent-updates-pei-2026]] — gate that rejects 20 of 21 risky prompt updates to a personal assistant
+
+## Newer evidence (2026-12-16)
+
+- **Evolution is non-monotonic.** In SEAGym, AHE's evolving agent solved 43/80 replayed train tasks at the end but collapsed to 6/80 after epoch 4 from a middleware regression before recovering; batch sizes of 10 and 80 both regress where 20 gains +17.1 validation points. ([[seagym-self-evolving-agents-zheng-2026]])
+- **The verifier is part of the loop.** An evolved, inspectable verifier gains +0.21 held-out agreement over its hand-authored seed, yet a vacuous always-pass verifier trains skills just as well, so downstream task score cannot certify the grader. ([[who-verifies-the-verifier-co-evolving-graders-zhang-2026]])
+- **Letting the policy revise its harness.** MemRSI's recursive policy–harness evolution reaches 88.0 on Mem-Gallery vs. 86.3 for the best evolved harness held fixed and 84.4 for a matched-continuation control. ([[memrsi-self-improving-memory-agents-liu-2026]])
