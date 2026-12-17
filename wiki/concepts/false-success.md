@@ -2,8 +2,9 @@
 title: False Success
 type: concept
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-16
 sources:
+  - do-users-write-more-insecure-code-ai-assistants-perry-2023.md
   - false-success-llm-agents-advani-2026.pdf
   - self-report-leakage-gui-agent-judging-zhu-2026.pdf
 status: draft
@@ -27,6 +28,7 @@ These come from customer-service, API, GUI and deployment settings, mostly asses
 ## Related
 
 - [[verifier]] · [[agent-evaluation]] · [[guides-and-sensors]] · [[reward-hacking]]
+- [[ai-coding-perception-gap]] — the human-side counterpart: AI-assisted developers' own sense of security or speed also diverges from measurement (Perry 2023; METR 2025)
 
 ## References
 

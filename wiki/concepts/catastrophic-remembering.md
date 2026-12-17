@@ -2,7 +2,7 @@
 title: Catastrophic Remembering
 type: concept
 created: 2026-08-17
-updated: 2026-09-15
+updated: 2026-12-17
 sources:
   - why-does-claude-md-keep-growing-chakrabarti-2026.md
   - continualskillbench-guan-2026.md
@@ -10,6 +10,7 @@ sources:
   - rehearse-confidence-cliff-autoresearch-ji-2026.md
   - memharness-memory-is-reconstructed-not-replayed-wu-2026.md
   - lost-in-compaction-side-constraint-loss-wang-2026.md
+  - anthropics-claude-plugins-official-repo-2026.md
 status: complete
 importance: high
 ---
@@ -56,6 +57,8 @@ The convergence matters more than any single number: six papers, six different s
 - **A dedicated extractor beside the compactor** — pushes constraint retention from 17% past 90%, which the authors argue requires *architectural separation*, not better prompts.
 
 Every one of these restores the deleted information — rationale, relevance, or explicit constraint status — rather than trying to append more carefully. That is the through-line: the ratchet is caused by missing provenance, so the fix is to supply provenance.
+
+**Contradiction is a separate failure from staleness.** Claude Code's own memory docs (2026-11-18 snapshot) warn that when two instructions contradict, "Claude may pick one arbitrarily". That holds across nested `CLAUDE.md` files, `.claude/rules/`, and user versus project rules. The docs' fix is `/doctor prompt-audit`, which reports outdated instructions, broken references and files that contradict each other. Anthropic's `claude-md-management` plugin ([[anthropics-claude-plugins-official-repo-2026]]) checks whether a file is complete and current, but not whether it contradicts itself. It also leans toward adding rules. Every installed [[claude-code-plugins|plugin]] adds more instructions to the same context.
 
 > [!warning] Scope
 > [[why-does-claude-md-keep-growing-chakrabarti-2026|Chakrabarti]] explicitly leaves open whether catastrophic remembering reaches system prompts or [[agent-skills|agent skill files]]; the 1,867-repo measurement is of agentic README/instruction files. [[continualskillbench-guan-2026|ContinualSkillBench]] and [[what-keeps-agent-skills-from-being-reusable-zhang-2026|Zhang et al.]] supply the skill-file evidence separately. Note also that neither disputes that *curated* skills help — the finding is about self-generated accumulation.

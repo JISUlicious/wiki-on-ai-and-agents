@@ -2,7 +2,7 @@
 title: Agent Skills (Anthropic)
 type: concept
 created: 2026-05-16
-updated: 2026-11-24
+updated: 2026-12-17
 sources:
   - anthropic-agent-skills-2025.md
   - anthropic-engineering-skills-2025.md
@@ -11,6 +11,7 @@ sources:
   - agent-skills-survey-xu-2026.md
   - terminal-mac-govijr-github.md
   - skillsbench-li-2026.md
+  - anthropics-skills-repo-2026.md
 status: complete
 importance: high
 tags:
@@ -159,6 +160,7 @@ The convergence happened organically rather than via formal standardization, bec
 
 Surfaced via newsletter ingests; see [[index]] for full grouping.
 
+- [[anthropics-skills-repo-2026]] — the anthropics/skills repository on 2026-12-17: 19 example skills (including the docx/pdf/pptx/xlsx skills behind Claude's file creation and skill-creator), the spec and a template; about 209K stars. Skills are packaged for installation as [[claude-code-plugins]]
 - [[co-evolving-decision-and-skill-bank-agents-wu-2026]] — Co Evolving Decision and Skill Bank Agents (COS
 - [[from-skill-text-to-skill-structure-liang-2026]] — From Skill Text to Skill Structure The Scheduling
 - [[memento-skills-let-agents-design-agents-memento-team-2026]] — Memento Skills Let Agents Design Agents

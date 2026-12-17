@@ -2,8 +2,9 @@
 title: Cursor
 type: entity
 created: 2026-11-01
-updated: 2026-12-02
+updated: 2026-12-16
 sources:
+  - early-2025-ai-experienced-os-developer-productivity-becker-2025.md
   - cursor-early-changelog-archive.md
   - cursor-semantic-search-blog-2025.md
   - cursor-public-surface-study-2026-11-18.md
@@ -55,3 +56,7 @@ See [[agentic-search]], [[composer-2-technical-report-cursor-2026]] and [[cursor
 - The [[grok-bot|Grok Bot]] beta (2026-08-11) was offered to Cursor Pro, Pro+, Ultra and Teams subscribers alongside SuperGrok plans ([[introducing-grok-bot-xai-2026]]).
 - An unofficial reconstruction of the Grok Bot 0.18 macOS app credits the shipped app to Anysphere and uses Cursor as its default inference route (`sources/grok-bot-reconstructed-readme.md`).
 - The Grok Bot 1.0 page notes that **Cursor was renamed Grok Build on 2026-11-30** ([[grok-bot-1-0-xai-2026]]), under [[xai]]. The product description above predates the rename.
+
+## Measured productivity
+
+- METR's early-2025 RCT gave 16 experienced open-source developers Cursor Pro with Claude 3.5/3.7 Sonnet; AI-allowed tasks took 19% longer while developers believed they were 20% faster ([[early-2025-ai-experienced-os-developer-productivity-becker-2025]], [[ai-coding-perception-gap]]).

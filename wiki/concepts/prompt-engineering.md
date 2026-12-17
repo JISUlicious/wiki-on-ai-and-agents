@@ -2,11 +2,12 @@
 title: Prompt Engineering
 type: concept
 created: 2026-10-06
-updated: 2026-10-08
+updated: 2026-12-17
 sources:
   - pre-train-prompt-predict-liu-2021.md
   - effective-context-engineering-anthropic-2025.md
   - building-effective-agents-anthropic-2024.md
+  - anthropics-prompt-eng-interactive-tutorial-repo-2026.md
 status: complete
 importance: high
 ---
@@ -53,3 +54,4 @@ The agent-skills survey ([[agent-skills-survey-xu-2026]]) gives the progression 
 
 - [[prompt-engineering-weng-2023]] — Weng's practitioner survey (2023-03-15)
 - [[prompt-optimization]] — automated prompt optimization (APE → MIPROv2 → GEPA)
+- [[anthropics-prompt-eng-interactive-tutorial-repo-2026]] — Anthropic's 9-chapter interactive tutorial (2024, Claude 3 Haiku)

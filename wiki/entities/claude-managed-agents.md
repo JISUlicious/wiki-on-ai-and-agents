@@ -2,9 +2,11 @@
 title: Claude Managed Agents
 type: entity
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-17
 sources:
   - anthropic-knowledge-wiki-quickstart-2026.md
+  - anthropics-launch-your-agent-repo-2026.md
+  - anthropics-claude-quickstarts-repo-2026.md
 status: draft
 importance: medium
 tags:
@@ -45,6 +47,8 @@ developer: [[anthropic]]
 - [[claude-code]]: Anthropic's local harness. Its own dynamic workflows run on the user's machine, not in hosted sessions.
 - [[claude-duet]]: Anthropic's hosted always-on consumer agent, a separate product.
 - [[llm-wiki]], [[knowledge-wiki-quickstart-vs-llm-wiki]]
+- [[anthropics-launch-your-agent-repo-2026]]: a Claude Code skill that interviews a founder, scopes a v0, launches it on CMA, grades it and schedules it.
+- [[anthropics-claude-quickstarts-repo-2026]]: ten CMA example apps as of 2026-12-17 (daily brief, Sentry, Slack, Linear, MCP server, knowledge wiki and others).
 
 ## References
 

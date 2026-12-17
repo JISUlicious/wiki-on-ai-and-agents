@@ -2,7 +2,7 @@
 title: Claude Code
 type: entity
 created: 2026-05-14
-updated: 2026-12-16
+updated: 2026-12-17
 sources:
   - claude-code.md
   - comparison.md
@@ -19,6 +19,8 @@ sources:
   - singularity-bench-agents-build-agents-zhou-2026.md
   - computewise-gpu-waste-research-agents-pakhomov-2026.md
   - mini-frontier-lab-zhu-2026.md
+  - anthropics-claude-plugins-official-repo-2026.md
+  - anthropics-claude-code-playground-repo-2026.md
 family: agent-product
 parameters: "n/a (powered by Claude)"
 release_date: 2025-02-24
@@ -114,6 +116,7 @@ Anthropic's September 2026 [[anthropic-threat-intelligence-report-september-2026
 
 ## Related 2026 sources
 
+- [[claude-code-plugins]] — how plugins and marketplaces package skills, commands, subagents, hooks and MCP servers; Anthropic's public repositories as of 2026-12-17: [[anthropics-claude-plugins-official-repo-2026]], [[anthropics-knowledge-work-plugins-repo-2026]], [[anthropics-skills-repo-2026]], [[anthropics-claude-code-playground-repo-2026]] (mostly placeholders beyond three mods)
 - [[ai-native-sdlc]] — the lifecycle claim this tool anchors, and where the industry narrative meets the wiki's controlled measurements
 - [[flash-moe-ssd-expert-streaming-woods-2026]] — a 24-hour *autoresearch* build: ~90 propose-run-read experiments, generating the Objective-C and Metal for an SSD expert-streaming engine that runs a 397B MoE on a 48 GB laptop. Also a caution — the loop's claim that 2-bit was "indistinguishable from 4-bit" was not backed by a described evaluation, and the 2-bit build broke tool calling
 - **Plugin evals shipped** (product news, AI Agents Weekly 2026-09-12) — `claude plugin eval` runs a plugin's cases with and without the plugin; its use is documented on [[building-an-ai-native-sdlc-plugin]].

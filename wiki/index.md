@@ -7,7 +7,7 @@ updated: 2026-12-16
 
 # Wiki Index
 
-A catalog of all pages in this wiki, organized by category. The wiki currently covers 915 sources, 278 entities, 399 concepts, 13 comparisons, 32 queries.
+A catalog of all pages in this wiki, organized by category. The wiki currently covers 925 sources, 278 entities, 401 concepts, 13 comparisons, 32 queries.
 
 ## Entities
 
@@ -474,6 +474,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[quality-diversity]] — Search for many good, diverse solutions (MAP-Elites); the ancestor of the Darwin Gödel Machine's archive
 - [[universal-search]] — Levin's asymptotically optimal but hardwired program search; the predecessor of the Gödel machine's BIOPS
 - [[claude-code-mods]] — In-process plugin middleware for Claude Code (v2.1.287): rewrite or answer tool, prompt, turn, compaction and UI events; not sandboxed
+- [[claude-code-plugins]] — Packaging for Claude Code and Cowork extensions (skills, commands, subagents, hooks, MCP) via marketplaces; Anthropic's public marketplaces as of Dec 2026 (2026)
 - [[agentic-workflow-patterns]] — Workflows vs agents; routing, parallelization, orchestrator-workers, evaluator-optimizer (Anthropic 2024)
 - [[subagents]] — Context-isolated child agents; Claude Code custom subagents 2025-07-24
 - [[intelligent-agent]] — Classical (Russell & Norvig) agent: PEAS, environment types, five agent types
@@ -482,6 +483,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[deep-learning]] — Multi-layer neural networks; the post-2012 boom
 - [[large-language-model]] — LLM hub page and lineage anchors
 - [[recursive-self-improvement]] — loops where a system improves the thing that improves it; harness-side, weight-side and mixed variants (2026)
+- [[ai-coding-perception-gap]] — gap between how secure/fast AI-assisted developers think they are and what is measured (Perry 2023, METR 2025, Khalid 2026) (2026)
 - [[automated-ai-research]] — agents doing AI/ML research end to end: autoresearch loops, AI scientists, AI R&D benchmarks (Mini-Frontier-Lab, Singularity-Bench, CoEvoBench) (2026)
 - [[harness-evolution]] — loops that rewrite an agent's harness with weights fixed, and what their gains are made of: overfitting, winner's curse, noisy acceptance, poisoning (2026)
 - [[rl-environment-synthesis]] — generating verifiable RL environments/gyms automatically (AutoGym, VERA, SkillGym, AutoEnvScaling, …)
@@ -987,6 +989,20 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[context-engineering-lessons-manus-ji-2025]] — Lessons from building Manus (2025-07-18)
 - [[crewai-readme-2026]] — CrewAI README
 - [[autogpt-readme-2026]] — AutoGPT README
+
+### Anthropic GitHub repositories (2026-12-17)
+- [[anthropics-claude-code-playground-repo-2026]] — DevRel's "here is what we did" Claude Code setups; at `569c528` only three sample mods exist, the CLAUDE.md/hooks/settings folders are placeholders
+- [[anthropics-skills-repo-2026]] — 19 example Agent Skills (document skills, skill-creator), the spec and a template; ~209K stars
+- [[anthropics-claude-plugins-official-repo-2026]] — Anthropic's 43 own plugins and marketplace; claude-md-management audits CLAUDE.md for completeness and currency, not contradictions
+- [[anthropics-launch-your-agent-repo-2026]] — Claude Code skill: interview → v0 → launch on Managed Agents → grade → schedule
+- [[anthropics-knowledge-work-plugins-repo-2026]] — role plugins (sales, support, legal, finance, data …) for Cowork and Claude Code
+- [[anthropics-claude-quickstarts-repo-2026]] — 19 deployable starter apps; ten are Managed Agents apps
+- [[anthropics-prompt-eng-interactive-tutorial-repo-2026]] — Anthropic's 9-chapter prompt-engineering course (2024, Claude 3 Haiku)
+
+### AI coding perception gap (2026-12-16)
+- [[do-users-write-more-insecure-code-ai-assistants-perry-2023]] — Perry, Srivastava, Kumar, Boneh (Stanford): 47-person user study, Codex assistant users wrote less secure code on 4 of 5 tasks but believed it more secure (arXiv 2211.03622, CCS 2023)
+- [[early-2025-ai-experienced-os-developer-productivity-becker-2025]] — METR RCT: 16 OSS maintainers, 246 issues, Cursor + Claude 3.5/3.7; 19% slower with AI vs believed 20% faster; late-2025 follow-up inconclusive (arXiv 2507.09089, Jul 2025)
+- [[dont-trust-dont-verify-developer-security-attention-khalid-2026]] — Khalid et al. (Tufts): 100 developers judging fixed AI suggestions for C tasks; no secure/insecure discrimination, but confidence tracked security (arXiv 2609.21020, Sep 2026)
 
 ### Newsletter sweep 2026-12-16
 **Recursive self-improvement and harness evolution**

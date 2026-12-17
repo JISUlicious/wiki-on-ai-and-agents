@@ -2,7 +2,7 @@
 title: Claude Code Mods
 type: concept
 created: 2026-10-02
-updated: 2026-10-08
+updated: 2026-12-17
 sources:
   - getting-started-with-claude-code-mods-osmani-2026.md
   - claude-code-mods-gallery-2026.md
@@ -12,6 +12,7 @@ sources:
   - claude-code-mods-docs-events.md
   - claude-code-mods-repo-readme.md
   - claude-code-changelog-2026-10-06.md
+  - anthropics-claude-code-playground-repo-2026.md
 status: complete
 importance: high
 ---
@@ -111,3 +112,4 @@ The official comparison table:
 - [[claude-code-mods-docs-2026]]
 - [[getting-started-with-claude-code-mods-osmani-2026]]
 - [[claude-code-changelog-2026]]
+- [[anthropics-claude-code-playground-repo-2026]] — the three sample mods' home repository; mods are a kind of [[claude-code-plugins|plugin]]

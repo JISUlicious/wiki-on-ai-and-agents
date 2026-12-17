@@ -2,10 +2,25 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # Activity Log
+
+## [2026-12-17] ingest | Anthropic GitHub repositories — 7 sources
+
+The user asked to ingest the links from a Reddit post. Reddit was blocked, so the user pasted the post's list. The post itself is a list of repositories and is not filed as a source. Ingested README and directory-tree snapshots, plus the claude-md-management skill and rubric, for [[anthropics-claude-code-playground-repo-2026]], [[anthropics-skills-repo-2026]], [[anthropics-claude-plugins-official-repo-2026]], [[anthropics-launch-your-agent-repo-2026]], [[anthropics-knowledge-work-plugins-repo-2026]], [[anthropics-claude-quickstarts-repo-2026]] and [[anthropics-prompt-eng-interactive-tutorial-repo-2026]]. Created [[claude-code-plugins]].
+
+Three findings correct the post:
+- The playground's CLAUDE.md, hooks, settings and workflows folders are README placeholders at `569c528`.
+- claude-md-management checks completeness and currency, not contradictions.
+- The post's warning that contradicting instructions may be resolved arbitrarily is confirmed in the Claude Code memory docs (2026-11-18 snapshot), which point to `/doctor prompt-audit`.
+
+Pages updated: [[claude-code]], [[agent-skills]], [[claude-managed-agents]], [[prompt-engineering]], [[claude-code-mods]], [[catastrophic-remembering]].
+
+## [2026-12-16] ingest | AI coding perception gap — 3 sources
+
+Requested via the ai-agent lecture session, approved by the user. Ingested [[do-users-write-more-insecure-code-ai-assistants-perry-2023]] (CCS 2023 confirmed from the paper's ACM reference), [[early-2025-ai-experienced-os-developer-productivity-becker-2025]] (with METR's 2026-02-24 follow-up summarised from its blog) and [[dont-trust-dont-verify-developer-security-attention-khalid-2026]]. Created [[ai-coding-perception-gap]]. Khalid's calibrated-confidence finding partly cuts against Perry's overconfidence finding; both are recorded rather than reconciled. No 2024–2026 user study of developers directing coding agents end to end was found. Pages updated: [[false-success]], [[code-generation]], [[cursor]].
 
 ## [2026-12-16] ingest | Newsletter sweep 2026-12-16 — 48 sources
 
