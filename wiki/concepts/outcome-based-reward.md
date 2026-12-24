@@ -2,13 +2,14 @@
 title: Outcome-Based Reward
 type: concept
 created: 2026-07-28
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - swe-gym-pan-2024.md
   - memory-r1-yan-2025.md
   - why-is-ai-generated-language-so-hard-to-understand-clark-2026.md
   - pocketrl-rlvr-single-gpu-chung-2026.md
   - llms-memorize-own-hallucinations-atmakuru-2026.md
+  - decision-assistants-goel-2026.md
 status: draft
 importance: medium
 ---
@@ -67,3 +68,4 @@ The general caution in [[verifier]] applies with force here: prefer outcome rewa
 - [[post-training-information-seeking-survey-huang-2026]] — compares outcome rewards with intermediate credit assignment for multi-turn search.
 - [[pocketrl-rlvr-single-gpu-chung-2026]] — PocketRL: RLVR on a 7B model on one RTX 5090 via activation-fitted gradient compression and slimmer weight copies
 - [[llms-memorize-own-hallucinations-atmakuru-2026]] — Outcome-reward RL memorizes false facts in correct rollouts' reasoning: +4.83 recall points vs. +0.17 for held-out hallucinations
+- [[decision-assistants-goel-2026]] — extends outcome rewards to long-form text by grading a reader model's predictions against what really happened.

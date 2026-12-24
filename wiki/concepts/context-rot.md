@@ -2,7 +2,7 @@
 title: Context Rot
 type: concept
 created: 2026-10-06
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - lost-in-the-middle-liu-2023.md
   - effective-context-engineering-anthropic-2025.md
@@ -10,6 +10,7 @@ sources:
   - coding-agents-break-owner-rules-chaperone-harizam-2026.md
   - model-driven-context-management-devoto-2026.md
   - harnesses-compositional-generalizers-zhang-2026.md
+  - agensh-1-5-multi-agent-cost-performance-song-2026.md
 status: draft
 importance: medium
 ---
@@ -56,6 +57,10 @@ These are the [[context-engineering]] toolkit:
 - [[coding-agents-break-owner-rules-chaperone-harizam-2026]] — Coding agents break owner rules still in context: 32.8% (start of session) and 38.1% (AGENTS.md) vs. 1.7% when restated before the task
 - [[model-driven-context-management-devoto-2026]] — Model-driven compaction via a collapse() API: GPT-6.1 Sol OfficeQA 21% → 56% at 32K; some models show 'context anxiety' and compact too early
 - [[harnesses-compositional-generalizers-zhang-2026]] — Neurosymbolic RLM harnesses keep each LM call locally in-distribution and learn decompositions that transfer across length and domain
+
+## Related 2026 sources
+
+- [[agensh-1-5-multi-agent-cost-performance-song-2026]] — agents retire after finishing a claim and fresh ones replace them, because persistent agents stayed anchored to their first area.
 
 ## Lineage sources
 

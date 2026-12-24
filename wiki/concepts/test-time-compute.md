@@ -2,7 +2,7 @@
 title: Test-Time Compute
 type: concept
 created: 2026-06-19
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - sleep-time-compute-lin-2025.md
   - timetravelcontainer-live-forking-sandbox-guo-2026.md
@@ -12,6 +12,7 @@ sources:
   - learning-from-recurrence-looped-lm-chen-2026.md
   - science-of-autonomous-research-mars-jiang-2026.md
   - video-models-are-in-context-learners-hochlehnert-2026.md
+  - what-do-additional-agents-buy-luyten-2026.md
 status: draft
 importance: high
 tags:
@@ -44,6 +45,7 @@ Test-time compute is the strategy of spending more inference-time computation �
 - [[learning-from-recurrence-looped-lm-chen-2026]] — Looped OLMo-2-1B retrofit: extra recurrence mostly reshuffles already-top tokens; depth-induced preferences can be distilled back
 - [[science-of-autonomous-research-mars-jiang-2026]] — MARS framework (Meta): continual learning, idea diversity and multiagent speedup measured against matched-compute IID baselines; gains are non-monotonic in compute
 - [[video-models-are-in-context-learners-hochlehnert-2026]] — Video models (Gemini Omni 1.1, Seedance 2.5) use in-context input–output examples to lower error without weight updates: a 'GPT-3 moment'
+- [[what-do-additional-agents-buy-luyten-2026]] — on the newest models, continuing in one compacting context roughly matches spending the same budget on extra agents.
 
 ## Lineage sources
 

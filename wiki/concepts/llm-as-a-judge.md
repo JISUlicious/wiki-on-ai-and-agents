@@ -2,7 +2,7 @@
 title: LLM-as-a-Judge
 type: concept
 created: 2026-07-07
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - demystifying-evals-for-ai-agents-anthropic-2026.md
   - langsmith-evaluation-docs.md
@@ -14,6 +14,7 @@ sources:
   - spotify-conversational-rec-self-improvement-palumbo-2026.md
   - shelf-life-of-llm-findings-queen-2026.md
   - who-verifies-the-verifier-co-evolving-graders-zhang-2026.md
+  - concordia-island-psychology-generative-agents-cross-2026.md
 status: complete
 importance: high
 ---
@@ -107,6 +108,7 @@ Surfaced via newsletter ingests; see [[index]].
 - [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify: synthetic multi-turn dialog plans + LLM-judge self-improvement loops to bootstrap a conversational recommendation agent before launch
 - [[shelf-life-of-llm-findings-queen-2026]] — Re-test of 50 published LLM findings on 20 models: 44% expired, 34% weakened, 16% persist, 6% strengthened
 - [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — Co-evolved inspectable verifiers from typed drawback detectors; a vacuous always-pass verifier trains skills just as well, so task score cannot certify a verifier
+- [[concordia-island-psychology-generative-agents-cross-2026]] — evidence-first audit: each score must quote the logs or be withheld; one LLM judge, 10 agents per cell, no human agreement reported.
 
 ## Lineage sources
 

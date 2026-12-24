@@ -2,7 +2,7 @@
 title: Context Compaction
 type: concept
 created: 2026-10-29
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - context-language-models-shao-2026.md
   - autocompact-learning-when-to-compact-zhang-2026.md
@@ -20,6 +20,7 @@ sources:
   - lore-orchestrate-own-exploration-wu-2026.md
   - model-driven-context-management-devoto-2026.md
   - demystifying-autoresearch-harness-mlevolver-tam-2026.md
+  - activation-contexts-harness-model-co-design-ngom-2026.md
 status: draft
 importance: high
 tags:
@@ -81,3 +82,4 @@ Any edit to the prefix invalidates the [[kv-cache]] after it, so the surviving s
 - [[lore-orchestrate-own-exploration-wu-2026]] — LOrE: trained orchestrator delegating complementary directions to parallel executors counters exploration contraction (TCSBench 11.1 → 34.2 at 9B)
 - [[model-driven-context-management-devoto-2026]] — Model-driven compaction via a collapse() API: GPT-6.1 Sol OfficeQA 21% → 56% at 32K; some models show 'context anxiety' and compact too early
 - [[demystifying-autoresearch-harness-mlevolver-tam-2026]] — Autoresearch harness ablation: per-attempt context folding beats recency truncation; skill-library deletion adds most (+4.1%)
+- [[activation-contexts-harness-model-co-design-ngom-2026]] — compacting a 20k-token history into vectors takes 1.09 s vs 6.16 s for a text summary and saves about 3.5k continuation tokens, with similar solve rates (69.5% vs 70.5%).

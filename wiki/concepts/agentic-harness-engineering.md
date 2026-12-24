@@ -2,7 +2,7 @@
 title: Agentic Harness Engineering
 type: concept
 created: 2026-06-09
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - agentic-harness-engineering-lin-2026.md
   - code-as-agent-harness-ning-2026.md
@@ -40,6 +40,8 @@ sources:
   - waiting-for-godel-self-improving-editors-surina-2026.md
   - harnesses-compositional-generalizers-zhang-2026.md
   - shellbench-models-or-harness-koc-2026.md
+  - ps-harness-coding-agents-prompt-scientists-badhe-2026.md
+  - activation-contexts-harness-model-co-design-ngom-2026.md
 builds-on:
   - [[code-as-harness]]
   - [[self-improving-agent]]
@@ -171,6 +173,8 @@ Surfaced via newsletter ingests; see [[index]].
 - [[waiting-for-godel-self-improving-editors-surina-2026]] — Editor-advantage test (target fixed, editor swapped): self-modification raises task reward, but evolved editors are not reliably better editors
 - [[harnesses-compositional-generalizers-zhang-2026]] — Neurosymbolic RLM harnesses keep each LM call locally in-distribution and learn decompositions that transfer across length and domain
 - [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models
+- [[ps-harness-coding-agents-prompt-scientists-badhe-2026]] — budget, length and validation limits enforced by the environment stop a coding agent from copying training PII into prompts (PUPA zero-leakage at budget 250: 98% vs 78% unconstrained).
+- [[activation-contexts-harness-model-co-design-ngom-2026]] — gives the harness a second channel into a frozen model: trained vectors instead of text tokens.
 
 ## Lineage sources
 

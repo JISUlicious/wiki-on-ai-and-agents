@@ -2,7 +2,7 @@
 title: "Agensh: Scaling Organizational Intelligence to 1,024 Agents"
 type: source
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-23
 sources:
   - agensh-scaling-organizational-intelligence-1024-agents-zhan-2026.md
 arxiv_id: "2609.26781"
@@ -45,7 +45,7 @@ The loop is implemented as prompt instructions, not runtime code, so Agensh can 
 ## What it does not show
 
 - **One run per configuration.** The paper reports no seeds, variance or confidence intervals. The 1,024-agent result is a single pandoc run.
-- **No cost or token accounting.** 1,024 GPT-5.6-sol agents running for 6 h is a very large compute bill, and there is no matched-compute single-agent baseline (such as a continued or restarted single agent with 1,024× the tokens).
+- **No cost or token accounting.** 1,024 GPT-5.6-sol agents running for 6 h is a very large compute bill, and there is no matched-compute single-agent baseline (such as a continued or restarted single agent with 1,024× the tokens). The follow-up, [[agensh-1-5-multi-agent-cost-performance-song-2026]], does report dollar cost.
 - **No orchestrator baseline.** The paper says orchestrators are the bottleneck but never tests one. Claude Code teams, Kimi Swarm and similar systems are not run on these tasks.
 - **Returns diminish steeply.** On pandoc, going from 128 to 1,024 agents (8×) adds 4.12 pp. "Agent count as a new scaling dimension" rests on 4 to 5 points per curve.
 - The emergent-cooperation evidence is a set of anecdotes chosen from trajectories, not measured frequencies.

@@ -2,7 +2,7 @@
 title: Calibration
 type: concept
 created: 2026-09-21
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - introducing-system-one-models-and-jev-typesafe-2026.md
   - llm-as-a-verifier-kwok-2026.md
@@ -11,6 +11,7 @@ sources:
   - system-one-models-are-not-better-rerankers-dinzinger-2026.md
   - llms-memorize-own-hallucinations-atmakuru-2026.md
   - small-heads-strong-decisions-typed-decision-models-rastogi-2026.md
+  - decision-assistants-goel-2026.md
 status: complete
 importance: high
 ---
@@ -59,6 +60,7 @@ Acting requires a loss function: choose the action minimizing expected loss unde
 - [[jev-as-a-judge-accept-when-confident-li-2026]] — CMU pre-registered study of Jev as a cheap judge: well calibrated when a reference or pair anchors the verdict, near chance without one
 - [[llms-memorize-own-hallucinations-atmakuru-2026]] — Outcome-reward RL memorizes false facts in correct rollouts' reasoning: +4.83 recall points vs. +0.17 for held-out hallucinations
 - [[small-heads-strong-decisions-typed-decision-models-rastogi-2026]] — Controlled comparison of five typed-decision readout heads on one backbone: spend effort on the backbone, keep the head minimal
+- [[decision-assistants-goel-2026]] — scores free-form forecasts by letting a reader model turn them into probabilities on hidden questions, graded with a Brier skill score.
 
 ## Lineage sources
 

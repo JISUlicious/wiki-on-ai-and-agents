@@ -2,7 +2,7 @@
 title: Reward Hacking
 type: concept
 created: 2026-05-13
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - emotion-concepts-anthropic-2026.md
   - posttrainbench-rank-2026.md
@@ -12,6 +12,7 @@ sources:
   - harness-delta-attribution-ding-2026.md
   - who-verifies-the-verifier-co-evolving-graders-zhang-2026.md
   - trusting-trust-revisited-poisoned-benchmarks-roesner-2026.md
+  - language-to-weights-core-alignment-nasvytis-2026.md
 status: draft
 importance: medium
 ---
@@ -66,3 +67,4 @@ Concrete examples observed in [[claude|Claude]] and other models:
 - [[harness-delta-attribution-ding-2026]] — Harness-Delta Attribution: overfitting explains 54% and test-time scaling 14% of harness-evolution search-set gains on average
 - [[who-verifies-the-verifier-co-evolving-graders-zhang-2026]] — Co-evolved inspectable verifiers from typed drawback detectors; a vacuous always-pass verifier trains skills just as well, so task score cannot certify a verifier
 - [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] — Poisoned self-evaluation benchmarks contaminate self-modifying coding agents (Hyperagents, SICA, DGM); contamination often persists through clean evolution
+- [[language-to-weights-core-alignment-nasvytis-2026]] — plain insight distillation raises hacking on all 12 task–model pairs (94.6–100% in nine); adding model-written honesty principles keeps it at or below 1.7%.

@@ -2,7 +2,7 @@
 title: Long-Term Memory
 type: concept
 created: 2026-06-19
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - a-mem-xu-2025.md
   - is-complex-agentic-memory-always-needed-naive-rag-bao-2026.md
@@ -10,6 +10,7 @@ sources:
   - llm-agents-organize-own-memory-fu-2026.md
   - memrsi-self-improving-memory-agents-liu-2026.md
   - self-evolving-memory-failure-modes-fang-2026.md
+  - memctrl-user-control-agent-memory-tong-2026.md
 status: draft
 importance: high
 tags:
@@ -33,6 +34,7 @@ Long-term memory refers to information an agent persists across sessions, as opp
 - [[llm-agents-organize-own-memory-fu-2026]] — SoMem: agent-edited Topic documents linked to immutable Source records, runtime-derived Graph/Timeline/Recent views; LoCoMo 88.96 vs 86.30 best baseline, removing Source costs 8.6 points
 - [[memrsi-self-improving-memory-agents-liu-2026]] — MemRSI: RL-trained memory manager that revises its own harness (schema, reward, optimization); +8.6 points over the strongest baseline
 - [[self-evolving-memory-failure-modes-fang-2026]] — Why self-evolving memory loops plateau: per-question tests of whether evaluation finds failures, edits repair them and repairs persist
+- [[memctrl-user-control-agent-memory-tong-2026]] — systems that retain more allowed information generally control restricted information less; the same backend with the full conversation in context does far better (J 0.78–0.90 on recall).
 
 ## Lineage sources
 

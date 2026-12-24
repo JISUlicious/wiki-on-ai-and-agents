@@ -2,7 +2,7 @@
 title: Always-on agent
 type: concept
 created: 2026-12-02
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - claude-duet-anthropic-2026.md
   - claude-duet-safety-anthropic-2026.md
@@ -22,6 +22,7 @@ sources:
   - openclaw-automation-index-doc.md
   - hermes-automation-blueprints-doc.md
   - sage-interaction-omni-agentic-delegation-xu-2026.md
+  - real-time-interactive-omni-intelligence-shen-2026.md
 status: complete
 importance: high
 tags:
@@ -119,3 +120,7 @@ The open-source implementations make the loop explicit. The vendors describe onl
 - [[introducing-muse-meta-2026]]
 - [[always-on-agent-implementations]]
 - [[sage-interaction-omni-agentic-delegation-xu-2026]] — Sage-Interaction: full-duplex audio-video interaction model that emits listen/speak/delegate tokens and hands long tasks to a background agent
+
+## Related 2026 sources
+
+- [[real-time-interactive-omni-intelligence-shen-2026]] — favors a fast foreground loop with slower background reasoning and tools, checking late results against a versioned task state.

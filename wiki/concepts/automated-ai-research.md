@@ -2,7 +2,7 @@
 title: Automated AI Research
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - mini-frontier-lab-zhu-2026.md
   - singularity-bench-agents-build-agents-zhou-2026.md
@@ -22,6 +22,8 @@ sources:
   - claudini-autoresearch-adversarial-attacks-panfilov-2026.md
   - rehearse-confidence-cliff-autoresearch-ji-2026.md
   - agora-git-shared-memory-collective-autoresearch-zhang-2026.md
+  - claude-conjectures-anthropic-2026.md
+  - evidence-from-scaling-agents-anthropic-2026.md
 tags:
   - 2026
 status: draft
@@ -90,3 +92,8 @@ Two more points from these benchmarks:
 - [[mini-frontier-lab-zhu-2026]] · [[singularity-bench-agents-build-agents-zhou-2026]] · [[coevobench-recursive-co-evolution-xiao-2026]] · [[computewise-gpu-waste-research-agents-pakhomov-2026]]
 - [[science-of-autonomous-research-mars-jiang-2026]] · [[demystifying-autoresearch-harness-mlevolver-tam-2026]] · [[society-of-ai-scientists-ahmad-2026]] · [[autosim-programmatic-discovery-physical-dynamics-wilson-2026]] · [[pocketrl-rlvr-single-gpu-chung-2026]]
 - Earlier: [[posttrainbench-rank-2026]] · [[training-llm-agents-to-automate-post-training-rsi-dojo-gao-2026]] · [[frontis-ma1-ai4ai-recursive-self-improvement-yang-2026]] · [[agentic-scientist-orchestrating-coding-agents-lange-2026]] · [[training-ai-scientists-replicate-research-falck-2026]] · [[reprobridge-wang-2026]] · [[claudini-autoresearch-adversarial-attacks-panfilov-2026]] · [[rehearse-confidence-cliff-autoresearch-ji-2026]] · [[agora-git-shared-memory-collective-autoresearch-zhang-2026]]
+
+## Related 2026 sources
+
+- [[claude-conjectures-anthropic-2026]] — a propose, critique and reproduce agent loop applied to biology rather than AI research; no false-positive rate is reported.
+- [[evidence-from-scaling-agents-anthropic-2026]] — on a training-step speed-up test, one Opus 5.5 agent (about 1.9×) beat four Opus 5 agents (about 1.4×); vendor self-reported.

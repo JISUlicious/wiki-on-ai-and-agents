@@ -2,7 +2,7 @@
 title: LiveCodeBench
 type: concept
 created: 2026-09-29
-updated: 2026-09-29
+updated: 2026-12-23
 sources:
   - deepseek-r1-2025.md
   - swe-bench-live-zhang-2025.md
@@ -11,6 +11,7 @@ sources:
   - llms-know-when-they-know-cao-2026.md
   - quantization-hurts-reasoning-liu-2025.md
   - how-transparent-is-diffusiongemma-engels-2026.md
+  - budget-distribution-reinforcement-learning-li-2026.md
 status: draft
 importance: medium
 ---
@@ -33,3 +34,7 @@ importance: medium
 
 - Jain et al., "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code" (2024), [arXiv:2403.07974](https://arxiv.org/abs/2403.07974)
 - The wiki sources listed in frontmatter.
+
+## Related 2026 sources
+
+- [[budget-distribution-reinforcement-learning-li-2026]] — Qwen3.5-9B: a 1/2/5-attempt mixture gets 46.0% pass@1 and 64.9% pass@128; an 8/16/32 mixture gets 41.2% and 70.2%.

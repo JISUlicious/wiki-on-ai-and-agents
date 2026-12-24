@@ -2,7 +2,7 @@
 title: GRPO (Group Relative Policy Optimization)
 type: concept
 created: 2026-05-16
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - deepseekmath-shao-2024.pdf
   - memory-r1-yan-2025.md
@@ -12,6 +12,8 @@ sources:
   - pocketrl-rlvr-single-gpu-chung-2026.md
   - difficulty-aware-rl-hybrid-intelligence-zhang-2026.md
   - llms-memorize-own-hallucinations-atmakuru-2026.md
+  - language-to-weights-core-alignment-nasvytis-2026.md
+  - budget-distribution-reinforcement-learning-li-2026.md
 status: draft
 importance: medium
 ---
@@ -57,6 +59,8 @@ The original paper gives two reasons for dropping the critic. A value model is u
 - [[pocketrl-rlvr-single-gpu-chung-2026]] — PocketRL: RLVR on a 7B model on one RTX 5090 via activation-fitted gradient compression and slimmer weight copies
 - [[difficulty-aware-rl-hybrid-intelligence-zhang-2026]] — Difficulty-aware GRPO for a local Qwen3-4B orchestrator: expert help is rewarded on problems the local model can't solve
 - [[llms-memorize-own-hallucinations-atmakuru-2026]] — Outcome-reward RL memorizes false facts in correct rollouts' reasoning: +4.83 recall points vs. +0.17 for held-out hallucinations
+- [[language-to-weights-core-alignment-nasvytis-2026]] — at equal rollouts, insight distillation beats GRPO on 10 of 12 pairs; GRPO on an exploitable reward raises hacking in 10 of 12.
+- [[budget-distribution-reinforcement-learning-li-2026]] — GRPO raises pass@1 on all nine math model–benchmark pairs but ends below the base model at the largest sampling budget; a budget-based advantage weight avoids this in seven.
 
 ## Lineage sources
 

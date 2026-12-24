@@ -2,10 +2,24 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-12-17
+updated: 2026-12-23
 ---
 
 # Activity Log
+
+## [2026-12-23] ingest | Newsletter sweep 2026-12-23 — 16 sources
+
+Four new threads: nlpnews Top AI Papers (Dec 14–20), AI Agents Weekly (Dec 19, paywalled preview), alphaXiv digests (Dec 16, Dec 23). Ingested 12 arXiv papers, 2 alphaXiv-only papers and 2 Anthropic primary sources behind AI Agents Weekly headlines. The headline "Single agents match multi-agent systems" was matched to arXiv 2612.28759 by content, since the preview gives no link. Seven alphaXiv recommendations already had pages. Not ingested: alphaXiv's "Top 100 AI Papers in 2026" and Henry Atkins's post-training guide, whose body text was not in the fetched pages. Product headlines are on the state watchlist only.
+
+Pages created: [[ps-harness-coding-agents-prompt-scientists-badhe-2026]], [[anchoropt-runtime-optimization-agent-harnesses-sun-2026]], [[activation-contexts-harness-model-co-design-ngom-2026]], [[language-to-weights-core-alignment-nasvytis-2026]], [[concordia-island-psychology-generative-agents-cross-2026]], [[mind-and-moral-status-attribution-llms-metzgar-2026]], [[momainf-sandbox-infrastructure-embodied-agents-xu-2026]], [[real-time-interactive-omni-intelligence-shen-2026]], [[budget-distribution-reinforcement-learning-li-2026]], [[memctrl-user-control-agent-memory-tong-2026]], [[decision-assistants-goel-2026]], [[claude-conjectures-anthropic-2026]], [[agensh-1-5-multi-agent-cost-performance-song-2026]], [[more-agents-more-echo-huang-2026]], [[what-do-additional-agents-buy-luyten-2026]], [[evidence-from-scaling-agents-anthropic-2026]].
+
+Key takeaways:
+- Whether more agents help depends on what is held fixed; [[multi-agent]] now has a section on this.
+- Several newsletter claims needed correcting; see the "Newsletter vs paper" callouts. PS-Harness does not always match specialized optimizers, and AnchorOpt's 46.7% trails GEPA's 58.7% in the same table.
+
+Contradictions recorded: [[agensh-1-5-multi-agent-cost-performance-song-2026]] vs [[what-do-additional-agents-buy-luyten-2026]]; [[evidence-from-scaling-agents-anthropic-2026]] vs [[parallel-agent-teams-test-time-compute-wang-2026]].
+
+Backlinks added on 44 concept and entity pages, including [[multi-agent]], [[subagents]], [[grpo]], [[gepa]] and [[agent-evaluation]].
 
 ## [2026-12-17] ingest | Anthropic GitHub repositories — 7 sources
 

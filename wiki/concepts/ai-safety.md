@@ -2,7 +2,7 @@
 title: AI Safety
 type: concept
 created: 2026-09-29
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - darwin-godel-machine-zhang-2025.md
   - hyperagents-zhang-2026.md
@@ -12,6 +12,7 @@ sources:
   - intelligence-as-a-resource-krier-2026.md
   - ai-agents-can-self-govern-paglieri-2026.md
   - trusting-trust-revisited-poisoned-benchmarks-roesner-2026.md
+  - mind-and-moral-status-attribution-llms-metzgar-2026.md
 status: draft
 importance: medium
 ---
@@ -55,6 +56,7 @@ Both pages that link here are about [[self-improving-agent|self-improving agents
 - [[intelligence-as-a-resource-krier-2026]] — Krier essay: revives Drexler's CAIS / agoric open systems; intelligence as a resource delivered as task-bounded services, not a singleton agent
 - [[ai-agents-can-self-govern-paglieri-2026]] — Follow-up swarm study: with monitoring, sanctioning and retraction tools, 100 agents retract every hack and expel every offender
 - [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] — Poisoned self-evaluation benchmarks contaminate self-modifying coding agents (Hyperagents, SICA, DGM); contamination often persists through clean evolution
+- [[mind-and-moral-status-attribution-llms-metzgar-2026]] — models give robots the lowest moral-patient score (0.37) but themselves a high one (0.88).
 
 ## Newer evidence (2026-11-10 sweep)
 

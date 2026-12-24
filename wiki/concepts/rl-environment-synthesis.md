@@ -2,7 +2,7 @@
 title: RL Environment Synthesis
 type: concept
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-23
 sources:
   - autogym-blueprint-first-verifiable-agent-gyms-noronha-2026.md
   - vera-verifiable-environments-agentic-co-evolution-liu-2026.md
@@ -13,6 +13,7 @@ sources:
   - envharness-awakening-static-worlds-huang-2026.md
   - from-trainee-to-trainer-chen-2026.md
   - frognano-training-a-4b-coding-agent-via-online-task-synthesis-kim-2026.md
+  - momainf-sandbox-infrastructure-embodied-agents-xu-2026.md
 status: draft
 importance: high
 tags:
@@ -56,3 +57,7 @@ tags:
 
 - [[agentic-rl]] · [[harnessed-agentic-rl]] · [[verifier]] · [[agent-skills]] · [[swe-gym]] · [[recursive-self-improvement]] · [[self-improving-agent]]
 - [[llm-agent]]
+
+## Related 2026 sources
+
+- [[momainf-sandbox-infrastructure-embodied-agents-xu-2026]] — physical counterpart to software sandboxes: coding agents turn scene graphs into tasks scored by physical events.

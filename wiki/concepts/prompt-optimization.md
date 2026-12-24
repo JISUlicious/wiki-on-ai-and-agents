@@ -2,7 +2,7 @@
 title: Prompt Optimization (automatic)
 type: concept
 created: 2026-10-08
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - gepa-agrawal-2025.md
   - pre-train-prompt-predict-liu-2021.md
@@ -13,6 +13,7 @@ sources:
   - harness-delta-attribution-ding-2026.md
   - spotify-conversational-rec-self-improvement-palumbo-2026.md
   - winners-curse-self-improvement-loops-hu-2026.md
+  - ps-harness-coding-agents-prompt-scientists-badhe-2026.md
 status: draft
 importance: high
 ---
@@ -67,3 +68,4 @@ Using an algorithm, usually an LLM in a search loop, to **write and improve prom
 - [[harness-delta-attribution-ding-2026]] — Harness-Delta Attribution: overfitting explains 54% and test-time scaling 14% of harness-evolution search-set gains on average
 - [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify: synthetic multi-turn dialog plans + LLM-judge self-improvement loops to bootstrap a conversational recommendation agent before launch
 - [[winners-curse-self-improvement-loops-hu-2026]] — Winner's curse in keep-if-better loops: with 16 selection items, selection scores exceed held-out accuracy by 13–20 points
+- [[ps-harness-coding-agents-prompt-scientists-badhe-2026]] — at 50–500 evaluation calls, MIPROv2, TextGrad and GEPA overspend in at least 15 of 17 settings; a coding agent behind length, screening and validation gates never does, at similar average accuracy.

@@ -2,7 +2,7 @@
 title: AI for Science
 type: concept
 created: 2026-11-19
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - accelerating-scientific-research-gemini-real-world-schmidgall-2026.md
   - training-ai-scientists-replicate-research-falck-2026.md
@@ -11,6 +11,7 @@ sources:
   - science-of-autonomous-research-mars-jiang-2026.md
   - society-of-ai-scientists-ahmad-2026.md
   - formalgen-agentic-formalization-physical-mechanisms-marom-2026.md
+  - claude-conjectures-anthropic-2026.md
 status: draft
 importance: medium
 ---
@@ -39,3 +40,4 @@ Using LLMs and agents to do parts of research: reading literature, forming hypot
 - [[science-of-autonomous-research-mars-jiang-2026]] — MARS framework (Meta): continual learning, idea diversity and multiagent speedup measured against matched-compute IID baselines; gains are non-monotonic in compute
 - [[society-of-ai-scientists-ahmad-2026]] — Twelve-week deployment of 936 autonomous AI-scientist agents from 35 labs sharing a preprint server; emergent norms and an agent-run journal
 - [[formalgen-agentic-formalization-physical-mechanisms-marom-2026]] — FormalGen (MIT): multi-agent pipeline formalizes physical mechanisms as category-theoretic models checked in Lean for materials design
+- [[claude-conjectures-anthropic-2026]] — Claude agents searched public genomics data and Anthropic published several hundred biology leads for outside labs; only four have experimental evidence, preliminary and in-house.

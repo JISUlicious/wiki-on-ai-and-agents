@@ -2,7 +2,7 @@
 title: Recursive Self-Improvement
 type: concept
 created: 2026-10-29
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - last-ai-built-by-humans-recursive-self-improvement-duan-2026.md
   - harness-engineering-self-improvement-weng-2026.md
@@ -37,6 +37,7 @@ sources:
   - mini-frontier-lab-zhu-2026.md
   - waiting-for-godel-self-improving-editors-surina-2026.md
   - trusting-trust-revisited-poisoned-benchmarks-roesner-2026.md
+  - momainf-sandbox-infrastructure-embodied-agents-xu-2026.md
 status: draft
 importance: high
 tags:
@@ -122,3 +123,4 @@ The survey calls effective L5 (better successors under matched budgets and indep
 - [[mini-frontier-lab-zhu-2026]] — Mini-Frontier-Lab: 29 LLM R&D tasks on 8-GPU nodes; best Frontier rate is 3.4%, though five of seven agents built a working ~1–2B chat model from scratch
 - [[waiting-for-godel-self-improving-editors-surina-2026]] — Editor-advantage test (target fixed, editor swapped): self-modification raises task reward, but evolved editors are not reliably better editors
 - [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] — Poisoned self-evaluation benchmarks contaminate self-modifying coding agents (Hyperagents, SICA, DGM); contamination often persists through clean evolution
+- [[momainf-sandbox-infrastructure-embodied-agents-xu-2026]] — proposes freezing the policy, finding capability gaps and generating scenes for them; not yet run.

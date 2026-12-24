@@ -2,7 +2,7 @@
 title: GEPA (Genetic-Pareto prompt optimizer)
 type: concept
 created: 2026-10-08
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - gepa-agrawal-2025.md
   - adk-optimize-docs-2026.md
@@ -12,6 +12,8 @@ sources:
   - spotify-conversational-rec-self-improvement-palumbo-2026.md
   - winners-curse-self-improvement-loops-hu-2026.md
   - self-evolving-memory-failure-modes-fang-2026.md
+  - ps-harness-coding-agents-prompt-scientists-badhe-2026.md
+  - anchoropt-runtime-optimization-agent-harnesses-sun-2026.md
 status: complete
 importance: high
 ---
@@ -75,3 +77,8 @@ A **reflective, evolutionary prompt optimizer** for LLM systems and agents. It c
 - [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify: synthetic multi-turn dialog plans + LLM-judge self-improvement loops to bootstrap a conversational recommendation agent before launch
 - [[winners-curse-self-improvement-loops-hu-2026]] — Winner's curse in keep-if-better loops: with 16 selection items, selection scores exceed held-out accuracy by 13–20 points
 - [[self-evolving-memory-failure-modes-fang-2026]] — Why self-evolving memory loops plateau: per-question tests of whether evaluation finds failures, edits repair them and repairs persist
+
+## Related 2026 sources
+
+- [[ps-harness-coding-agents-prompt-scientists-badhe-2026]] — under tight budgets GEPA overspends in 15 of 17 settings and averages 268-word prompts, yet has a slightly higher mean score than PS-Harness (83.2 vs 82.5).
+- [[anchoropt-runtime-optimization-agent-harnesses-sun-2026]] — on BFCL with MiniMax, GEPA alone (58.7%) beats AnchorOpt's learned controllers (46.7%); combining them helps on two other hosts, one gain not significant and one from a single run.

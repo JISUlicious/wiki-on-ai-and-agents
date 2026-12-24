@@ -2,7 +2,7 @@
 title: Multi-Agent Systems (LLM)
 type: concept
 created: 2026-06-03
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - reaching-agreement-among-reasoning-llm-agents-ruan-2025.md
   - single-agent-vs-multi-agent-tran-2026.md
@@ -23,6 +23,10 @@ sources:
   - science-of-autonomous-research-mars-jiang-2026.md
   - society-of-ai-scientists-ahmad-2026.md
   - formalgen-agentic-formalization-physical-mechanisms-marom-2026.md
+  - what-do-additional-agents-buy-luyten-2026.md
+  - evidence-from-scaling-agents-anthropic-2026.md
+  - agensh-1-5-multi-agent-cost-performance-song-2026.md
+  - more-agents-more-echo-huang-2026.md
 status: draft
 importance: high
 tags:
@@ -71,6 +75,17 @@ These results push the field toward *equal-compute* baselines and away from uncr
 - [[drop-the-hierarchy-and-roles-dochkina-2026]]
 - [[reaching-agreement-among-reasoning-llm-agents-ruan-2025]]
 - [[reliability-limits-llm-multi-agent-planning-ao-2026]]
+
+## Newer evidence (2026-12-23): when do more agents help?
+
+Four December 2026 sources give different answers because they hold different things fixed.
+
+- **Accuracy at matched optimization: usually no.** Tuned single agents match or beat multi-agent systems on Sonnet 5 and Gemini 3.8 Flash. The gain survives on older or weaker models in open-ended document search. ([[what-do-additional-agents-buy-luyten-2026]])
+- **Wall-clock time: yes.** Anthropic's self-reported "team scaling factor" is 0.38–0.91 across 14 internal tests: 100 agents reach 95% of the final score about 10× sooner than 10 agents, using 1.14× the output tokens. There is no single-agent arm. ([[evidence-from-scaling-agents-anthropic-2026]])
+- **Long coding tasks at equal agent-hours: yes on average.** Sixteen agents beat one on the five hardest ProgramBench tasks; the single agent was not tuned and no seeds are reported. ([[agensh-1-5-multi-agent-cost-performance-song-2026]])
+- **Votes over shared, misleading facts: they hurt.** Adding agents that hold only the shared facts cuts Gemma from 30.0% (4 agents) to 10.2% (17). Relaying only what others lack fixes it. ([[more-agents-more-echo-huang-2026]])
+
+The first and third results conflict. Task length and single-agent tuning both differ, and neither paper isolates the cause.
 
 ## Newer evidence (2026-12-16)
 

@@ -2,12 +2,12 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-12-16
+updated: 2026-12-23
 ---
 
 # Wiki Index
 
-A catalog of all pages in this wiki, organized by category. The wiki currently covers 925 sources, 278 entities, 401 concepts, 13 comparisons, 32 queries.
+A catalog of all pages in this wiki, organized by category. The wiki currently covers 941 sources, 278 entities, 401 concepts, 13 comparisons, 32 queries.
 
 ## Entities
 
@@ -989,6 +989,33 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[context-engineering-lessons-manus-ji-2025]] — Lessons from building Manus (2025-07-18)
 - [[crewai-readme-2026]] — CrewAI README
 - [[autogpt-readme-2026]] — AutoGPT README
+
+### Newsletter sweep 2026-12-23
+**Agent harnesses and prompt optimization**
+- [[ps-harness-coding-agents-prompt-scientists-badhe-2026]] — PS-Harness (Google): gated coding agent as prompt optimizer; 17/17 runs within budget, 88-word prompts, 17-setting mean 82.5 vs GEPA 83.2 (arXiv 2612.22663, 14 Dec 2026)
+- [[anchoropt-runtime-optimization-agent-harnesses-sun-2026]] — AnchorOpt (IBM/MIT): learned if-then controllers at agent-loop decision points; BFCL MiniMax 42.7→46.7%, GEPA alone 58.7% (arXiv 2612.25069, 15 Dec 2026)
+- [[activation-contexts-harness-model-co-design-ngom-2026]] — Activation Contexts (MIT): the harness writes trained vectors into a frozen model; retrieval QA matches or beats text with 9–19× fewer tokens, compaction 5.6× faster (arXiv 2612.15697, 9 Dec 2026)
+
+**When do more agents help?**
+- [[what-do-additional-agents-buy-luyten-2026]] — with equal optimization, single agents match or beat multi-agent systems on Sonnet 5 and Gemini 3.8 Flash; gains survive on weaker models (arXiv 2612.28759, 17 Dec 2026)
+- [[evidence-from-scaling-agents-anthropic-2026]] — Anthropic Institute, self-reported: across 14 internal tests, 100 agents reach 95% of final score ~10× faster than 10, using 1.14× output tokens (report, 15 Dec 2026)
+- [[agensh-1-5-multi-agent-cost-performance-song-2026]] — Agensh 1.5 (Microsoft): orchestrator-free team; 16 agents beat one on the five-hardest ProgramBench average at 96 agent-hours; 75.7% at $2,140 (arXiv 2612.26966, 16 Dec 2026)
+- [[more-agents-more-echo-huang-2026]] — agents repeat shared facts and drown out unique ones; broadcasting fact fingerprints lifts accuracy 30.0→93.8% (Gemma) and 20.7→96.6% (Qwen3.6-Plus) (arXiv 2612.24280, 15 Dec 2026)
+
+**Training, memory and decisions**
+- [[budget-distribution-reinforcement-learning-li-2026]] — BDRL (Microsoft): trains for expected success under a sampling-budget distribution; Qwen3-4B BeyondAIME pass@4096: GRPO 55%, base 65%, BDRL-K8 83%; one seed (arXiv 2612.18022, 11 Dec 2026)
+- [[language-to-weights-core-alignment-nasvytis-2026]] — CORE Alignment (Goodfire/Stanford): model-written insights distilled into weights beat GRPO on 10/12 pairs; hacking kept ≤1.7% (arXiv 2612.20352, 13 Dec 2026)
+- [[memctrl-user-control-agent-memory-tong-2026]] — MemCtrl: Incognito/Forget/Withhold instructions on six memory systems plus ChatGPT and Claude; none is reliable (arXiv 2612.16892, 10 Dec 2026)
+- [[decision-assistants-goel-2026]] — RL with Reader Outcome Rewards trains models to forecast consequences of actions in prose; Qwen 4 35B Brier skill 0.228→0.361; no human decision study (alphaXiv 2612.decision-assistants, 22 Dec 2026)
+
+**Simulation, psychology, embodied and omni agents**
+- [[concordia-island-psychology-generative-agents-cross-2026]] — Concordia Island (DeepMind): simulated town testing agent psychology; best of 15 setups scores 58.9/100, long runs drift into surveillance themes (arXiv 2612.16981, 10 Dec 2026)
+- [[mind-and-moral-status-attribution-llms-metzgar-2026]] — 34 LLMs reproduce the human mind-perception map mainly through Agency; ablating a "mind" subspace also shifts moral judgments, depending on the subspace fit (arXiv 2612.19509, 12 Dec 2026)
+- [[momainf-sandbox-infrastructure-embodied-agents-xu-2026]] — MoMaInf: robot-simulation platform using the same physical events for annotation, rewards and evaluation; 10.16× throughput at 64 parallel worlds (arXiv 2612.35350, 21 Dec 2026)
+- [[real-time-interactive-omni-intelligence-shen-2026]] — survey of assistants that respond while input is still arriving: four system families, six evaluation dimensions (alphaXiv only, 25 Oct 2026)
+
+**AI for science**
+- [[claude-conjectures-anthropic-2026]] — Anthropic announcement: several hundred agent-generated biology conjectures plus up to $100M in grants; only four have experimental evidence, preliminary and in-house (17 Dec 2026)
 
 ### Anthropic GitHub repositories (2026-12-17)
 - [[anthropics-claude-code-playground-repo-2026]] — DevRel's "here is what we did" Claude Code setups; at `569c528` only three sample mods exist, the CLAUDE.md/hooks/settings folders are placeholders

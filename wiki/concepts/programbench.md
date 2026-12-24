@@ -2,13 +2,14 @@
 title: ProgramBench
 type: concept
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-23
 sources:
   - agensh-scaling-organizational-intelligence-1024-agents-zhan-2026.md
   - gitswarm-decentralized-compounding-inference-shah-2026.md
   - harness-of-harness-multi-day-autonomous-development-yan-2026.md
   - kimi-k3-moonshot-2026.md
   - mimo-v2-6-scaling-reinforcement-learning-self-improvement-xiaomi-2026.md
+  - agensh-1-5-multi-agent-cost-performance-song-2026.md
 status: draft
 importance: medium
 tags:
@@ -46,3 +47,7 @@ The spread itself is the lesson: frontier models score in the high 70s in Kimi K
 
 - [[agent-benchmark]] · [[multi-agent]] · [[agentic-harness-engineering]] · [[terminal-bench]] · [[swe-bench-verified]]
 - [[llm-agent]]
+
+## Related 2026 sources
+
+- [[agensh-1-5-multi-agent-cost-performance-song-2026]] — five hardest tasks, 16 agents for 6 h with Claude Opus 5.5: 75.7% at $2,140 per task (Agensh 1.0: 75.0% at $2,542). This adds the cost accounting missing from the 1.0 paper.

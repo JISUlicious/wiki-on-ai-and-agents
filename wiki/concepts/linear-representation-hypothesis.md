@@ -2,11 +2,12 @@
 title: Linear Representation Hypothesis
 type: concept
 created: 2026-05-14
-updated: 2026-05-14
+updated: 2026-12-23
 sources:
   - turner-activation-engineering-2023.md
   - representation-engineering-zou-2023.md
   - emotion-concepts-anthropic-2026.md
+  - mind-and-moral-status-attribution-llms-metzgar-2026.md
 status: complete
 importance: high
 ---
@@ -69,3 +70,7 @@ If concepts weren't linearly encoded, **the entire [[steering]] paradigm wouldn'
 
 > [!note] Substrate
 > The space in which these linear directions live is the [[residual-stream]], which is **basis-free** — meaning lives in directions, not coordinate axes.
+
+## Related 2026 sources
+
+- [[mind-and-moral-status-attribution-llms-metzgar-2026]] — "Think about {entity}" alone elicits human-like mind geometry in 29 of 34 models, carried mostly by the Agency axis.

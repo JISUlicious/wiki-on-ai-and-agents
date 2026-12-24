@@ -2,9 +2,10 @@
 title: Generative Agents
 type: concept
 created: 2026-05-16
-updated: 2026-10-06
+updated: 2026-12-23
 sources:
   - generative-agents-park-2023.md
+  - concordia-island-psychology-generative-agents-cross-2026.md
 status: complete
 importance: high
 tags:
@@ -51,6 +52,7 @@ The architecture has no compact, evict, or curate operations — the stream grow
 ## Related 2026 sources
 
 - [[verifiable-social-reasoning-llm-assistants-taubenfeld-2026]] — Google's Fuse: simulated hidden motives; one biased sentence from the user costs models 7.7 points vs 3.6 for humans
+- [[concordia-island-psychology-generative-agents-cross-2026]] — 100-agent town checked with psychometrics, a day-6 shock and log audits; the best of 15 setups scores 58.9/100, and questionnaires can look human-like while behavior collapses.
 
 ## Lineage sources
 

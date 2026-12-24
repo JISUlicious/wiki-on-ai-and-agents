@@ -2,12 +2,13 @@
 title: τ-Bench
 type: concept
 created: 2026-09-07
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - recuris-experiential-working-memory-evolution-yu-2026.md
   - skill-state-scalable-long-horizon-agent-skills-badhe-2026.md
   - spotify-conversational-rec-self-improvement-palumbo-2026.md
   - coevobench-recursive-co-evolution-xiao-2026.md
+  - anchoropt-runtime-optimization-agent-harnesses-sun-2026.md
 status: draft
 importance: medium
 tags: []
@@ -47,3 +48,4 @@ What distinguishes it from single-shot tool benchmarks is that **success is gate
 - [[salesforce-koa-enterprise-agentic-tool-use-salesforce-2026]] — Salesforce Koa: GRPO on environments built from agent configs; small gains, and its SFT checkpoint beats the RL release on 2 of 3
 - [[spotify-conversational-rec-self-improvement-palumbo-2026]] — Spotify: synthetic multi-turn dialog plans + LLM-judge self-improvement loops to bootstrap a conversational recommendation agent before launch
 - [[coevobench-recursive-co-evolution-xiao-2026]] — CoEvoBench: LLM researcher co-evolves a target agent's weights and harness in 24 h on 4 GPUs; harness edits help coding, training does not
+- [[anchoropt-runtime-optimization-agent-harnesses-sun-2026]] — one controller lifts Granite 4.1-30B's four-out-of-four airline success from 0 to 35% (20 tasks), while the same measure falls from 60% to 45% on MiniMax.

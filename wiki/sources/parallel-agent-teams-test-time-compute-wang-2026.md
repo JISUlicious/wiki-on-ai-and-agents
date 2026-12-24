@@ -2,7 +2,7 @@
 title: "Test-Time Compute Scales Better with Parallel Agent Teams"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - parallel-agent-teams-test-time-compute-wang-2026.md
 arxiv_id: "2611.09798"
@@ -43,6 +43,9 @@ Setup: 12 tasks from six benchmarks (EdgeBench, MLS-Bench, ExploitBench, KernelB
 
 > [!note] Contrast with LOrE
 > [[lore-orchestrate-own-exploration-wu-2026]] finds that a *trained* orchestrator improves exploration, while this paper finds that an *untrained* manager makes teams worse than a flat forum. The two differ in task type (proof search vs. verifier-scored optimization) and in whether the orchestrator is trained.
+
+> [!warning] Contradiction
+> [[evidence-from-scaling-agents-anthropic-2026]] reports no drop at 100 agents: its 100-agent teams finish level with smaller ones at equal agent-hours. Model, tasks and coordination method all differ, so the cause is open.
 
 ## Concepts & entities
 

@@ -2,9 +2,10 @@
 title: Functional Emotions
 type: concept
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-23
 sources:
   - emotion-concepts-anthropic-2026.md
+  - mind-and-moral-status-attribution-llms-metzgar-2026.md
 status: complete
 importance: high
 ---
@@ -71,3 +72,7 @@ This positions emotion-vector steering as a candidate **production safety interv
 - [[representation-engineering-zou-2023]] — methodological parent
 - [[contrastive-activation-addition-rimsky-2023]] — methodological cousin
 - [[steering]] — broader paradigm
+
+## Related 2026 sources
+
+- [[mind-and-moral-status-attribution-llms-metzgar-2026]] — complementary question: which other entities a model treats as able to feel, and how that predicts its moral ratings.

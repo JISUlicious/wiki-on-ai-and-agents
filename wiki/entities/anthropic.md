@@ -2,13 +2,15 @@
 title: Anthropic
 type: entity
 created: 2026-05-13
-updated: 2026-12-03
+updated: 2026-12-23
 sources:
   - gpt-3-brown-2020.md
   - anthropic-threat-intelligence-report-september-2026.md
   - claude-duet-anthropic-2026.md
   - claude-duet-safety-anthropic-2026.md
   - anthropic-knowledge-wiki-quickstart-2026.md
+  - claude-conjectures-anthropic-2026.md
+  - evidence-from-scaling-agents-anthropic-2026.md
 status: complete
 importance: high
 tags:
@@ -63,6 +65,8 @@ Anthropic publishes periodic reports on misuse of Claude: March 2025, August 202
 - [[claude-dev]] — claude.dev, Anthropic's developer blog; hub of the posts ingested from it
 - [[claude-opus-5-5]] — Claude Opus 5.5 (Sep 2026): cheaper tokens and cache reads, default effort medium
 - [[claude-sonnet-5-5]] — Claude Sonnet 5.5 (2026-09-28): 1M context, same prices as Sonnet 5, stricter thinking semantics
+- [[claude-conjectures-anthropic-2026]] — December 2026 catalog of agent-generated biology conjectures with a grant program of up to $100M.
+- [[evidence-from-scaling-agents-anthropic-2026]] — self-reported: about 43,000 agents running at once on its main internal platform vs about 5,300 employees (October 2026).
 
 ## Lineage sources
 

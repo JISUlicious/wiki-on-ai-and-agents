@@ -2,13 +2,14 @@
 title: Mechanistic Interpretability
 type: concept
 created: 2026-05-13
-updated: 2026-11-23
+updated: 2026-12-23
 sources:
   - emotion-concepts-anthropic-2026.md
   - neuron-explorer-lyramakesmusic-2026.md
   - zoom-in-circuits-olah-2020.md
   - feature-visualization-olah-2017.md
   - weight-space-programming-takehi-2026.md
+  - mind-and-moral-status-attribution-llms-metzgar-2026.md
 status: complete
 importance: high
 ---
@@ -84,3 +85,4 @@ Surfaced via newsletter ingests; see [[index]].
 - [[qwen-scope-sparse-features-development-tools-deng-2026]]: Qwen-Scope, an open SAE suite for Qwen3/3.5 framed as model-development tooling rather than post-hoc analysis
 - **Survey (Nov 2026):** [[understanding-ai-from-the-inside-mi-safety-barez-2026]] — five evaluation dimensions (attribution faithfulness, completeness, stability, causal validity, human interpretability), six research orientations, and the claim that MI's safety value is largely untested.
 - [[interpretable-weight-space-programming-mehta-2026]] — models interpretable by construction (hand-written weights) instead of explained after training
+- [[mind-and-moral-status-attribution-llms-metzgar-2026]] — ablating a 2-D "mind" subspace disrupts mind judgments more than controls in 10 of 34 models; no random-direction control.

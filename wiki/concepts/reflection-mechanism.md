@@ -2,10 +2,11 @@
 title: Reflection Mechanism
 type: concept
 created: 2026-05-16
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - generative-agents-park-2023.md
   - reapo-react-agents-prompt-optimization-dumitrescu-2026.md
+  - concordia-island-psychology-generative-agents-cross-2026.md
 status: draft
 importance: medium
 tags:
@@ -28,3 +29,7 @@ This is the [[memory-management]] *consolidate* operation in its canonical LLM f
 
 - [[generative-agents-park-2023]]
 - [[reapo-react-agents-prompt-optimization-dumitrescu-2026]] — ReAPO: a single ReAct agent over an MCP toolset, refining one greedy prompt lineage, as a prompt optimizer vs. GEPA / MIPROv2
+
+## Related 2026 sources
+
+- [[concordia-island-psychology-generative-agents-cross-2026]] — feeding appraisals and nightly journals back into memory sustains reactions to job loss, but also amplifies base-model fixations.

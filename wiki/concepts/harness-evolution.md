@@ -2,7 +2,7 @@
 title: Harness Evolution
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - exo-self-improving-systems-runtime-krentsel-2026.md
   - flex-rsi-benchmark-zhang-2026.md
@@ -20,6 +20,7 @@ sources:
   - hyperagents-zhang-2026.md
   - agentic-harness-engineering-lin-2026.md
   - harness-updating-is-not-harness-benefit-lin-2026.md
+  - anchoropt-runtime-optimization-agent-harnesses-sun-2026.md
 tags:
   - 2026
 status: draft
@@ -75,3 +76,7 @@ Two late-2026 studies suggest that much of what a harness adds is cost, not succ
 - [[exo-self-improving-systems-runtime-krentsel-2026]] · [[flex-rsi-benchmark-zhang-2026]] · [[seagym-self-evolving-agents-zheng-2026]] · [[harness-evolution-hits-a-ceiling-tian-2026]] · [[harness-delta-attribution-ding-2026]] · [[waiting-for-godel-self-improving-editors-surina-2026]]
 - [[memrsi-self-improving-memory-agents-liu-2026]] · [[trusting-trust-revisited-poisoned-benchmarks-roesner-2026]] · [[winners-curse-self-improvement-loops-hu-2026]] · [[self-evolving-memory-failure-modes-fang-2026]] · [[harnesstax-coding-agent-harness-cost-pan-2026]] · [[freehand-bitter-lesson-agent-harnesses-zeng-2026]]
 - Earlier: [[meta-harness-lee-2026]] · [[hyperagents-zhang-2026]] · [[agentic-harness-engineering-lin-2026]] · [[harness-updating-is-not-harness-benefit-lin-2026]]
+
+## Related 2026 sources
+
+- [[anchoropt-runtime-optimization-agent-harnesses-sun-2026]] — restricts harness search to small controllers at fixed loop points; it deployed changes on five of six BFCL hosts, against two for Self-Harness.

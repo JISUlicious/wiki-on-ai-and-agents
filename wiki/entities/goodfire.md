@@ -2,10 +2,11 @@
 title: Goodfire
 type: entity
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-23
 sources:
   - neuron-explorer-lyramakesmusic-2026.md
   - neuron-explorer-reactions-2026-10.md
+  - language-to-weights-core-alignment-nasvytis-2026.md
 tags:
   - org
 status: draft
@@ -28,3 +29,7 @@ Goodfire is an AI interpretability company. In this wiki it appears through two 
 ## References
 
 - [[neuron-explorer-lyramakesmusic-2026]]
+
+## Related 2026 sources
+
+- [[language-to-weights-core-alignment-nasvytis-2026]] — Goodfire and Stanford paper on models inspecting and editing what they learn before it reaches their weights.

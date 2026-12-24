@@ -2,7 +2,7 @@
 title: Agent Evaluation
 type: concept
 created: 2026-07-07
-updated: 2026-12-16
+updated: 2026-12-23
 sources:
   - demystifying-evals-for-ai-agents-anthropic-2026.md
   - agent-evaluation-readiness-checklist-langchain-2026.md
@@ -24,6 +24,8 @@ sources:
   - shelf-life-of-llm-findings-queen-2026.md
   - computewise-gpu-waste-research-agents-pakhomov-2026.md
   - shellbench-models-or-harness-koc-2026.md
+  - real-time-interactive-omni-intelligence-shen-2026.md
+  - what-do-additional-agents-buy-luyten-2026.md
 status: complete
 importance: high
 ---
@@ -198,6 +200,8 @@ Surfaced via newsletter ingests; see [[index]].
 - [[shelf-life-of-llm-findings-queen-2026]] — Re-test of 50 published LLM findings on 20 models: 44% expired, 34% weakened, 16% persist, 6% strengthened
 - [[computewise-gpu-waste-research-agents-pakhomov-2026]] — ComputeWise: research agents spend only 52% of held GPU time on needed work; one run in four takes ≥2× the reference schedule
 - [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models
+- [[real-time-interactive-omni-intelligence-shen-2026]] — separates response onset from useful-answer time; finds no benchmark combining overlap, mid-task correction, running tools and long sessions.
+- [[what-do-additional-agents-buy-luyten-2026]] — untuned single-agent baselines flatter multi-agent systems: tuning the single agent reversed a 5.8-point deficit on SWE-bench Lite (Gemini 3.8 Flash).
 
 ## Lineage sources
 
