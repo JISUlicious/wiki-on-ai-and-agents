@@ -32,7 +32,7 @@ authors:
   - [[hao-peng]]
   - [[heng-ji]]
   - "[[graham-neubig]]"
-first_author: Xingyao Wang
+first_author: [[xingyao-wang]]
 year: 2024
 introduces:
   - "[[openhands]]"

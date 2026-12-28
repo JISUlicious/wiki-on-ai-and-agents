@@ -8,7 +8,7 @@ sources:
 arxiv_id: "2605.26494"
 authors:
   - [[minimax]]
-first_author: MiniMax
+first_author: [[minimax]]
 year: 2026
 tags: [2026]
 status: complete

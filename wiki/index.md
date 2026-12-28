@@ -2,12 +2,12 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 # Wiki Index
 
-A catalog of all pages in this wiki, organized by category. The wiki currently covers 941 sources, 278 entities, 401 concepts, 13 comparisons, 32 queries.
+A catalog of all pages in this wiki, organized by category. The wiki currently covers 941 sources, 278 entities, 402 concepts, 13 comparisons, 32 queries.
 
 ## Entities
 
@@ -127,6 +127,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[drex]] — Nace.AI's open decision models (8B–35B-A3B, Max 27B); Max beats Jev on Decision Index (2026-11)
 
 ### Software, libraries, and hardware platforms
+- [[qwen-scope]] — Alibaba's open all-layer SAE suite for Qwen3/3.5 (14 groups, 7 backbones incl. MoE), May 2026
 - [[mflashkv]] — MiniMax's KV-on-SSD serving system for sparse attention (MIT; GPU-driven NVMe-over-RDMA I/O for CUDA SM90+ and Ascend 950)
 - [[claude-managed-agents]] — **entity (product)**: Anthropic's hosted agent platform (beta): agents, sessions, versioned memory stores, dynamic workflow runs, budgets
 - [[mlx]] — **entity (product)**: Apple's array framework; `load(lazy=True)` is the streaming hook; no upstream expert streaming; CUDA backend Linux-only
@@ -446,6 +447,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[strips]] — 1971 planning system (paper not read)
 - [[a2a]] — Google's agent-to-agent protocol (Apr 2025)
 - [[llm-agent]] — LLM in a perception-action loop with tools
+- [[coding-agent]] — LLM agent whose environment is a codebase: examples, and the evidence on interface, cost, over-editing and false completion claims
 - [[agent-three-layer-model]] — Three-layer model (L1 LLM capabilities / L2 agent architecture / L3 implementation)
 - [[mcp]] — Model Context Protocol (Anthropic 2024): agent ↔ tool/data standard
 - [[acp]] — Agent Client Protocol (Zed 2025): agent ↔ editor standard
@@ -757,7 +759,6 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[representation-engineering]] — RepE: top-down reading/writing of representations
 - [[inference-time-intervention]] — ITI: per-head intervention on truthful directions
 - [[sparse-autoencoder]] — Decomposes activations into sparse monosemantic features
-- [[qwen-scope]] — Alibaba's open all-layer SAE suite for Qwen3/3.5 (14 groups, 7 backbones incl. MoE), May 2026
 - [[polysemanticity]] — Single neuron responding to multiple unrelated features
 - [[superposition]] — Encoding more features than dimensions via interference
 - [[monosemanticity]] — Single neuron / feature with one consistent meaning

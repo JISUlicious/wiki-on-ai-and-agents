@@ -12,7 +12,7 @@ authors:
   - Tomasz Limisiewicz
   - Margaret Li
   - Mike Lewis
-  - Luke Zettlemoyer
+  - [[luke-zettlemoyer]]
   - Srinivasan Iyer
 year: 2026
 status: complete

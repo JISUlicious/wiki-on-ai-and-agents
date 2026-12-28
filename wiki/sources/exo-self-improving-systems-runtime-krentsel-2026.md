@@ -10,7 +10,7 @@ year: 2026
 authors:
   - Alexander Krentsel
   - Sylvia Ratnasamy
-  - Ion Stoica
+  - [[ion-stoica]]
   - Martin Casado
   - Ankur Goyal
 tags:

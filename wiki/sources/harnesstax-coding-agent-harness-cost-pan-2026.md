@@ -2,7 +2,7 @@
 title: "HarnessTax: How Much Does the Harness Matter for Coding Agents?"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-28
 sources:
   - harnesstax-coding-agent-harness-cost-pan-2026.md
 arxiv_id: "2612.05657"
@@ -12,11 +12,10 @@ authors:
   - Shuo Yang
   - Negar Arabzadeh
   - Wei-Lin Chiang
-  - Ion Stoica
+  - [[ion-stoica]]
   - Matei Zaharia
 tags:
   - 2026
-  - benchmark
 status: complete
 importance: high
 ---
@@ -57,6 +56,7 @@ The main finding: **for a fixed model, the harness barely changes the success ra
 - [[terminal-bench]], [[swe-bench]], [[agent-evaluation]] — benchmarks; harness choice is a hidden variable in agent evaluation.
 - [[claude-code]], [[codex-cli]], [[pi-mono]], [[cursor]] — harnesses compared.
 - [[uc-berkeley]], [[ion-stoica]] — affiliation and author.
+- [[benchmark]] — index of the benchmarks covered in this wiki.
 
 ## References
 

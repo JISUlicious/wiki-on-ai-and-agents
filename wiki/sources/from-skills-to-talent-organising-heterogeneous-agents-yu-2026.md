@@ -4,7 +4,7 @@ type: source
 created: 2026-06-03
 updated: 2026-06-03
 sources:
-  - from-skills-to-talent-organising-heterogeneous-agents-yu-2026.pdf
+  - from-skills-to-talent-organising-heterogeneous-agents-yu-2026.md
 arxiv_id: "2604.22446"
 authors:
   - Zhengxu Yu

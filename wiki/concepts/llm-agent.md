@@ -2,7 +2,7 @@
 title: LLM Agent
 type: concept
 created: 2026-05-13
-updated: 2026-12-16
+updated: 2026-12-28
 sources:
   - react-yao-2022.md
   - autosim-programmatic-discovery-physical-dynamics-wilson-2026.md
@@ -21,6 +21,8 @@ An **LLM agent** is a system in which a large language model is placed inside a 
 - **Iterative**: it operates over many LLM calls / actions, not a single prompt-response.
 - **Tool-augmented**: it can take actions via [[tool-use|external tools]] (search, code, APIs, file system, browser, robot).
 - **Self-directed**: it decides what to do next based on its own reasoning, not a hardcoded plan.
+
+When the environment is a codebase, the system is a [[coding-agent]].
 
 ## Canonical loop
 

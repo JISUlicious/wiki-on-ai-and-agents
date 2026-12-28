@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - introducing-operator-openai-2025.md
 authors:
-  - OpenAI
+  - [[openai]]
 year: 2025
 url: https://openai.com/index/introducing-operator/
 status: complete

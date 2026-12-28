@@ -9,7 +9,7 @@ arxiv_id: "2606.02800"
 authors:
   - [[nvidia]]
   - et al.
-first_author: NVIDIA
+first_author: [[nvidia]]
 year: 2026
 tags:
   - 2026

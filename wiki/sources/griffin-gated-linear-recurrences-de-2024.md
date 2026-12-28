@@ -15,7 +15,7 @@ authors:
   - Samuel L. Smith
   - Anushan Fernando
   - Aleksandar Botev
-  - Albert Gu
+  - [[albert-gu]]
   - Razvan Pascanu
   - Caglar Gulcehre
 introduces:

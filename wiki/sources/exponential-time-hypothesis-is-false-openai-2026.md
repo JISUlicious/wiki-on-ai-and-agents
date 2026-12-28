@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - exponential-time-hypothesis-is-false-openai-2026.md
 authors:
-  - OpenAI
+  - [[openai]]
 year: 2026
 status: complete
 importance: high

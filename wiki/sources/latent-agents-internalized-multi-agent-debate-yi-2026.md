@@ -4,7 +4,7 @@ type: source
 created: 2026-06-03
 updated: 2026-06-03
 sources:
-  - latent-agents-internalized-multi-agent-debate-yi-2026.pdf
+  - latent-agents-internalized-multi-agent-debate-yi-2026.md
 arxiv_id: "2604.24881"
 authors:
   - John Seon Keun Yi

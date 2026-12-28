@@ -2,7 +2,7 @@
 title: GUI Agent
 type: concept
 created: 2026-05-21
-updated: 2026-11-19
+updated: 2026-12-28
 sources:
   - ui-tars-2-wang-2025.md
 status: draft
@@ -22,3 +22,4 @@ Related: [[computer-use-agent]], [[ui-tars-2]], [[magma]], [[osworld]], [[vision
 ## References
 - [[ui-tars-2-wang-2025]]
 - [[magma-yang-2025]]
+- [[advances-in-agentic-computer-graphics-liu-2026]] — survey of 300+ papers on LLM/VLM agents that operate graphics tools (Blender, CAD, SVG, simulators) and revise from feedback

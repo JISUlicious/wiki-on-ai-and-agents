@@ -20,7 +20,7 @@ authors:
   - Eric P. Xing
   - Hao Zhang
   - Joseph E. Gonzalez
-  - Ion Stoica
+  - [[ion-stoica]]
 first_author: Lianmin Zheng
 introduces:
   - "[[llm-as-a-judge]]"

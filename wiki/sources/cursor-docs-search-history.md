@@ -9,7 +9,7 @@ sources:
   - cursor-docs-search-snapshot-2026-08-28.html
   - cursor-docs-search-snapshot-2026-09-21.html
 authors:
-  - Cursor
+  - [[cursor]]
 year: 2026
 url: https://cursor.com/docs/agent/tools/search
 status: complete

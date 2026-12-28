@@ -2,7 +2,7 @@
 title: "CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-28
 sources:
   - coevobench-recursive-co-evolution-xiao-2026.md
 arxiv_id: "2611.27116"
@@ -15,7 +15,6 @@ authors:
   - Xander Xu
 tags:
   - 2026
-  - benchmark
 status: complete
 importance: medium
 ---
@@ -48,6 +47,7 @@ Each run starts from a base model (Qwen3.5-9B-Base or MiniCPM5-2B-Base) plus an 
 - [[swe-bench-verified]], [[terminal-bench]], [[appworld]], [[tau-bench]] — evaluation domains.
 - [[gpt-6-astra]], [[qwen]] — researcher model; target model family.
 - [[alibaba]], [[zhejiang-university]], [[shanghai-jiao-tong-university]] — affiliations.
+- [[benchmark]] — index of the benchmarks covered in this wiki.
 
 ## References
 

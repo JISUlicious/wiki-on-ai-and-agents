@@ -2,7 +2,7 @@
 title: JEPA (Joint-Embedding Predictive Architecture)
 type: concept
 created: 2026-11-03
-updated: 2026-12-06
+updated: 2026-12-28
 sources:
   - platonic-representation-hypothesis-jepas-balestriero-2026.md
   - learn-from-your-own-latents-korchinski-2026.md
@@ -46,6 +46,7 @@ Both results come from the JEPA side of a debate with next-token prediction, and
 - [[world-model]] · [[latent-reasoning]] · [[platonic-representation-hypothesis]]
 - [[dinov2]]: self-distillation on crops of one image, which the 2026 paper classes as bad views.
 - [[clip]]: contrastive image–text training, the paired-data alternative.
+- [[jepa-for-generative-ai]]: filed answer on JEPA vs transformers and on using a JEPA encoder with an LLM.
 
 ## References
 

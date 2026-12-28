@@ -4,7 +4,7 @@ type: source
 created: 2026-06-03
 updated: 2026-06-03
 sources:
-  - agentic-world-modeling-foundations-capabilities-laws-chu-2026.pdf
+  - agentic-world-modeling-foundations-capabilities-laws-chu-2026.md
 arxiv_id: "2604.22748"
 authors:
   - Meng Chu

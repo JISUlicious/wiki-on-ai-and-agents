@@ -6,7 +6,7 @@ updated: 2026-11-19
 sources:
   - pi-coding-agent-zechner-2025.html
 authors:
-  - Mario Zechner
+  - [[mario-zechner]]
 year: 2025
 url: https://mariozechner.at/posts/2025-11-30-pi-coding-agent/
 tags:

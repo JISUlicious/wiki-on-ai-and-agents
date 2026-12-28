@@ -4,7 +4,7 @@ type: source
 created: 2026-06-03
 updated: 2026-06-03
 sources:
-  - recursive-multi-agent-systems-yang-2026.pdf
+  - recursive-multi-agent-systems-yang-2026.md
 arxiv_id: "2604.25917"
 authors:
   - Xiyuan Yang

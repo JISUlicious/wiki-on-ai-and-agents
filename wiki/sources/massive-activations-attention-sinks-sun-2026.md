@@ -9,7 +9,7 @@ arxiv_id: "2603.05498"
 authors:
   - Shangwen Sun
   - Alfredo Canziani
-  - Yann LeCun
+  - [[yann-lecun]]
   - Jiachen Zhu
 first_author: Shangwen Sun
 year: 2026

@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - vector-database-pinecone.md
 authors:
-  - Pinecone
+  - [[pinecone]]
 year: 2023
 url: https://www.pinecone.io/learn/vector-database/
 status: complete

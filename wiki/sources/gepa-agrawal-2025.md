@@ -24,7 +24,7 @@ authors:
   - "[[ion-stoica]]"
   - Dan Klein
   - Matei Zaharia
-  - Omar Khattab
+  - [[omar-khattab]]
 first_author: Lakshya A Agrawal
 introduces:
   - "[[gepa]]"

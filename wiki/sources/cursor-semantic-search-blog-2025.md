@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - cursor-semantic-search-blog-2025.md
 authors:
-  - Cursor
+  - [[cursor]]
 year: 2025
 url: https://cursor.com/blog/semsearch
 status: complete

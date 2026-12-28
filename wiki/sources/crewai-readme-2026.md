@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - crewai-readme-2026.md
 authors:
-  - CrewAI
+  - [[crewai]]
 year: 2026
 url: https://github.com/crewAIInc/crewAI
 status: complete

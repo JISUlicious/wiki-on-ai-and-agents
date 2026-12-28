@@ -7,7 +7,7 @@ sources:
   - drqa-chen-2017.pdf
 arxiv_id: "1704.00051"
 authors:
-  - Danqi Chen
+  - [[danqi-chen]]
   - Adam Fisch
   - Jason Weston
   - Antoine Bordes

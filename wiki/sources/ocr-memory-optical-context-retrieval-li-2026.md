@@ -4,7 +4,7 @@ type: source
 created: 2026-06-03
 updated: 2026-06-03
 sources:
-  - ocr-memory-optical-context-retrieval-li-2026.pdf
+  - ocr-memory-optical-context-retrieval-li-2026.md
 arxiv_id: "2604.26622"
 authors:
   - Jinze Li

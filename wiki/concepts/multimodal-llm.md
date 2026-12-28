@@ -2,7 +2,7 @@
 title: Multimodal LLM
 type: concept
 created: 2026-05-13
-updated: 2026-12-23
+updated: 2026-12-28
 sources:
   - gpt-4-openai-2023.md
   - vit-dosovitskiy-2020.md
@@ -48,3 +48,4 @@ This is the basic recipe behind LLaVA, MiniGPT-4, BLIP-2, and many open-source v
 - [[nemotron-3-5-embed-rerank-babakhin-2026]] — Nemotron 3.5 Embed/Rerank (NVIDIA): open 8B/1B multimodal, multilingual embedders and reranker on Ministral 3 with bidirectional attention
 - [[sage-interaction-omni-agentic-delegation-xu-2026]] — Sage-Interaction: full-duplex audio-video interaction model that emits listen/speak/delegate tokens and hands long tasks to a background agent
 - [[real-time-interactive-omni-intelligence-shen-2026]] — survey arguing that broad modality coverage does not make a model interactive; it also needs evolving state and output it can stop or revise.
+- [[jepa-for-generative-ai]] — filed query: a frozen JEPA encoder plus an open-weights LLM with LoRA, with the evidence and a minimal recipe

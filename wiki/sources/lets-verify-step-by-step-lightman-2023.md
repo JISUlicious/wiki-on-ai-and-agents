@@ -14,9 +14,9 @@ authors:
   - Harri Edwards
   - Bowen Baker
   - Teddy Lee
-  - Jan Leike
+  - [[jan-leike]]
   - John Schulman
-  - Ilya Sutskever
+  - [[ilya-sutskever]]
   - Karl Cobbe
 first_author: Hunter Lightman
 introduces:

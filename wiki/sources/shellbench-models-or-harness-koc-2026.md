@@ -2,7 +2,7 @@
 title: "ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-28
 sources:
   - shellbench-models-or-harness-koc-2026.md
 arxiv_id: "2611.32946"
@@ -17,7 +17,6 @@ authors:
   - et al.
 tags:
   - 2026
-  - benchmark
 status: complete
 importance: medium
 ---
@@ -52,6 +51,7 @@ Headline: across the full field, the model matters far more than the harness. Am
 - [[gaia]], [[osworld]], [[appworld]], [[tau-bench]] — related benchmarks.
 - [[openclaw]], [[hermes-agent]], [[pi-mono]], [[claude-code]], [[codex-cli]] — harnesses.
 - [[gpt-6-astra]], [[claude-opus-5-5]], [[claude-sonnet-5-5]], [[meta-muse]] — models and products cited (Muse Wonder models appear in the grid).
+- [[benchmark]] — index of the benchmarks covered in this wiki.
 
 ## References
 

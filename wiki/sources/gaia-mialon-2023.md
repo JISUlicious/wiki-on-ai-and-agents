@@ -11,7 +11,7 @@ authors:
   - Clémentine Fourrier
   - Craig Swift
   - Thomas Wolf
-  - Yann LeCun
+  - [[yann-lecun]]
   - Thomas Scialom
 first_author: Grégoire Mialon
 year: 2023

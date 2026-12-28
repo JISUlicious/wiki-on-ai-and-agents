@@ -15,7 +15,7 @@ authors:
   - Sunga Kim
   - Yusuf Afifi
   - Ian Wong
-  - Ion Stoica
+  - [[ion-stoica]]
   - Alvin Cheung
 year: 2026
 status: complete

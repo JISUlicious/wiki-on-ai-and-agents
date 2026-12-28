@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - cursor-fast-regex-search-2026.md
 authors:
-  - Cursor
+  - [[cursor]]
 year: 2026
 url: https://cursor.com/blog/fast-regex-search
 status: complete

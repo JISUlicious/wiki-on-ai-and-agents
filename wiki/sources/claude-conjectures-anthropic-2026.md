@@ -7,7 +7,7 @@ sources:
   - claude-conjectures-anthropic-2026.md
 year: 2026
 authors:
-  - Anthropic
+  - [[anthropic]]
 tags:
   - 2026
 status: complete

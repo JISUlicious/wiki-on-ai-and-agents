@@ -2,10 +2,26 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 # Activity Log
+
+## [2026-12-28] lint | Fixes from the 2026-12-24 health check
+
+Fixed 65 errors and 19 warnings.
+- **Errors:** created [[coding-agent]], which resolves 4 broken links; escaped 3 table pipes, which also repaired 2 ragged tables; moved [[qwen-scope]] to Entities in the index; linked 57 author fields to their entity pages.
+- **Warnings:** linked the 2 orphans ([[jepa-for-generative-ai]], [[advances-in-agentic-computer-graphics-liu-2026]]) from related concept pages; replaced the `benchmark` tag with a [[benchmark]] link on 10 source pages; corrected 7 source filenames from `.pdf` to `.md`.
+- **Left as is:** 2 "Hao Peng" author fields (identity not confirmed); 6 source pages whose raw file is missing; 48 pages with contradiction callouts; all suggestions.
+
+Pages created: [[coding-agent]]. Backlinks added: [[llm-agent]], [[code-generation]], [[jepa]], [[multimodal-llm]], [[code-as-policies]], [[gui-agent]], [[agent-computer-interface]].
+
+## [2026-12-24] lint | Wiki health check
+
+Found: 67 errors, 73 warnings, 4 suggestion groups across 1,668 pages. Fixes were applied on 2026-12-28; see the entry above.
+- **Errors:** 4 broken links (all to a missing `coding-agent` page); 3 unescaped table pipes in [[kg-rag-data-agent-survey-2026]] and [[singularity-bench-agents-build-agents-zhou-2026]] (these also cause the only 2 ragged tables); 1 entity indexed under Concepts ([[qwen-scope]]); 59 author fields given as plain text although a matching entity page exists (first counted as 65; 6 were already links and the check misread them; 2 are "Hao Peng", possibly a different person from [[hao-peng]]).
+- **Warnings:** 2 orphans ([[jepa-for-generative-ai]], [[advances-in-agentic-computer-graphics-liu-2026]]); 10 source pages tagged `benchmark`, which duplicates [[benchmark]]; 7 source pages naming a `.pdf` where the raw file is `.md`; 6 source pages whose raw file is not in `sources/`; 48 pages with contradiction callouts, mostly deliberate.
+- **Suggestions:** 451 draft pages, 137 single-source concepts, [[overview]] not updated since 2026-11-09, and about 6,100 unlinked name mentions (mostly common words such as "reasoning").
 
 ## [2026-12-23] ingest | Newsletter sweep 2026-12-23 — 16 sources
 

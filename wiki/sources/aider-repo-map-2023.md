@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - aider-repo-map-2023.md
 authors:
-  - Aider
+  - [[aider]]
 year: 2023
 url: https://aider.chat/2023/10/22/repomap.html
 status: complete

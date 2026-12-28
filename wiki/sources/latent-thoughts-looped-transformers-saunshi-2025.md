@@ -13,7 +13,7 @@ authors:
   - Zhiyuan Li
   - Sanjiv Kumar
   - Sashank Reddi
-first_author: Nikunj Saunshi
+first_author: [[nikunj-saunshi]]
 year: 2025
 introduces:
   - "[[looped-transformer]]"

@@ -8,7 +8,7 @@ sources:
 arxiv_id: "2307.08691"
 year: 2023
 authors:
-  - Tri Dao
+  - [[tri-dao]]
 tags:
   - 2023
   - paper

@@ -13,7 +13,7 @@ authors:
   - Jinlan Fu
   - Zhengbao Jiang
   - Hiroaki Hayashi
-  - Graham Neubig
+  - [[graham-neubig]]
 first_author: Pengfei Liu
 introduces:
   - "[[prompt-engineering]]"

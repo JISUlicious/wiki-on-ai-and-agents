@@ -2,7 +2,7 @@
 title: "MemCtrl: Do Users Have Control over Their Agent's Memory?"
 type: source
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-28
 sources:
   - memctrl-user-control-agent-memory-tong-2026.md
 arxiv_id: "2612.16892"
@@ -16,7 +16,6 @@ authors:
   - Reza Shokri
 tags:
   - 2026
-  - benchmark
 status: complete
 importance: medium
 ---
@@ -64,6 +63,7 @@ Six memory systems and two production chatbots are tested. **None follows all th
 - [[selective-forgetting-graph-based-memory-rusu-2026]] — forgetting chosen by the system to save space; MemCtrl tests forgetting requested by the user.
 - [[lifeval-personalized-agentic-consumer-tasks-yang-2026]] — the opposite failure: chatbots underuse facts from past chats that they are allowed to use.
 - [[ai-safety]] — privacy and user control; the authors cite the GDPR right to erasure.
+- [[benchmark]] — index of the benchmarks covered in this wiki.
 
 ## References
 

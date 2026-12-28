@@ -14,7 +14,7 @@ authors:
   - Ling Yang
   - Xiangru Tang
   - Jiaxuan You
-  - Heng Ji
+  - [[heng-ji]]
 year: 2026
 status: complete
 importance: medium

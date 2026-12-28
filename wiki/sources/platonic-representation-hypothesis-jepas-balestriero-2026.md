@@ -8,9 +8,9 @@ sources:
   - lejepa-balestriero-2025.md
 arxiv_id: "2610.39302"
 authors:
-  - Randall Balestriero
+  - [[randall-balestriero]]
   - [[yann-lecun]]
-first_author: Randall Balestriero
+first_author: [[randall-balestriero]]
 introduces:
   - [[platonic-representation-hypothesis]]
 year: 2026

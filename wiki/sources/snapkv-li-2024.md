@@ -17,8 +17,8 @@ authors:
   - Bharat Venkitesh
   - Acyr Locatelli
   - Hanchen Ye
-  - Tianle Cai
-  - Patrick Lewis
+  - [[tianle-cai]]
+  - [[patrick-lewis]]
   - Deming Chen
 introduces:
   - [[kv-cache-eviction]]

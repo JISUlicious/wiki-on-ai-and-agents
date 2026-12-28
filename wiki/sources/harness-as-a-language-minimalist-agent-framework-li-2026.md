@@ -14,7 +14,7 @@ authors:
   - Supriya Lall
   - Amitayush Thakur
   - Alex Zhang
-  - Omar Khattab
+  - [[omar-khattab]]
   - Jonathan Light
   - Armando Solar-Lezama
 year: 2026

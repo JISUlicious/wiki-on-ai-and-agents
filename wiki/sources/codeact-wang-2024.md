@@ -15,7 +15,7 @@ authors:
   - Yunzhu Li
   - [[hao-peng]]
   - [[heng-ji]]
-first_author: Xingyao Wang
+first_author: [[xingyao-wang]]
 year: 2024
 introduces:
   - "[[codeact]]"

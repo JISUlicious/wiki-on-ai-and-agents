@@ -10,7 +10,7 @@ authors:
   - Yoonho Lee
   - Roshen Nair
   - Qizheng Zhang
-  - Omar Khattab
+  - [[omar-khattab]]
   - [[kangwook-lee]]
   - [[chelsea-finn]]
 first_author: Yoonho Lee

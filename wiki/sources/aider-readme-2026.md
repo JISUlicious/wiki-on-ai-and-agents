@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - aider-readme-2026.md
 authors:
-  - Aider
+  - [[aider]]
 year: 2026
 url: https://github.com/Aider-AI/aider
 status: complete

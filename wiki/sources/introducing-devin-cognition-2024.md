@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - introducing-devin-cognition-2024.md
 authors:
-  - Cognition
+  - [[cognition]]
 year: 2024
 url: https://cognition.ai/blog/introducing-devin
 status: complete

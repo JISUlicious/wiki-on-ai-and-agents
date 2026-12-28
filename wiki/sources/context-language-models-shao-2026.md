@@ -18,7 +18,7 @@ authors:
   - Teng Xiao
   - Mike Lewis
   - Wen-tau Yih
-  - Luke Zettlemoyer
+  - [[luke-zettlemoyer]]
   - Pang Wei Koh
 year: 2026
 status: complete

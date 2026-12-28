@@ -13,7 +13,7 @@ authors:
   - Tengyu Ma
   - Xinyun Chen
   - Denny Zhou
-first_author: Tianle Cai
+first_author: [[tianle-cai]]
 year: 2023
 introduces:
   - "[[tool-creation]]"

@@ -7,7 +7,7 @@ sources:
   - cursor-early-changelog-archive.md
   - cursor-changelog-archive-2024-12.md
 authors:
-  - Cursor
+  - [[cursor]]
 year: 2024
 url: https://web.archive.org/web/2023/https://changelog.cursor.sh/
 status: complete

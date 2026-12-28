@@ -10,7 +10,7 @@ year: 2026
 authors:
   - Alex L. Zhang
   - Souradip Chakraborty
-  - Omar Khattab
+  - [[omar-khattab]]
 tags:
   - 2026
   - paper

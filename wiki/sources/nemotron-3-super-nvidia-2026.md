@@ -8,7 +8,7 @@ sources:
 arxiv_id: "2604.12374"
 authors:
   - [[nvidia]]
-first_author: NVIDIA
+first_author: [[nvidia]]
 year: 2026
 tags:
   - 2026

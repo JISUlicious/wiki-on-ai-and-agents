@@ -12,7 +12,7 @@ status: complete
 importance: high
 authors:
   - Jason Yosinski
-  - Jeff Clune
+  - [[jeff-clune]]
   - [[yoshua-bengio]]
   - Hod Lipson
 introduces:

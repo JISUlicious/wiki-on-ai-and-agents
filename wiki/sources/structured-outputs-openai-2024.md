@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - structured-outputs-openai-2024.md
 authors:
-  - OpenAI
+  - [[openai]]
 year: 2024
 url: https://openai.com/index/introducing-structured-outputs-in-the-api/
 status: complete

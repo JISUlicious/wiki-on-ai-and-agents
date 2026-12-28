@@ -10,7 +10,7 @@ authors:
   - [[james-evans]]
   - Benjamin Bratton
   - [[blaise-aguera-y-arcas]]
-first_author: James Evans
+first_author: [[james-evans]]
 year: 2026
 tags: [2026]
 status: complete

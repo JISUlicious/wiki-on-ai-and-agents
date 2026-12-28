@@ -9,7 +9,7 @@ arxiv_id: "2610.04976"
 authors:
   - Kaiyue Wen
   - Tengyu Ma
-  - Percy Liang
+  - [[percy-liang]]
 year: 2026
 status: complete
 importance: medium

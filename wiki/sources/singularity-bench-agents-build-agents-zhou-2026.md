@@ -2,7 +2,7 @@
 title: "Singularity-Bench: Can Agents Build Agents?"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-28
 sources:
   - singularity-bench-agents-build-agents-zhou-2026.md
 arxiv_id: "2611.16591"
@@ -17,7 +17,6 @@ authors:
   - et al. (incl. Ce Zhang, Bo Li, Beidi Chen)
 tags:
   - 2026
-  - benchmark
 status: complete
 importance: high
 ---
@@ -35,8 +34,8 @@ Existing benchmarks for automated AI R&D restrict the action space, use toy envi
 | Pre-training (open-ended nano-GPT) | 4× GB300, 12 h | OLMo 2 recipe in Megatron-LM | private-set perplexity |
 | Mid-training for RL | 4× GB300, 12 h | PRISM mixture | post-RL accuracy |
 | Multi-turn RL coding agent | 4× GB300, 12 h | Miles (Harbor RL recipe) | SWE-bench Verified resolve rate |
-| Serve GLM-5.3-Flash (320B, FP8) | 4× GB300, 12 h | [[sglang|SGLang]] | simulated USD per GPU-hour |
-| Coding-agent harness from scratch | 1× GB300, 6 h | [[claude-code|Claude Code]] | downstream task score |
+| Serve GLM-5.3-Flash (320B, FP8) | 4× GB300, 12 h | [[sglang\|SGLang]] | simulated USD per GPU-hour |
+| Coding-agent harness from scratch | 1× GB300, 6 h | [[claude-code\|Claude Code]] | downstream task score |
 | Serverless cluster for 28 models | 16× GB300, 4 h | NVIDIA Dynamo + KAI | SLO attainment |
 
 The **Singularity-Index** is the mean over the six tasks of the agent's score divided by the human reference's (inverted for perplexity). It is uncapped. A failed task counts as zero. An index of 1 means the agent matches the human references on average.
@@ -60,6 +59,7 @@ The **Singularity-Index** is the mean over the six tasks of the agent's score di
 - [[pre-training]], [[agentic-rl]], [[speculative-decoding]], [[tensor-parallelism]] — techniques the agents built.
 - [[reasoning-effort]], [[subagents]] — ablations.
 - [[claude-opus-5-5]], [[claude-code]], [[openai-codex]], [[sglang]], [[cmu]], [[nvidia]] — models, harnesses, references and affiliations.
+- [[benchmark]] — index of the benchmarks covered in this wiki.
 
 ## References
 

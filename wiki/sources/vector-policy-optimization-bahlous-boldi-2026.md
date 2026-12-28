@@ -9,7 +9,7 @@ arxiv_id: "2605.22817"
 authors:
   - Ryan Bahlous-Boldi
   - Idan Shenfeld
-  - Omar Khattab
+  - [[omar-khattab]]
   - Akarsh Kumar
   - Zhang-Wei Hong
   - Mehul Damani

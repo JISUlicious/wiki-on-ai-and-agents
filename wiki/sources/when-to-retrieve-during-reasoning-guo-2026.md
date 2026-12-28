@@ -4,7 +4,7 @@ type: source
 created: 2026-06-03
 updated: 2026-06-03
 sources:
-  - when-to-retrieve-during-reasoning-guo-2026.pdf
+  - when-to-retrieve-during-reasoning-guo-2026.md
 arxiv_id: "2604.26649"
 authors:
   - Dongxin Guo

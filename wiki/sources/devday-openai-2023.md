@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - devday-openai-2023.md
 authors:
-  - OpenAI
+  - [[openai]]
 year: 2023
 url: https://openai.com/index/new-models-and-developer-products-announced-at-devday/
 status: complete

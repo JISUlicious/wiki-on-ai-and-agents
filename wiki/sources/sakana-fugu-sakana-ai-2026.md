@@ -8,7 +8,7 @@ sources:
 arxiv_id: "2606.21228"
 authors:
   - Fugu Team (Sakana AI)
-first_author: Sakana AI
+first_author: [[sakana-ai]]
 year: 2026
 venue: arXiv (technical report)
 tags:

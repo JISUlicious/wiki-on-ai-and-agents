@@ -2,7 +2,7 @@
 title: "SEAGym: An Evaluation Environment for Self-Evolving LLM Agents"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-28
 sources:
   - seagym-self-evolving-agents-zheng-2026.md
 arxiv_id: "2606.17546"
@@ -15,7 +15,6 @@ authors:
   - Changshui Zhang
 tags:
   - 2026
-  - benchmark
 status: complete
 importance: medium
 ---
@@ -59,6 +58,7 @@ Schedule parameters (state reset, task reuse, batch size, update timing) cover s
 - [[continual-learning]] — forgetting and retention diagnostics carried over to agent-system learning.
 - [[agent-evaluation]], [[agent-benchmark]], [[terminal-bench]] — evaluation protocol and task source.
 - [[tsinghua-university]] — affiliation.
+- [[benchmark]] — index of the benchmarks covered in this wiki.
 
 ## References
 

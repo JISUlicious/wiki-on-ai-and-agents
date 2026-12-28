@@ -6,7 +6,7 @@ updated: 2026-11-01
 sources:
   - a2a-new-era-agent-interoperability-google-2025.md
 authors:
-  - Google
+  - [[google]]
 year: 2025
 url: https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/
 status: complete

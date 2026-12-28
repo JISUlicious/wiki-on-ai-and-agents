@@ -2,7 +2,7 @@
 title: "Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-28
 sources:
   - flex-rsi-benchmark-zhang-2026.md
 arxiv_id: "2611.08946"
@@ -14,7 +14,6 @@ authors:
   - et al. (Flex-RSI Team)
 tags:
   - 2026
-  - benchmark
 status: complete
 importance: high
 ---
@@ -51,6 +50,7 @@ Each round has two roles. The **executor** edits the task solution and runs expe
 - [[embodied-agent]], [[vision-language-action-model]] — robotics tasks.
 - [[outcome-based-reward]] — binary vs. graded feedback.
 - [[claude-opus-5-5]], [[claude-sonnet-5-5]], [[gpt-6-astra]], [[qwen3.8-flash-next]].
+- [[benchmark]] — index of the benchmarks covered in this wiki.
 
 ## References
 

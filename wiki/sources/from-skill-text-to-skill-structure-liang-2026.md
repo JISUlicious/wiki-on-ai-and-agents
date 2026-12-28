@@ -4,7 +4,7 @@ type: source
 created: 2026-06-03
 updated: 2026-06-03
 sources:
-  - from-skill-text-to-skill-structure-liang-2026.pdf
+  - from-skill-text-to-skill-structure-liang-2026.md
 arxiv_id: "2604.24026"
 authors:
   - Qiliang Liang

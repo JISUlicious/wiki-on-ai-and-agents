@@ -12,7 +12,7 @@ authors:
   - Ganesh Bikshandi
   - Ying Zhang
   - Vijay Thakkar
-  - Tri Dao
+  - [[tri-dao]]
 tags:
   - 2024
   - paper

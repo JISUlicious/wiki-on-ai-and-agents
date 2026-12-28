@@ -2,7 +2,7 @@
 title: "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents"
 type: source
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-28
 sources:
   - concordia-island-psychology-generative-agents-cross-2026.md
 arxiv_id: "2612.16981"
@@ -17,7 +17,6 @@ authors:
   - et al.
 tags:
   - 2026
-  - benchmark
 status: complete
 importance: medium
 ---
@@ -67,6 +66,7 @@ The main finding is that **these checks disagree**. Some model and scaffold comb
 - [[multi-agent]], [[agentopia-long-term-life-simulation-wang-2026]] — the latter runs 100 agents for 10 simulated years and trains on the result.
 - [[mind-viruses-papadopoulos-2026]] — another case where the themes agents converge on come largely from model priors.
 - [[gemma]], [[qwen]], [[deepmind]], [[university-of-toronto]].
+- [[benchmark]] — index of the benchmarks covered in this wiki.
 
 ## References
 

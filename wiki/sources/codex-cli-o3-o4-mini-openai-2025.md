@@ -7,7 +7,7 @@ sources:
   - codex-cli-o3-o4-mini-openai-2025.md
   - codex-readme-2026.md
 authors:
-  - OpenAI
+  - [[openai]]
 year: 2025
 url: https://openai.com/index/introducing-o3-and-o4-mini/
 status: complete

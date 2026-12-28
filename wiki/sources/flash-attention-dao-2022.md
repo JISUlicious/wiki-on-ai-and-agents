@@ -8,7 +8,7 @@ sources:
 arxiv_id: "2205.14135"
 year: 2022
 authors:
-  - Tri Dao
+  - [[tri-dao]]
   - Daniel Y. Fu
   - Stefano Ermon
   - Atri Rudra

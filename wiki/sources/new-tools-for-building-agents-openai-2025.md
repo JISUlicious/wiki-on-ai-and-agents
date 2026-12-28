@@ -8,7 +8,7 @@ sources:
   - openai-agents-python-readme-2026.md
   - openai-swarm-readme-2026.md
 authors:
-  - OpenAI
+  - [[openai]]
 year: 2025
 url: https://openai.com/index/new-tools-for-building-agents/
 status: complete

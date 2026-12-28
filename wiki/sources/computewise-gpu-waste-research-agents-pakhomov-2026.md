@@ -2,7 +2,7 @@
 title: "ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-28
 sources:
   - computewise-gpu-waste-research-agents-pakhomov-2026.md
 arxiv_id: "2611.31027"
@@ -15,7 +15,6 @@ authors:
   - Erik Nijkamp
 tags:
   - 2026
-  - benchmark
 status: complete
 importance: medium
 ---
@@ -47,6 +46,7 @@ Motivating example: asked which of nine optimizers to adopt, Claude Opus 5.5 tra
 - [[recursive-self-improvement]] — context: agents doing ML research autonomously.
 - [[agentic-harness-engineering]], [[plan-execute-verify-loop]] — plan-then-deterministic-dispatch harness design.
 - [[claude-opus-5-5]], [[claude-sonnet-5-5]], [[gpt-6-astra]], [[claude-code]], [[openai-codex]] — evaluated models and harnesses.
+- [[benchmark]] — index of the benchmarks covered in this wiki.
 
 ## References
 

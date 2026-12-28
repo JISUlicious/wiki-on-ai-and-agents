@@ -41,7 +41,7 @@ A literature survey compiled on **2026-12-08** for a design session ("pd-skills"
 
 | Case | Where KG, RAG or memory attaches |
 |---|---|
-| [[claude-code]] | Instruction and memory files, [[mcp]] servers, [[subagents]] and [[agent-skills|skills]] |
+| [[claude-code]] | Instruction and memory files, [[mcp]] servers, [[subagents]] and [[agent-skills\|skills]] |
 | Claude Agent SDK + Memory tool | Client-side `/memories` file operations, a working-memory tier ([[agent-harness-code-study-2026-11]]) |
 | Anthropic multi-agent research system | Lead agent saves its plan to memory. Parallel subagents search. A CitationAgent attributes sources. |
 | OpenAI Agents SDK | `FileSearchTool` (vector-store RAG), `HostedMCPTool`, agents callable as tools |

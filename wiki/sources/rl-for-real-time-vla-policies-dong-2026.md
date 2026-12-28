@@ -10,7 +10,7 @@ authors:
   - Perry Dong
   - Kuo-Han Hung
   - Dorsa Sadigh
-  - Chelsea Finn
+  - [[chelsea-finn]]
 year: 2026
 tags:
   - 2026

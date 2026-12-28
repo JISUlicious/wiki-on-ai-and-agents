@@ -11,7 +11,7 @@ authors:
   - Alexa R. Tartaglini
   - Zhengxuan Wu
   - Thaddäus Wiedemer
-  - Martin Wattenberg
+  - [[martin-wattenberg]]
   - Been Kim
   - Yuxuan Li
 year: 2026

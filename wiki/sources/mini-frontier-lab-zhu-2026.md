@@ -2,7 +2,7 @@
 title: "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-28
 sources:
   - mini-frontier-lab-zhu-2026.md
 arxiv_id: "2612.17333"
@@ -17,7 +17,6 @@ authors:
   - et al.
 tags:
   - 2026
-  - benchmark
 status: complete
 importance: high
 ---
@@ -51,6 +50,7 @@ Each task has a starting state, a held-out metric, constraints, and a hidden gra
 - [[speculative-decoding]], [[looped-transformer]], [[mixture-of-experts]] — example task topics.
 - [[vllm]], [[sglang]], [[claude-code]], [[claude-opus-5-5]], [[gpt-6-astra]] — stacks, harness, evaluated models.
 - [[fair]], [[meta]], [[tri-dao]], [[luke-zettlemoyer]] — affiliations and authors.
+- [[benchmark]] — index of the benchmarks covered in this wiki.
 
 ## References
 

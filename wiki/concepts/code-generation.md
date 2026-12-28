@@ -2,7 +2,7 @@
 title: Code Generation
 type: concept
 created: 2026-06-19
-updated: 2026-12-16
+updated: 2026-12-28
 sources:
   - do-users-write-more-insecure-code-ai-assistants-perry-2023.md
   - agentcoder-huang-2023.md
@@ -16,7 +16,7 @@ tags:
 
 # Code Generation
 
-Code generation is the task of producing source code from natural-language specifications or partial context. It ranges from completing single functions to resolving whole repository-level issues, and is commonly evaluated on benchmarks such as HumanEval and [[swe-bench]]. Agentic systems increasingly treat code generation as an iterative loop within a [[code-as-harness]] environment.
+Code generation is the task of producing source code from natural-language specifications or partial context. It ranges from completing single functions to resolving whole repository-level issues, and is commonly evaluated on benchmarks such as HumanEval and [[swe-bench]]. Agentic systems increasingly treat code generation as an iterative loop within a [[code-as-harness]] environment; see [[coding-agent]].
 
 ## References
 
