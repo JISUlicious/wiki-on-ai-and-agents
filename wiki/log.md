@@ -2,10 +2,23 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Activity Log
+
+## [2026-12-29] ingest | One-shot prompt claims — 8 sources
+
+Looked for the original prompts behind viral "built with one prompt" agent projects. Read the prompt in the creator's own repository or post for five cases. Saltline's wording is known only through a re-run repository, and no prompt was found for CRASHTERRA, Anthropic's C compiler or Cursor's browser. X and Reddit were not opened.
+
+Pages created: [[one-shot-prompt-claims]], [[claude-of-duty-repo-shumer-2026]], [[starfall-repo-luan-2026]], [[vibe-game-development-willison-2026]], [[design-desk-long-horizon-codex-choi-2026]], [[harness-design-long-running-apps-rajasekaran-2026]], [[fable52-fps-repro-wquguru-2026]], [[1shotbench-one-shot-prompt-reproducibility-li-2026]], [[asuka-bench-underspecified-intent-wang-2026]].
+
+Key takeaways:
+- Published prompts range from one sentence to 1,174 words. "One prompt" usually means one human message followed by long agent loops.
+- The same sentence cost $9 with a single agent and $200 with a harness, and only the second gave a working core feature.
+- In [[asuka-bench-underspecified-intent-wang-2026]], three rounds of feedback on a vague request beat one round on a full specification.
+
+Backlinks added: [[coding-agent]], [[ralph-loop]], [[ultracode]], [[ai-coding-perception-gap]], [[plan-execute-verify-loop]], [[prompt-engineering]], [[agentic-harness-engineering]], [[verifier]], [[agent-evaluation]], [[benchmark]], [[code-generation]].
 
 ## [2026-12-28] lint | Fixes from the 2026-12-24 health check
 

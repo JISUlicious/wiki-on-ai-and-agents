@@ -2,12 +2,12 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Wiki Index
 
-A catalog of all pages in this wiki, organized by category. The wiki currently covers 941 sources, 278 entities, 402 concepts, 13 comparisons, 32 queries.
+A catalog of all pages in this wiki, organized by category. The wiki currently covers 949 sources, 278 entities, 403 concepts, 13 comparisons, 32 queries.
 
 ## Entities
 
@@ -448,6 +448,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[a2a]] — Google's agent-to-agent protocol (Apr 2025)
 - [[llm-agent]] — LLM in a perception-action loop with tools
 - [[coding-agent]] — LLM agent whose environment is a codebase: examples, and the evidence on interface, cost, over-editing and false completion claims
+- [[one-shot-prompt-claims]] — What viral "built with one prompt" projects actually asked for: original prompts, hidden harness, time and cost
 - [[agent-three-layer-model]] — Three-layer model (L1 LLM capabilities / L2 agent architecture / L3 implementation)
 - [[mcp]] — Model Context Protocol (Anthropic 2024): agent ↔ tool/data standard
 - [[acp]] — Agent Client Protocol (Zed 2025): agent ↔ editor standard
@@ -990,6 +991,16 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[context-engineering-lessons-manus-ji-2025]] — Lessons from building Manus (2025-07-18)
 - [[crewai-readme-2026]] — CrewAI README
 - [[autogpt-readme-2026]] — AutoGPT README
+
+### One-shot prompt claims (2026-12-29)
+- [[claude-of-duty-repo-shumer-2026]] — Shumer: 149-word prompt behind a 55k-line browser shooter; critics scored it 5.05/10 (Jul 2026)
+- [[starfall-repo-luan-2026]] — Luan: Claude of Duty prompt remixed into a space strategy game, about $633 first run (Jul 2026)
+- [[vibe-game-development-willison-2026]] — Willison: four AI-built games with their prompts; only Tree Appreciator took one prompt (Oct 2026)
+- [[design-desk-long-horizon-codex-choi-2026]] — Choi (OpenAI): 25-hour Codex run from a 1,174-word specification, plan and runbook (Feb 2026)
+- [[harness-design-long-running-apps-rajasekaran-2026]] — Rajasekaran (Anthropic): planner–builder–evaluator harness; same sentence, $9 alone vs $200 (Mar 2026)
+- [[fable52-fps-repro-wquguru-2026]] — Re-run of the Saltline sentence with prompts, scripts and token accounts, $15.96 (Nov 2026)
+- [[1shotbench-one-shot-prompt-reproducibility-li-2026]] — Li et al. (Waterloo, CIKM 2026): same specification, eight models; outcomes agree, costs differ over 50×
+- [[asuka-bench-underspecified-intent-wang-2026]] — Wang et al.: 50 vague web-app tasks with up to three feedback rounds (Jun 2026)
 
 ### Newsletter sweep 2026-12-23
 **Agent harnesses and prompt optimization**

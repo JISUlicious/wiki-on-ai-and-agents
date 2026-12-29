@@ -2,7 +2,7 @@
 title: ultracode (Claude Code mode)
 type: concept
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-12-29
 sources:
   - claude-effort-and-ultracode-docs-2026.md
   - claude-code-dynamic-workflows-2026.md
@@ -43,6 +43,7 @@ See [[ultrawork]] for the community side.
 
 ## Related
 
+- [[one-shot-prompt-claims]] — the Claude of Duty prompt used this setting.
 - [[reasoning-effort]] — the `effort` taxonomy; ultracode sits on top of `xhigh`.
 - [[dynamic-workflows]] — what ultracode is licensed to spawn automatically.
 - [[claude-code]] — the host; [[claude-opus-4-8]] — the model whose `xhigh` underpins it.

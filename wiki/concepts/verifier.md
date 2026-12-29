@@ -2,7 +2,7 @@
 title: Verifier
 type: concept
 created: 2026-07-07
-updated: 2026-12-16
+updated: 2026-12-29
 sources:
   - swe-gym-pan-2024.md
   - verification-horizon-qwen-2026.md
@@ -104,6 +104,7 @@ Surfaced via newsletter ingests; see [[index]].
 ## Completion checks
 
 [[false-success]] pulls together evidence that transcript-reading judges are weak at catching false completion claims, and that seeing the agent's own report biases them. See [[harness-extension-and-goal-loop-axes]] for what this means for goal commands.
+- [[harness-design-long-running-apps-rajasekaran-2026]] — planner, builder and evaluator agents turn one sentence into an app; same prompt, $9 single agent vs $200 harness
 
 ## Lineage sources
 

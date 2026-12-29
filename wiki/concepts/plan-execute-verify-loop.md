@@ -2,7 +2,7 @@
 title: Plan-Execute-Verify Loop (PEV)
 type: concept
 created: 2026-09-29
-updated: 2026-12-16
+updated: 2026-12-29
 sources:
   - code-as-agent-harness-ning-2026.md
   - agentcoder-huang-2023.md
@@ -24,6 +24,7 @@ The **Plan-Execute-Verify (PEV) loop** is the control abstraction that the [[cod
 
 ## Related
 
+- [[design-desk-long-horizon-codex-choi-2026]] — a 25-hour Codex run with published plan and verification files.
 - [[code-as-harness]] · [[agentic-harness-engineering]] · [[agent-three-layer-model]] · [[planning]]
 - [[reflexion]] · [[self-reflection]] · [[react]] · [[agentcoder]] · [[verifier]] · [[guardrailing]]
 - [[program-of-thoughts]] · [[ralph-loop]]

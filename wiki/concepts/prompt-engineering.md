@@ -2,7 +2,7 @@
 title: Prompt Engineering
 type: concept
 created: 2026-10-06
-updated: 2026-12-17
+updated: 2026-12-29
 sources:
   - pre-train-prompt-predict-liu-2021.md
   - effective-context-engineering-anthropic-2025.md
@@ -43,6 +43,8 @@ The agent-skills survey ([[agent-skills-survey-xu-2026]]) gives the progression 
 ## Related
 
 [[in-context-learning]] · [[cloze-scoring]] · [[chain-of-thought-prompting]] · [[prompt-chaining]] · [[context-engineering]] · [[prompt-injection]], the adversarial counterpart.
+
+- [[one-shot-prompt-claims]] — original prompts behind viral one-prompt builds, compared.
 
 ## References
 

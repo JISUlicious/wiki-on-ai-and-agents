@@ -2,7 +2,7 @@
 title: Code Generation
 type: concept
 created: 2026-06-19
-updated: 2026-12-28
+updated: 2026-12-29
 sources:
   - do-users-write-more-insecure-code-ai-assistants-perry-2023.md
   - agentcoder-huang-2023.md
@@ -27,3 +27,4 @@ Code generation is the task of producing source code from natural-language speci
 - [[agentcoder-huang-2023]]
 - [[coding-agents-over-edit-delta-residue-goel-2026]] — Delta Residue Attribution: most extra agent-patch lines are tests/docs; ~11% of agent code units are unneeded, and 89% of those change behaviour
 - [[autosim-programmatic-discovery-physical-dynamics-wilson-2026]] — AutoSim (Sakana): coding agents search for complete executable simulation programs that reproduce physical measurements
+- [[asuka-bench-underspecified-intent-wang-2026]] — vague web-app requests over three feedback rounds: best setup 56.6% → 90.1%

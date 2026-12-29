@@ -2,7 +2,7 @@
 title: Ralph Loop
 type: concept
 created: 2026-09-29
-updated: 2026-11-02
+updated: 2026-12-29
 sources:
   - oh-my-claude-ultrawork-2026.md
   - ralph-wiggum-software-engineer-huntley-2025.html
@@ -24,6 +24,7 @@ A **Ralph loop** (after Ralph Wiggum) is the practice of running a coding agent 
 
 ## Related
 
+- [[one-shot-prompt-claims]] — published loop-until-done prompts and what they cost.
 - [[ultrawork]] · [[oh-my-claude]] · [[claude-code]] · [[dynamic-workflows]] · [[ultracode]]
 - [[multi-agent]] · [[code-as-harness]] · [[agentic-harness-engineering]] · [[plan-execute-verify-loop]]
 

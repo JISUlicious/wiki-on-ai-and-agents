@@ -2,7 +2,7 @@
 title: Agent Evaluation
 type: concept
 created: 2026-07-07
-updated: 2026-12-23
+updated: 2026-12-29
 sources:
   - demystifying-evals-for-ai-agents-anthropic-2026.md
   - agent-evaluation-readiness-checklist-langchain-2026.md
@@ -202,6 +202,8 @@ Surfaced via newsletter ingests; see [[index]].
 - [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models
 - [[real-time-interactive-omni-intelligence-shen-2026]] — separates response onset from useful-answer time; finds no benchmark combining overlap, mid-task correction, running tools and long sessions.
 - [[what-do-additional-agents-buy-luyten-2026]] — untuned single-agent baselines flatter multi-agent systems: tuning the single agent reversed a 5.8-point deficit on SWE-bench Lite (Gemini 3.8 Flash).
+- [[asuka-bench-underspecified-intent-wang-2026]] — vague web-app requests over three feedback rounds: best setup 56.6% → 90.1%
+- [[1shotbench-one-shot-prompt-reproducibility-li-2026]] — one specification, eight models: 22 of 24 runs passed every check, cost varied more than 50×
 
 ## Lineage sources
 

@@ -2,7 +2,7 @@
 title: AI Coding Perception Gap
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-29
 sources:
   - do-users-write-more-insecure-code-ai-assistants-perry-2023.md
   - early-2025-ai-experienced-os-developer-productivity-becker-2025.md
@@ -30,6 +30,7 @@ The **AI coding perception gap** is the difference between how well people *thin
 
 ## Related
 
+- [[one-shot-prompt-claims]] — the public-demo version of the gap: how a result is described vs what was run.
 - [[false-success]] · [[agent-evaluation]] · [[code-generation]] · [[coding-agent]]
 
 ## References

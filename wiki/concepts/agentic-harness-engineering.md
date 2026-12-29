@@ -2,7 +2,7 @@
 title: Agentic Harness Engineering
 type: concept
 created: 2026-06-09
-updated: 2026-12-23
+updated: 2026-12-29
 sources:
   - agentic-harness-engineering-lin-2026.md
   - code-as-agent-harness-ning-2026.md
@@ -175,6 +175,7 @@ Surfaced via newsletter ingests; see [[index]].
 - [[shellbench-models-or-harness-koc-2026]] — ShellBench: 100 everyday tasks, 84,600 attempts across 19 models and five harnesses; the model matters far more than the harness except among top models
 - [[ps-harness-coding-agents-prompt-scientists-badhe-2026]] — budget, length and validation limits enforced by the environment stop a coding agent from copying training PII into prompts (PUPA zero-leakage at budget 250: 98% vs 78% unconstrained).
 - [[activation-contexts-harness-model-co-design-ngom-2026]] — gives the harness a second channel into a frozen model: trained vectors instead of text tokens.
+- [[harness-design-long-running-apps-rajasekaran-2026]] — planner, builder and evaluator agents turn one sentence into an app; same prompt, $9 single agent vs $200 harness
 
 ## Lineage sources
 

@@ -2,7 +2,7 @@
 title: Coding Agent
 type: concept
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 sources:
   - swe-agent-yang-2024.md
   - harnesstax-coding-agent-harness-cost-pan-2026.md
@@ -35,6 +35,7 @@ A **coding agent** is an [[llm-agent|LLM agent]] whose environment is a codebase
 
 ## Related
 
+- [[one-shot-prompt-claims]] — what viral "built with one prompt" projects actually asked for, and what else went into them.
 - [[code-as-harness]] · [[agentic-harness-engineering]] · [[subagents]] · [[context-compaction]] · [[agent-evaluation]]
 - [[ai-coding-perception-gap]] — developers' own sense of speed and security with AI tools; its studies do not cover end-to-end agent use.
 
