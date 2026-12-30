@@ -2,7 +2,7 @@
 title: World Model
 type: concept
 created: 2026-06-19
-updated: 2026-12-16
+updated: 2026-12-30
 sources:
   - cosmos-3-omnimodal-world-models-for-physical-ai-nvidia-2026.md
   - latent-spatial-memory-for-video-world-models-wang-2026.md
@@ -14,6 +14,7 @@ sources:
   - v-jepa-2-1-mur-labadia-2026.md
   - levjepa-kuhn-2026.md
   - video-models-are-in-context-learners-hochlehnert-2026.md
+  - neural-deformable-optimizer-zhou-2026.md
 status: draft
 importance: medium
 tags:
@@ -68,6 +69,7 @@ Surfaced via newsletter ingests; see [[index]].
 
 - [[genie-4-new-generation-of-world-simulation-deepmind-2026]]: Genie 4 (DeepMind, Oct 2026), a real-time world model with native audio and Gemini in the loop. Announcement only, no numbers.
 - [[video-models-are-in-context-learners-hochlehnert-2026]] — Video models (Gemini Omni 1.1, Seedance 2.5) use in-context input–output examples to lower error without weight updates: a 'GPT-3 moment'
+- [[neural-deformable-optimizer-zhou-2026]] — the opposite division of labour: the physics stays explicit and a [[learned-optimizer]] learns only how to solve it
 
 ## Lineage sources
 

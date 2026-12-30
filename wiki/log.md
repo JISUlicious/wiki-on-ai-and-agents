@@ -2,10 +2,23 @@
 title: Activity Log
 type: log
 created: 2026-05-12
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Activity Log
+
+## [2026-12-30] ingest | Neural Deformable Optimizer
+
+Ingested `sources/neural-deformable-optimizer-zhou-2026.pdf` (arXiv 2612.31513, v2).
+
+Pages created: [[neural-deformable-optimizer-zhou-2026]], [[learned-optimizer]]. Pages updated: [[nvidia]], [[world-model]], [[meta-learning]], [[embodied-agent]].
+
+Key takeaways:
+- NeDO keeps the classical solver loop for cloth and learns only the update step, so accuracy grows with iterations and a penetration filter can run after each one.
+- The authors find that the trained network behaves like preconditioned conjugate gradient, although it sees only gradients and history.
+- The real-time result (65 FPS, 5 iterations) is for the calmer scene; breakdancing diverges at 5 iterations and needs 20.
+
+No contradictions with existing pages. [[overview]] unchanged: computer graphics is at the edge of the wiki's scope.
 
 ## [2026-12-29] ingest | One-shot prompt claims — 8 sources
 

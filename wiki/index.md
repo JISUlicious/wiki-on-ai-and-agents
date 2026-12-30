@@ -2,12 +2,12 @@
 title: Wiki Index
 type: index
 created: 2026-05-12
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Wiki Index
 
-A catalog of all pages in this wiki, organized by category. The wiki currently covers 949 sources, 278 entities, 403 concepts, 13 comparisons, 32 queries.
+A catalog of all pages in this wiki, organized by category. The wiki currently covers 950 sources, 278 entities, 404 concepts, 13 comparisons, 32 queries.
 
 ## Entities
 
@@ -371,6 +371,7 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 ### Training paradigms
 - [[pre-training]] — Self-supervised training on large corpora
 - [[backpropagation]] — The exact-gradient credit-assignment algorithm behind all modern deep learning
+- [[learned-optimizer]] — Keep the solver loop, learn the update rule; accuracy scales with iterations, unlike one-shot surrogates
 - [[backprop-free-learning]] — Training without backprop (Error Diffusion, feedback alignment) — the weight-transport problem
 - [[direct-feedback-alignment]] — DFA: output error broadcast to all layers via random matrices
 - [[outcome-based-reward]] — Terminal success/failure supervision; cheap and grounded, but coarse vs process supervision
@@ -991,6 +992,9 @@ A catalog of all pages in this wiki, organized by category. The wiki currently c
 - [[context-engineering-lessons-manus-ji-2025]] — Lessons from building Manus (2025-07-18)
 - [[crewai-readme-2026]] — CrewAI README
 - [[autogpt-readme-2026]] — AutoGPT README
+
+### Ad-hoc ingests 2026-12-30
+- [[neural-deformable-optimizer-zhou-2026]] — NeDO (DUT / NVIDIA): learned iterative solver for cloth; penetration-free, 65 FPS on a 45K-triangle outfit (arXiv 2612.31513, v2 22 Dec 2026)
 
 ### One-shot prompt claims (2026-12-29)
 - [[claude-of-duty-repo-shumer-2026]] — Shumer: 149-word prompt behind a 55k-line browser shooter; critics scored it 5.05/10 (Jul 2026)

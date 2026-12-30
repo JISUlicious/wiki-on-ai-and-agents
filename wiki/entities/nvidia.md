@@ -2,7 +2,7 @@
 title: NVIDIA
 type: entity
 created: 2026-06-19
-updated: 2026-12-16
+updated: 2026-12-30
 sources:
   - cosmos-3-omnimodal-world-models-for-physical-ai-nvidia-2026.md
   - nemotron-3-super-nvidia-2026.md
@@ -13,6 +13,7 @@ sources:
   - difficulty-aware-rl-hybrid-intelligence-zhang-2026.md
   - model-driven-context-management-devoto-2026.md
   - demystifying-autoresearch-harness-mlevolver-tam-2026.md
+  - neural-deformable-optimizer-zhou-2026.md
 status: draft
 importance: medium
 tags:
@@ -46,6 +47,7 @@ tags:
 - [[difficulty-aware-rl-hybrid-intelligence-zhang-2026]] — Difficulty-aware GRPO for a local Qwen3-4B orchestrator: expert help is rewarded on problems the local model can't solve
 - [[model-driven-context-management-devoto-2026]] — Model-driven compaction via a collapse() API: GPT-6.1 Sol OfficeQA 21% → 56% at 32K; some models show 'context anxiety' and compact too early
 - [[demystifying-autoresearch-harness-mlevolver-tam-2026]] — Autoresearch harness ablation: per-attempt context folding beats recency truncation; skill-library deletion adds most (+4.1%)
+- [[neural-deformable-optimizer-zhou-2026]] — NeDO (Dalian University of Technology / NVIDIA): a 110K-parameter [[learned-optimizer]] for penetration-free cloth simulation, trained in 98 minutes on one RTX 4090
 
 ## Lineage sources
 
